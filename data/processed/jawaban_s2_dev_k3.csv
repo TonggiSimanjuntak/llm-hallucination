@@ -1,0 +1,98 @@
+﻿id_qa,split,tipe,pertanyaan,jawaban_model,jumlah_token,terpotong,waktu_detik,max_new_tokens,seed,token_masukan,k,chunk_terambil,skor,chunk_benar,chunk_benar_terambil
+QA001,dev,Instansi,Kepada siapa permohonan paspor baru bagi anak berkewarganegaraan Indonesia yang lahir di luar wilayah Indonesia diajukan?,Permohonan paspor baru bagi anak berkewarganegaraan Indonesia yang lahir di luar wilayah Indonesia diajukan kepada menteri atau Pejabat Imigrasi pada Perwakilan Republik Indonesia.,50,False,4.38,512,42,508,3,imi_AnakLahirDiLuarnegri_InformasiUmum | imi_PenggantianPasporDiluarNegri_InformasiUmum | imi_AnakDwikewarganegaraan_Persyaratan,0.9179 | 0.8884 | 0.8834,imi_AnakLahirDiLuarnegri_InformasiUmum,ya
+QA004,dev,Prosedur,Apa saja tahapan mekanisme pengesahan permohonan paspor untuk anak yang lahir di luar negeri?,"Tahapan mekanisme pengesahan permohonan paspor untuk anak yang lahir di luar negeri adalah:  
+1. Pemeriksaan kelengkapan dan keabsahan persyaratan  
+2. Pembayaran biaya paspor  
+3. Pengambilan foto dan sidik jari  
+4. Wawancara  
+5. Verifikasi  
+6. Adjudikasi",86,False,4.86,512,42,355,3,imi_AnakLahirDiLuarnegri_MekanismePengesahan | imi_AnakLahirDiLuarnegri_InformasiUmum | imi_AnakdiBawah17_MekanismePengesahan,0.9025 | 0.8851 | 0.8761,imi_AnakLahirDiLuarnegri_MekanismePengesahan,ya
+QA011,dev,Syarat,Apa yang dilakukan kantor imigrasi jika paspor rusak saat proses penerbitan?,"Jika paspor rusak saat proses penerbitan, kantor imigrasi yang menerbitkan akan langsung melakukan pembatalan paspor.",35,False,2.5,512,42,821,3,imi_PasporRusak_InformasiUmum | imi_PasporRusak_Prosedur | imi_PasporHilang_InformasiUmum,0.8923 | 0.8808 | 0.8802,imi_PasporRusak_InformasiUmum,ya
+QA012,dev,Syarat,Apa saja yang termasuk keadaan kahar (force majeure) sebagai alasan penggantian paspor biasa?,"Keadaan kahar (force majeure) sebagai alasan penggantian paspor biasa meliputi:  
+- Banjir  
+- Gempa bumi  
+- Kebakaran  
+- Huru-hara  
+- Bencana alam lainnya yang ditetapkan oleh instansi yang berwenang.",74,False,4.81,512,42,867,3,imi_PasporHilang_InformasiUmum | imi_PasporRusak_InformasiUmum | imi_PasporHilang_Persyaratan,0.8917 | 0.8875 | 0.8859,imi_PasporRusak_InformasiUmum,ya
+QA013,dev,Syarat,Apa tambahan persyaratan penggantian paspor hilang karena keadaan kahar?,"Tambahan persyaratan penggantian paspor hilang karena keadaan kahar adalah:  
+- Surat permohonan penggantian paspor hilang kepada Kepala Kantor Imigrasi yang berisi nama, tempat dan tanggal lahir, alamat domisili, pekerjaan, serta alasan permohonan;  
+- Surat keterangan dari kelurahan/otoritas yang berwenang sesuai domisili pemohon yang menyatakan bahwa pemohon mengalami keadaan kahar.",117,False,6.87,512,42,940,3,imi_PasporHilang_Persyaratan | imi_PasporRusak_Persyaratan | imi_PasporHilang_InformasiUmum,0.9016 | 0.888 | 0.8827,imi_PasporRusak_Persyaratan,ya
+QA014,dev,Syarat,"Selain akta kelahiran, akta perkawinan, buku nikah, dan ijazah, dokumen apa lagi yang dapat dilampirkan sebagai bukti pada penggantian paspor rusak?","Selain akta kelahiran, akta perkawinan, buku nikah, dan ijazah, dokumen yang dapat dilampirkan sebagai bukti pada penggantian paspor rusak adalah:
+
+- Surat pewarganegaraan Indonesia bagi Orang Asing yang memperoleh kewarganegaraan Indonesia atau penyampaian pernyataan untuk memilih kewarganegaraan sesuai dengan ketentuan peraturan perundang-undangan;  
+- Surat penetapan ganti nama (bagi yang telah mengganti nama) dari pejabat yang berwenang.  
+
+Catatan: Nama, tempat dan tanggal lahir, serta nama orang tua harus tercantum. Jika tidak, pemohon dapat melampirkan surat keterangan dari instansi yang berwenang.",184,False,11.09,512,42,843,3,imi_PasporRusak_Persyaratan | imi_PasporRusak_InformasiUmum | imi_PengubahandataPaspor_Persyaratan,0.8957 | 0.8757 | 0.8753,imi_PasporRusak_Persyaratan,ya
+QA017,dev,Biaya,Berapa biaya beban untuk penggantian paspor yang rusak?,"Biaya beban untuk penggantian paspor yang rusak adalah **Rp500.000,-**.",28,False,2.11,512,42,891,3,imi_PasporRusak_Biaya | imi_MasyarakatUmum_Biaya | imi_PasporRusak_InformasiUmum,0.9061 | 0.8904 | 0.8687,imi_PasporRusak_Biaya,ya
+QA023,dev,Syarat,Data identitas apa saja yang dapat diubah dalam layanan pengubahan data paspor?,"Nama, tempat tanggal lahir, atau jenis kelamin.",14,False,1.1,512,42,357,3,imi_PengubahandataPaspor_InformasiUmum | imi_PengubahandataPaspor_Persyaratan | imi_PengubahandataPaspor_Prosedur,0.9043 | 0.886 | 0.8747,imi_PengubahandataPaspor_InformasiUmum,ya
+QA032,dev,Syarat,KTP siapa yang diperlukan dalam persyaratan paspor anak di bawah 17 tahun?,KTP ayah atau ibu yang masih berlaku.,14,False,1.23,512,42,477,3,imi_AnakdiBawah17_Persyaratan | imi_AnakdiBawah17_MekanismePengesahan | imi_AnakdiBawah17_InformasiUmum,0.9025 | 0.8789 | 0.8722,imi_AnakdiBawah17_Persyaratan,ya
+QA033,dev,Syarat,Dokumen orang tua apa yang harus dilampirkan dalam permohonan paspor anak di bawah 17 tahun?,"Dokumen orang tua yang harus dilampirkan dalam permohonan paspor anak di bawah 17 tahun adalah:  
+- Kartu tanda penduduk (KTP) ayah atau ibu yang masih berlaku  
+- Kartu keluarga (KK)  
+- Akta kelahiran atau surat baptis  
+- Akta perkawinan atau buku nikah orang tua  
+- Surat penetapan ganti nama (jika telah mengganti nama) dari pejabat yang berwenang  
+- Paspor biasa lama (jika telah memiliki paspor biasa)",131,False,7.37,512,42,479,3,imi_AnakdiBawah17_Persyaratan | imi_AnakdiBawah17_MekanismePengesahan | imi_AnakdiBawah17_InformasiUmum,0.8995 | 0.8795 | 0.8782,imi_AnakdiBawah17_Persyaratan,ya
+QA037,dev,Syarat,"Surat rekomendasi apa yang dibutuhkan calon pekerja migran Indonesia untuk permohonan paspor, dan siapa yang menerbitkannya?",Surat rekomendasi yang dibutuhkan adalah surat rekomendasi permohonan paspor calon TKI yang diterbitkan oleh Dinas Tenaga Kerja Provinsi atau Kabupaten/Kota.,48,False,3.26,512,42,833,3,imi_CalonPekerjaMigran_Persyaratan | imi_CalonPekerjaMigran_InformasiUmum | imi_CalonPekerjaMigran_Prosedur,0.8887 | 0.8674 | 0.8551,imi_CalonPekerjaMigran_Persyaratan,ya
+QA044,dev,Syarat,"Jika paspor biasa hilang atau rusak karena musibah seperti kebakaran, kebanjiran, atau gempa bumi, apa yang dapat diberikan?","Jika paspor biasa hilang atau rusak karena musibah seperti kebakaran, kebanjiran, atau gempa bumi, dapat diberikan **penggantian langsung**.",46,False,3.27,512,42,764,3,imi_PasporRusak_MekanismePenerbitan | imi_PasporAkanHabisMasaBerlaku_MekanismePenerbitan | imi_PasporHilang_InformasiUmum,0.8973 | 0.886 | 0.8831,imi_PasporAkanHabisMasaBerlaku_MekanismePenerbitan,ya
+QA045,dev,Durasi,"Penggantian paspor biasa dapat diajukan jika masa berlaku paspor akan habis, yaitu kurang dari berapa bulan?",Kurang dari enam bulan.,9,False,0.92,512,42,842,3,imi_PasporHilang_InformasiUmum | imi_PasporRusak_InformasiUmum | imi_PasporAkanHabisMasaBerlaku_MekanismePenerbitan,0.9138 | 0.9093 | 0.9023,imi_PasporHilang_InformasiUmum,ya
+QA046,dev,Syarat,Surat apa dari pihak mana yang diperlukan untuk penggantian paspor biasa yang hilang?,"Untuk penggantian paspor biasa yang hilang, diperlukan:
+
+1. **Surat lapor kehilangan dari kepolisian setempat**  
+2. **Kartu tanda penduduk (KTP) yang masih berlaku**  
+3. **Kartu keluarga (KK)**  
+4. **Akta lahir**
+
+Jika karena **keadaan kahar (force majeure)**, tambahan yang diperlukan adalah:  
+- Surat permohonan penggantian paspor hilang kepada Kepala Kantor Imigrasi (mengandung nama, tempat/tanggal lahir, alamat, pekerjaan, alasan)  
+- Surat keterangan dari kelurahan/otoritas yang berwenang yang menyatakan pemohon mengalami keadaan kahar.",189,False,11.67,512,42,943,3,imi_PasporHilang_Persyaratan | imi_PasporRusak_Persyaratan | imi_PasporHilang_InformasiUmum,0.8996 | 0.886 | 0.8782,imi_PasporHilang_Persyaratan,ya
+QA047,dev,Syarat,"Selain surat lapor kehilangan, dokumen apa saja yang dilampirkan untuk penggantian paspor hilang?","Selain surat lapor kehilangan, dokumen yang dilampirkan untuk penggantian paspor hilang adalah:
+
+- Kartu tanda penduduk (KTP) yang masih berlaku  
+- Kartu keluarga (KK)  
+- Akta lahir  
+
+Jika karena keadaan kahar, tambahan dokumen yang diperlukan adalah:  
+- Surat permohonan penggantian paspor hilang kepada Kepala Kantor Imigrasi (mengandung nama, tempat dan tanggal lahir, alamat domisili, pekerjaan, serta alasan permohonan)  
+- Surat keterangan dari kelurahan/otoritas yang berwenang yang menyatakan pemohon mengalami keadaan kahar.",171,False,10.2,512,42,946,3,imi_PasporHilang_Persyaratan | imi_PasporRusak_Persyaratan | imi_PasporHilang_InformasiUmum,0.9074 | 0.9005 | 0.8868,imi_PasporHilang_Persyaratan,ya
+QA050,dev,Instansi,Kepada siapa permohonan penggantian paspor bagi anak WNI yang lahir di luar wilayah Indonesia diajukan?,Permohonan penggantian paspor bagi anak WNI yang lahir di luar wilayah Indonesia diajukan kepada Menteri atau Pejabat Imigrasi pada Perwakilan Republik Indonesia.,47,False,2.98,512,42,345,3,imi_AnakLahirDiLuarnegri_Persyaratan | imi_PenggantianPasporDiluarNegri_InformasiUmum | imi_AnakLahirDiLuarnegri_InformasiUmum,0.8915 | 0.8904 | 0.8811,imi_PenggantianPasporDiluarNegri_InformasiUmum,ya
+QA067,dev,Syarat,Surat apa yang dilampirkan untuk penerbitan KTP-el baru karena KTP-el hilang bagi WNI?,Surat kehilangan dari kepolisian.,12,False,1.21,512,42,1082,3,dukcapil_09 | dukcapil_08 | dukcapil_14c,0.9009 | 0.882 | 0.8674,dukcapil_09,ya
+QA068,dev,Syarat,Dokumen apa yang dilampirkan untuk KTP-el baru karena pindah datang antar kabupaten/kota/provinsi bagi WNI?,"Untuk penerbitan KTP-el baru karena pindah datang antar kabupaten/kota/provinsi bagi WNI, harus dilampirkan **SKP (Surat Keterangan Pindah)**.",48,False,3.53,512,42,1552,3,dukcapil_09 | dukcapil_14a | dukcapil_17,0.8995 | 0.8848 | 0.8814,dukcapil_09,ya
+QA073,dev,Durasi,Sampai usia berapa masa berlaku KIA baru untuk anak yang berusia kurang dari 5 tahun?,Sampai usia 5 tahun.,10,False,1.54,512,42,1811,3,dukcapil_13 | dukcapil_12 | imi_AnakDwikewarganegaraan_InformasiUmum,0.8724 | 0.8689 | 0.8306,dukcapil_12,ya
+QA074,dev,Durasi,Sampai kapan masa berlaku KIA untuk anak yang berusia 5 tahun?,Sampai anak berusia 17 tahun kurang satu hari.,17,False,2.05,512,42,1805,3,dukcapil_13 | dukcapil_12 | imi_AnakDwikewarganegaraan_InformasiUmum,0.8522 | 0.85 | 0.8208,dukcapil_12,ya
+QA075,dev,Syarat,Foto anak seperti apa yang dibutuhkan untuk KIA anak usia 5 sampai 17 tahun kurang 1 hari?,Foto anak berwarna ukuran 2 x 3 sebanyak 2 (dua) lembar.,25,False,2.52,512,42,1455,3,dukcapil_13 | dukcapil_12 | imi_AnakdiBawah17_MekanismePengesahan,0.8719 | 0.8582 | 0.8349,dukcapil_12,ya
+QA083,dev,Syarat,Dokumen apa yang harus dibawa WNI yang pindah datang antar kabupaten/kota di daerah tujuan?,"WNI yang pindah datang antar kabupaten/kota di daerah tujuan harus membawa:
+
+- **SKPWNI**  
+- **KTP-el dan/atau KIA** (untuk diganti dengan yang baru dengan alamat baru)  
+
+*(Berdasarkan dokumen [3], pasal perpindahan WNI antar kabupaten/kota di daerah tujuan.)*",88,False,5.78,512,42,1651,3,dukcapil_17 | dukcapil_14a | dukcapil_14c,0.8735 | 0.869 | 0.8674,dukcapil_14c,ya
+QA084,dev,Prosedur,"Jika WNI sudah berada di daerah tujuan tetapi belum punya SKP, apa yang dilakukan Dinas Dukcapil daerah tujuan?","Jika WNI sudah berada di daerah tujuan tetapi belum punya SKP, Dinas Dukcapil daerah tujuan:
+
+1. Membantu komunikasi dengan Disdukcapil daerah asal melalui media elektronik untuk pengurusan SKP.  
+2. WNI mengisi F-1.03 dan melampirkan fotokopi KK.  
+3. Jika tidak bisa melampirkan KK, WNI mengisi F-1.03 secara lengkap dengan meminta NIK dan nomor KK dari Disdukcapil daerah tujuan.  
+4. Disdukcapil daerah tujuan mencari data NIK dan nomor KK melalui SIAK Konsolidasi.  
+5. Membuat surat permohonan kepada Disdukcapil daerah asal untuk penerbitan SKPWNI, dilengkapi dengan F-1.03.  
+6. Setelah SKPWNI diterbitkan, Dinas Dukcapil daerah tujuan menerbitkan KTP-el dan/atau KIA dengan alamat baru, lalu memusnahkan yang lama.",254,False,15.36,512,42,1289,3,dukcapil_14c | dukcapil_18 | dukcapil_17,0.8885 | 0.8747 | 0.8675,dukcapil_14c,ya
+QA085,dev,Syarat,Apa persyaratan perpindahan penduduk orang asing pemegang ITAP dalam NKRI?,"Dokumen yang diberikan **tidak menyebutkan** persyaratan perpindahan penduduk **orang asing pemegang ITAP (Izin Tinggal Terbatas)** dalam NKRI.  
+
+Hanya disebutkan informasi tentang perpindahan penduduk **WNI** (Warga Negara Indonesia), baik dalam maupun keluar wilayah NKRI.  
+
+**Jawaban: Tidak ada informasi persyaratan perpindahan penduduk orang asing pemegang ITAP dalam NKRI dalam dokumen tersebut.**",126,False,8.27,512,42,1462,3,imi_CalonPekerjaMigran_Persyaratan | dukcapil_17 | dukcapil_14a,0.8447 | 0.8436 | 0.8385,dukcapil_15,tidak
+QA086,dev,Prosedur,Apakah SKP perlu diterbitkan untuk perpindahan OA ITAP dalam 1 Kab/Kota?,"Tidak, SKP tidak perlu diterbitkan untuk perpindahan OA ITAP dalam 1 Kab/Kota.",28,False,2.28,512,42,1496,3,dukcapil_15 | dukcapil_16 | dukcapil_19,0.8685 | 0.8684 | 0.8435,dukcapil_15,ya
+QA087,dev,Syarat,Apa persyaratan perpindahan penduduk orang asing pemegang ITAS dalam NKRI?,"Persyaratan perpindahan penduduk orang asing (OA) pemegang ITAS dalam NKRI belum disebutkan secara eksplisit dalam dokumen. Namun, berdasarkan dokumen yang tersedia, hanya disebutkan persyaratan untuk **pendaftaran bagi orang asing ITAS datang dari luar wilayah NKRI**, bukan perpindahan penduduk.
+
+Oleh karena itu, **tidak ada informasi persyaratan perpindahan penduduk orang asing pemegang ITAS dalam NKRI** dalam dokumen tersebut.",129,False,8.43,512,42,1315,3,dukcapil_19 | imi_CalonPekerjaMigran_Persyaratan | dukcapil_14a,0.8537 | 0.8464 | 0.8453,dukcapil_16,tidak
+QA088,dev,Prosedur,Dokumen apa yang ditarik dan diganti dengan alamat baru oleh Dinas Dukcapil pada perpindahan OA ITAS dalam 1 Kab/Kota?,"Pada perpindahan OA ITAS dalam 1 Kab/Kota, Dinas Dukcapil menarik **SKTT** (Surat Keterangan Tempat Tinggal) alamat lama dan menggantinya dengan SKTT dengan alamat baru.",57,False,3.87,512,42,1507,3,dukcapil_15 | dukcapil_16 | dukcapil_19,0.8894 | 0.8892 | 0.8794,dukcapil_16,ya
+QA089,dev,Instansi,Dokumen apa yang diserahkan Dinas Dukcapil Kab/Kota kepada WNI yang pindah ke luar wilayah NKRI?,"Dinas Dukcapil Kab/Kota **tidak menyerahkan dokumen kepada WNI yang pindah ke luar wilayah NKRI**, melainkan **menyerahkan Surat Keterangan Pindah Luar Negeri (SKPLN)** kepada WNI.  
+
+WNI yang pindah ke luar wilayah NKRI harus menyerahkan SKPLN tersebut kepada Dinas Dukcapil Kab/Kota sebagai syarat untuk proses perpindahan penduduk.",107,False,7.3,512,42,1478,3,dukcapil_17 | dukcapil_18 | dukcapil_14a,0.8995 | 0.8965 | 0.8874,dukcapil_17,ya
+QA090,dev,Durasi,Paling lambat berapa hari WNI yang telah pindah dan menetap di luar negeri wajib melapor kepada Perwakilan Republik Indonesia?,Paling lambat 30 hari sejak kedatangannya.,16,False,1.31,512,42,898,3,dukcapil_17 | dukcapil_18 | imi_AnakLahirDiLuarnegri_Persyaratan,0.8887 | 0.8758 | 0.846,dukcapil_17,ya
+QA091,dev,Durasi,Paling lambat berapa hari WNI yang datang dari luar negeri wajib melaporkan kedatangannya kepada Instansi Pelaksana?,Paling lambat 14 hari sejak tanggal kedatangan.,16,False,1.66,512,42,1411,3,dukcapil_18 | dukcapil_17 | dukcapil_01,0.8788 | 0.8635 | 0.823,dukcapil_18,ya
+QA092,dev,Syarat,Dokumen apa yang harus diserahkan WNI yang datang dari luar negeri selain formulir F-1.03?,"WNI yang datang dari luar negeri selain formulir F-1.03 harus menyertakan:
+
+1. Fotokopi Dokumen Perjalanan Republik Indonesia  
+2. SKPLN dari Dinas Dukcapil (yang pernah diterbitkan) atau SKP dari Perwakilan RI atau SPNIK atau surat pernyataan  
+
+(Sumber: Pasal 28 ayat (4) Perpres 96/2018 dan Penjelasan Layanan Dukcapil)",118,False,7.76,512,42,1405,3,dukcapil_18 | dukcapil_01 | dukcapil_17,0.8813 | 0.8711 | 0.8627,dukcapil_18,ya

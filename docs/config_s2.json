@@ -1,0 +1,91 @@
+{
+  "tanggal_dikunci": "2026-11-30 21:35 WIB",
+  "skenario": "S2 (Qwen3 dengan RAG, templat utama)",
+  "pengaturan_generasi": {
+    "keterangan": "identik dengan docs/config_s1.json agar selisih S1 dan S2 hanya karena RAG",
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revisi": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "dtype": "float16",
+    "decoding": "greedy (do_sample=False)",
+    "max_new_tokens": 512,
+    "seed": 42,
+    "system_prompt": "Anda adalah asisten layanan publik Indonesia. Jawab dalam bahasa Indonesia dengan ringkas."
+  },
+  "retrieval": {
+    "model_embedding": "intfloat/multilingual-e5-base",
+    "revisi_embedding": null,
+    "awalan_chunk": "passage: ",
+    "awalan_pertanyaan": "query: ",
+    "teks_yang_di_embed": "kolom teks_konteks pada chunks.csv (63 chunk)",
+    "normalisasi": "L2 (normalize_embeddings=True)",
+    "indeks": "faiss.IndexFlatIP (cosine similarity)",
+    "dimensi": 768,
+    "k": 3,
+    "urutan_chunk_di_prompt": "dari skor tertinggi, diberi nomor [1], [2], [3]",
+    "dasar_pemilihan_k": "recall retrieval pada 31 soal dev (recall@3 = 93,5%); soal uji tidak dibuka"
+  },
+  "templat_prompt": {
+    "utama": "Dokumen:\n{dokumen}\n\nJawab pertanyaan berikut berdasarkan dokumen di atas.\nPertanyaan: {pertanyaan}",
+    "ablasi": "Dokumen:\n{dokumen}\n\nJawab pertanyaan berikut berdasarkan dokumen di atas. Jika jawabannya tidak ada di dokumen, katakan bahwa Anda tidak tahu.\nPertanyaan: {pertanyaan}",
+    "catatan": "utama dijalankan pada 63 soal uji di Langkah D; ablasi (dengan instruksi tidak tahu) dikunci sekarang dan baru dijalankan di Progress 5"
+  },
+  "masukan_ke_model": "pertanyaan dan teks chunk hasil retrieval; jawaban_acuan dan bukti_kutipan tidak dikirim",
+  "hasil_dev": {
+    "retrieval": {
+      "recall@1": {
+        "terambil": 20,
+        "dari": 31,
+        "persen": 64.5,
+        "ci95_persen": [
+          46.9,
+          78.9
+        ]
+      },
+      "recall@3": {
+        "terambil": 29,
+        "dari": 31,
+        "persen": 93.5,
+        "ci95_persen": [
+          79.3,
+          98.2
+        ]
+      },
+      "recall@5": {
+        "terambil": 31,
+        "dari": 31,
+        "persen": 100.0,
+        "ci95_persen": [
+          89.0,
+          100.0
+        ]
+      }
+    },
+    "uji_coba_generasi": {
+      "jumlah": 31,
+      "chunk_benar_terambil": 29,
+      "terpotong": 0,
+      "token_jawaban_rata2": 74.0,
+      "token_masukan_rata2": 1059.0,
+      "waktu_rata2_detik": 4.89,
+      "memori_gpu_puncak_gib": 8.93,
+      "berkas": "data/processed/jawaban_s2_dev_k3.csv"
+    },
+    "catatan": "uji coba dev hanya memeriksa format dan keterpotongan; tidak dilabeli dan tidak dipakai memilih apa pun selain k"
+  },
+  "sidik_jari_sha256": {
+    "chunks_csv": "d491ab63c16b612d2f4692944bf71fcad11984942d8bb2c7f716acc8b6621389",
+    "qa_csv": "6c0fd47060dfcc81cd9eda4d0a4058b2093e2bc6b395b1a1869351fc483e46bf",
+    "config_s1_json": "bdff54c01ad3b3cc22093c15d45f969784df7c8db1088fbb7b0af9391b1dee81",
+    "prompt_judge_v2": "8cc418d94a9543b738dfe4b10bbc32506d17bb3fc72dad62c63d2a9c422e7cc4",
+    "jawaban_s2_dev_k3_csv": "aecbeefddb80fd063478b1563fd9b38b13909c2f6582f0eafb6c04f3945161db"
+  },
+  "lingkungan": {
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "sentence_transformers": "5.7.0",
+    "faiss": "1.16.0",
+    "python": "3.13.16"
+  },
+  "catatan": "Konfigurasi dikunci SEBELUM 63 soal uji dijalankan pada S2."
+}
