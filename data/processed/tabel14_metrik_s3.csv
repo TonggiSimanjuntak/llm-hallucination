@@ -1,0 +1,14 @@
+﻿kumpulan,metrik,satuan,nilai,ci95_bawah,ci95_atas,n,catatan
+"dev (31, dipakai memilih ambang)",AUROC,0-1,0.748,0.505,0.952,31,CI bootstrap bertingkat 10.000 ulangan; p Mann-Whitney satu sisi = 0.015
+"dev (31, dipakai memilih ambang)",TPR (halusinasi terdeteksi),%,85.7,65.4,95.0,21,18 dari 21
+"dev (31, dipakai memilih ambang)",TNR (benar tidak ditandai),%,70.0,39.7,89.2,10,7 dari 10
+"dev (31, dipakai memilih ambang)",Akurasi detektor,%,80.6,63.7,90.8,31,25 dari 31
+"dev (31, dipakai memilih ambang)",Akurasi bila selalu menjawab 'halusinasi',%,67.7,50.1,81.4,31,21 dari 31
+"dev (31, dipakai memilih ambang)",Presisi (yang ditandai memang halusinasi),%,85.7,65.4,95.0,21,18 dari 21 soal ditandai
+"uji (63, hasil utama)",AUROC,0-1,0.557,0.345,0.764,63,CI bootstrap bertingkat 10.000 ulangan; p Mann-Whitney satu sisi = 0.289
+"uji (63, hasil utama)",TPR (halusinasi terdeteksi),%,69.8,56.5,80.5,53,37 dari 53
+"uji (63, hasil utama)",TNR (benar tidak ditandai),%,40.0,16.8,68.7,10,4 dari 10
+"uji (63, hasil utama)",Akurasi detektor,%,65.1,52.8,75.7,63,41 dari 63
+"uji (63, hasil utama)",Akurasi bila selalu menjawab 'halusinasi',%,84.1,73.2,91.1,63,53 dari 63
+"uji (63, hasil utama)",Presisi (yang ditandai memang halusinasi),%,86.0,72.7,93.4,43,37 dari 43 soal ditandai
+"dev + uji (94, eksploratif)",AUROC,0-1,0.637,0.481,0.786,94,CI bootstrap bertingkat; p Mann-Whitney satu sisi = 0.031
