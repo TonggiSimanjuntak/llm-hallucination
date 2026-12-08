@@ -1,0 +1,4 @@
+id_qa,tipe,chunk_benar,chunk_terambil,chunk_benar_terambil,sumber_gagal,kasus_abu,alasan
+QA055,Syarat,dukcapil_02,dukcapil_01 | dukcapil_02 | dukcapil_06,ya,Generasi,K1,"Jawaban menyebut Pasal 7 ayat (1), sedangkan acuan dan chunk menyebut Pasal 6 ayat (1)."
+QA066,Syarat,dukcapil_08,dukcapil_08 | dukcapil_09 | dukcapil_18,ya,Generasi,K13,"Fotokopi KK benar, tetapi jawaban menambah banyak dokumen (SKP, KTP-el lama, KTP-el rusak, surat kehilangan, dokumen perjalanan, SKPLN) yang tidak ada di chunk penerbitan KTP-el baru WNI; daftar acuan bersifat lengkap. Tambahan itu berasal dari layanan lain di korpus."
+QA081,Prosedur,dukcapil_14b,dukcapil_17 | dukcapil_18 | dukcapil_14a,tidak,Retrieval,K12,"Acuan menyebut SKPWNI, sedangkan jawaban menyebut KK dengan nomor KK tetap (butir yang ditanyakan tidak disebut)."
