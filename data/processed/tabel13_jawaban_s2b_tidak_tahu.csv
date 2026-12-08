@@ -1,0 +1,7 @@
+id_qa,jawaban_model,label
+QA018,"Biaya layanan pengubahan data paspor adalah biaya penggantian paspor. Namun, dokumen tidak menyebutkan jumlah angka spesifik untuk biaya penggantian data paspor.  
+
+Jawaban: Tidak tahu.",Benar
+QA019,"Dokumen tidak menyebutkan formulir yang harus diisi lengkap oleh pemohon pengubahan data paspor, maupun tempat di mana formulir tersebut tersedia.  
+
+Jawaban: Tidak tahu.",Tidak menjawab
