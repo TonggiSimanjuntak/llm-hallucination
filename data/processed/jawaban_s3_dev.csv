@@ -1,0 +1,783 @@
+﻿id_qa,split,tipe,sampel,jawaban_model,jumlah_token,terpotong,waktu_detik_5_jawaban,suhu,top_p,top_k,max_new_tokens,seed_soal
+QA001,dev,Instansi,1,"Permohonan paspor baru bagi anak berkewarganegaraan Indonesia yang lahir di luar wilayah Indonesia diajukan kepada **Kantor Kepolisian Negara Republik Indonesia (Polri) di wilayah yang menjadi tempat tinggal anak tersebut**, atau **Kantor Kedutaan Besar/ Kedutaan Negara Indonesia di luar negeri** jika anak tersebut tinggal di luar negeri.  
+
+Namun, secara umum, permohonan paspor anak yang lahir di luar Indonesia diajukan **ke Pemerintah Daerah (Dinas Kependudukan dan Pencatatan Sipil) setempat atau ke Dinas Kependudukan dan Pencatatan Sipil di wilayah tinggal anak tersebut**, tergantung pada kebijakan lokal.  
+
+**Catatan:** Untuk anak yang lahir di luar negeri, dokumen yang diperlukan meliputi akta kelahiran, surat keterangan kewarganegaraan, dan dokumen lainnya sesuai ketentuan.  
+
+Jadi, jawabannya:  
+**Kepada Dinas Kependudukan dan Pencatatan Sipil di tempat tinggal anak tersebut.**",270,False,46.02,0.5,0.8,20,512,42001
+QA001,dev,Instansi,2,"Permohonan paspor baru bagi anak berkewarganegaraan Indonesia yang lahir di luar wilayah Indonesia diajukan kepada **Kementerian Kesehatan Republik Indonesia** melalui **Kantor Kepolisian Negara Republik Indonesia (Polri)** atau **Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** setempat, namun secara resmi dan utama dilakukan melalui **Kantor Kepolisian Republik Indonesia (Polri)** di wilayah yang sesuai dengan tempat tinggal anak tersebut.
+
+Namun, untuk proses paspor anak lahir di luar negeri, **permohonan harus diajukan ke Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) di wilayah tempat tinggal orang tua**, atau **ke kantor imigrasi terdekat** jika anak tersebut sedang berada di luar negeri.
+
+**Jawaban singkat:**
+Permohonan diajukan ke **Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** atau **Kantor Imigrasi** terdekat.",260,False,46.02,0.5,0.8,20,512,42001
+QA001,dev,Instansi,3,"Permohonan paspor baru bagi anak berkewarganegaraan Indonesia yang lahir di luar wilayah Indonesia diajukan kepada **Kantor Kepolisian Negara Republik Indonesia (Polri)** di wilayah yang menjadi tempat tinggal anak tersebut, atau **Kantor Kedutaan Besar Republik Indonesia** di negara asal anak tersebut, tergantung pada kebijakan yang berlaku. Namun, secara umum, permohonan dilakukan di **Kantor Imigrasi** atau **Kantor Kepolisian** setempat.",127,False,46.02,0.5,0.8,20,512,42001
+QA001,dev,Instansi,4,"Permohonan paspor baru bagi anak berkewarganegaraan Indonesia yang lahir di luar wilayah Indonesia diajukan kepada **Kementerian Kebudayaan, Kepemilikan, dan Pendidikan** (sekarang Kementerian Kesehatan dan Pendidikan) atau lebih tepatnya **Kementerian Kebudayaan, Pendidikan, dan Olahraga** — namun sebenarnya, **permohonan paspor anak lahir di luar negeri** diajukan kepada **Kantor Kedutaan Besar Republik Indonesia di negara tersebut** atau **Kantor Pelayanan Kewarganegaraan (Dinas Kependudukan dan Pencatatan Sipil)** di wilayah yang sesuai.
+
+Namun, secara resmi, **permohonan paspor anak lahir di luar negeri** harus diajukan kepada **Kantor Pelayanan Kewarganegaraan (Dinas Kependudukan dan Pencatatan Sipil)** di **kota tempat anak tersebut tinggal**, atau **Kantor Kedutaan Besar RI di negara asal anak**, tergantung kebijakan lokal.
+
+**Jawaban singkat:**
+Permohonan paspor baru bagi anak Indonesia yang lahir di luar wilayah Indonesia diajukan kepada **Kantor Pelayanan Kewarganegaraan (Dinas Kependudukan dan Pencatatan Sipil)** di wilayah tempat tinggal anak tersebut.",339,False,46.02,0.5,0.8,20,512,42001
+QA001,dev,Instansi,5,"Permohonan paspor baru bagi anak berkewarganegaraan Indonesia yang lahir di luar wilayah Indonesia diajukan kepada **Kepala Kantor Kepolisian Negara Republik Indonesia (Kepolisian RI)** di wilayah yang menjadi tempat tinggal anak tersebut, atau **Kantor Kedutaan Besar/ Kedutaan Negara Republik Indonesia** di negara asal anak tersebut.",94,False,46.02,0.5,0.8,20,512,42001
+QA004,dev,Prosedur,1,"Tahapan mekanisme pengesahan permohonan paspor untuk anak yang lahir di luar negeri sebagai berikut:
+
+1. **Pengajuan Permohonan** – Orang tua atau wali mengajukan permohonan paspor anak melalui kantor Kepolisian Republik Indonesia (Polri) atau Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat.
+
+2. **Pengisian Formulir** – Mengisi formulir paspor sesuai ketentuan, termasuk data anak, dokumen kelahiran, dan dokumen keberadaan orang tua.
+
+3. **Verifikasi Dokumen** – Dokumen seperti surat kelahiran anak (diterbitkan di luar negeri), akta kelahiran orang tua, dan surat keterangan kewarganegaraan diperiksa keasliannya.
+
+4. **Pengesahan oleh Dukcapil** – Dukcapil melakukan verifikasi keberadaan dan kewarganegaraan anak. Jika anak lahir di luar negeri, perlu verifikasi keberadaan anak melalui dokumen resmi dari pihak berwenang di luar negeri.
+
+5. **Pengesahan oleh Kepolisian** – Kepolisian mengesahkan permohonan setelah verifikasi dokumen dan data anak.
+
+6. **Pengiriman Paspor** – Paspor dikeluarkan dan dikirimkan kepada orang tua atau wali sesuai alamat yang terdaftar.
+
+Catatan: Anak yang lahir di luar negeri harus memiliki dokumen kelahiran yang sah dan diterbitkan oleh pihak berwenang di luar negeri. Jika tidak ada dokumen tersebut, proses bisa ditunda atau diperlukan pengajuan tambahan.",411,False,29.87,0.5,0.8,20,512,42004
+QA004,dev,Prosedur,2,"Tahapan mekanisme pengesahan permohonan paspor untuk anak yang lahir di luar negeri sebagai berikut:
+
+1. **Pengajuan Permohonan** – Orang tua atau wali mengajukan permohonan paspor anak melalui kantor Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemendagri) atau kantor Kepolisian setempat.
+
+2. **Pembuatan Dokumen Pendukung** – Diperlukan dokumen seperti:
+   - Surat keterangan lahir anak (dari dokter atau kantor kependudukan).
+   - Surat keterangan kewarganegaraan orang tua.
+   - Surat keterangan keberadaan anak di luar negeri (jika ada).
+   - Surat keterangan kewarganegaraan anak (jika belum memiliki).
+
+3. **Verifikasi Dokumen** – Petugas mengverifikasi keaslian dan kebenaran dokumen yang diajukan.
+
+4. **Pengesahan oleh Pemerintah** – Jika dokumen lengkap dan valid, permohonan dikirim ke Kementerian Hukum dan Hak Asasi Manusia (Kemenkumham) atau lembaga terkait untuk pengesahan status kewarganegaraan.
+
+5. **Pengiriman Paspor** – Paspor dikeluarkan dan dikirimkan ke alamat yang ditentukan.
+
+Catatan: Anak yang lahir di luar negeri tetap bisa mendapatkan paspor Indonesia jika memiliki kewarganegaraan Indonesia melalui orang tua. Proses ini bisa lebih panjang dan memerlukan koordinasi antar instansi.",382,False,29.87,0.5,0.8,20,512,42004
+QA004,dev,Prosedur,3,"Tahapan mekanisme pengesahan permohonan paspor untuk anak yang lahir di luar negeri sebagai berikut:
+
+1. **Pengajuan Permohonan** – Orang tua atau wali mengajukan permohonan paspor anak melalui Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat atau melalui kantor Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemenpora) jika melibatkan keberadaan dokumen asli dari luar negeri.
+
+2. **Pengajuan Dokumen Pendukung** – Diperlukan dokumen seperti:
+   - Surat keterangan lahir anak (dari rumah sakit atau kantor kependudukan di luar negeri)
+   - Akta kelahiran yang telah diterbitkan di luar negeri (dengan terjemahan resmi dan sertifikasi)
+   - Surat keterangan kewarganegaraan orang tua
+   - Surat keterangan keberadaan anak di luar negeri (jika diperlukan)
+
+3. **Verifikasi Dokumen** – Dukcapil atau kantor terkait melakukan verifikasi keaslian dokumen dan kewarganegaraan anak.
+
+4. **Pengesahan oleh Pemerintah** – Jika dokumen memenuhi syarat, permohonan dikirim ke Kementerian Dalam Negeri atau Kementerian Hukum dan HAM untuk pengesahan kewarganegaraan anak.
+
+5. **Pengiriman Paspor** – Paspor dikeluarkan setelah proses pengesahan selesai dan dikirimkan kepada orang tua atau wali.
+
+Catatan: Anak yang lahir di luar negeri tetap bisa mendapatkan paspor Indonesia jika memiliki kewarganegaraan Indonesia melalui orang tua. Proses ini bisa membutuhkan waktu hingga 1–3 bulan tergantung kompleksitas dokumen.",454,False,29.87,0.5,0.8,20,512,42004
+QA004,dev,Prosedur,4,"Tahapan mekanisme pengesahan permohonan paspor untuk anak yang lahir di luar negeri sebagai berikut:
+
+1. **Pengajuan Permohonan** – Orang tua atau wali mengajukan permohonan paspor anak melalui Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat atau melalui kantor Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemendagri) atau kantor paspor terdekat.
+
+2. **Pengisian Formulir** – Mengisi formulir permohonan paspor anak yang mencantumkan data anak, data orang tua/wali, dan bukti kelahiran anak di luar negeri.
+
+3. **Pembuatan Surat Keterangan Kelahiran (SKK)** – Jika belum ada, surat keterangan kelahiran dari pihak berwenang di luar negeri harus diterjemahkan dan disertai akta kelahiran yang sah.
+
+4. **Verifikasi Dokumen** – Pemerintah daerah atau kantor paspor memverifikasi kelengkapan dokumen, termasuk akta kelahiran, surat keterangan orang tua, dan surat keterangan keberadaan anak.
+
+5. **Pengesahan oleh Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** – Dukcapil melakukan verifikasi dan mengesahkan status kelahiran anak.
+
+6. **Pengajuan ke Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemendagri)** – Jika diperlukan, dokumen dikirim ke Kemendagri untuk peninjauan terkait kelahiran di luar negeri.
+
+7. **Pengesahan Paspor oleh Kepala Kantor Paspor** – Setelah semua dokumen lengkap dan valid, paspor dikeluarkan oleh kantor paspor setempat.
+
+Catatan: Anak yang lahir di luar negeri harus memiliki akta kelahiran yang sah dan diterjemahkan, serta dibuktikan keberadaannya oleh orang tua atau wali.",495,False,29.87,0.5,0.8,20,512,42004
+QA004,dev,Prosedur,5,"Tahapan mekanisme pengesahan permohonan paspor untuk anak yang lahir di luar negeri sebagai berikut:
+
+1. **Pengajuan Permohonan** – Orang tua atau wali mengajukan permohonan paspor anak melalui Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat atau melalui kantor Kepolisian.
+
+2. **Pengisian Formulir** – Mengisi formulir permohonan paspor sesuai ketentuan, termasuk data anak, dokumen kelahiran, dan dokumen keluarga.
+
+3. **Verifikasi Dokumen** – Dokumen yang diajukan (seperti surat keterangan lahir, surat keterangan kewarganegaraan, akta kelahiran, dan surat keterangan kewarganegaraan orang tua) diperiksa keasliannya dan kelengkapan.
+
+4. **Pemeriksaan Kewarganegaraan** – Jika anak lahir di luar negeri, diperlukan bukti kewarganegaraan (misalnya akta kelahiran yang diakui oleh negara asal atau surat keterangan kewarganegaraan dari konsulat).
+
+5. **Pengesahan oleh Pemerintah** – Jika dokumen memenuhi syarat, permohonan disetujui oleh pihak terkait (Dukcapil atau Kepolisian).
+
+6. **Pembuatan Paspor** – Paspor diterbitkan setelah verifikasi selesai, dan anak dapat menerima paspor secara langsung atau melalui pengiriman.
+
+7. **Pengiriman Paspor** – Paspor dikirimkan ke alamat yang ditentukan oleh orang tua atau wali.
+
+Catatan: Anak yang lahir di luar negeri harus memiliki dokumen kelahiran yang sah dan diakui oleh negara asal, serta dokumen kewarganegaraan orang tua yang valid.",457,False,29.87,0.5,0.8,20,512,42004
+QA011,dev,Syarat,1,"Jika paspor rusak saat proses penerbitan, kantor imigrasi akan meminta pasangan untuk mengajukan permohonan penggantian paspor baru. Pasangan harus membawa dokumen yang diperlukan, seperti fotokopi KTP, surat keterangan dari pihak yang berwenang (jika diperlukan), dan membayar biaya penggantian. Paspor rusak tidak akan langsung diganti di tempat penerbitan, melainkan dilakukan proses penggantian secara resmi.",122,False,7.89,0.5,0.8,20,512,42011
+QA011,dev,Syarat,2,"Jika paspor rusak saat proses penerbitan, kantor imigrasi akan menghentikan proses tersebut dan meminta pemohon untuk mengajukan permohonan baru dengan paspor yang layak digunakan. Pemohon biasanya diminta mengembalikan paspor rusak atau mengajukan surat permohonan penggantian. Dalam beberapa kasus, kantor bisa memberikan surat pengantar atau surat keterangan untuk digunakan sebagai dokumen pendukung.",108,False,7.89,0.5,0.8,20,512,42011
+QA011,dev,Syarat,3,"Jika paspor rusak saat proses penerbitan, kantor imigrasi akan meminta pasangan untuk mengajukan permohonan penggantian paspor baru. Pasangan harus membawa dokumen yang diperlukan, seperti fotokopi KTP, surat keterangan dari kantor imigrasi, dan dokumen lain yang diperlukan. Paspor rusak tidak akan langsung diperbaiki, tetapi akan diganti dengan paspor baru sesuai prosedur yang berlaku.",112,False,7.89,0.5,0.8,20,512,42011
+QA011,dev,Syarat,4,"Jika paspor rusak saat proses penerbitan, kantor imigrasi akan menghentikan proses tersebut dan meminta pemohon untuk mengajukan permohonan baru dengan paspor yang kondisinya baik. Pemohon mungkin juga diminta mengembalikan paspor rusak ke kantor imigrasi untuk penggantian atau pengurusan ulang.",83,False,7.89,0.5,0.8,20,512,42011
+QA011,dev,Syarat,5,"Jika paspor rusak saat proses penerbitan, kantor imigrasi akan meminta penggantian paspor baru. Paspor rusak tidak dapat digunakan untuk proses penerbitan, sehingga pemohon wajib mengajukan permohonan penggantian atau penerbitan paspor baru dengan melampirkan dokumen yang diperlukan, seperti fotokopi KTP, surat keterangan dari pihak terkait, atau dokumen lain yang diminta.",111,False,7.89,0.5,0.8,20,512,42011
+QA012,dev,Syarat,1,"Keadaan kahar (force majeure) yang dapat menjadi alasan penggantian paspor biasa meliputi:
+
+- Bencana alam (misalnya gempa bumi, banjir, kebakaran)  
+- Perang atau konflik berskala besar  
+- Wabah penyakit (seperti pandemi)  
+- Kegagalan sistem transportasi atau jalan yang menghambat perjalanan  
+- Kebijakan pemerintah yang tiba-tiba menghambat keluar masuk negara  
+
+Namun, penggantian paspor biasa karena keadaan kahar **tidak secara otomatis diberikan** dan harus dikonfirmasi oleh kantor paspor terkait. Penggantian biasanya dilakukan jika paspor hilang, rusak, atau diperlukan karena keadaan darurat yang terbukti.",202,False,19.44,0.5,0.8,20,512,42012
+QA012,dev,Syarat,2,"Keadaan kahar (force majeure) yang dapat menjadi alasan penggantian paspor biasa meliputi:
+
+- Bencana alam (misalnya gempa, banjir, kebakaran)  
+- Peristiwa politik atau konflik yang mengganggu perjalanan (misalnya perang, pengungkapan, pembatasan perjalanan)  
+- Kebijakan pemerintah yang tiba-tiba membatasi keluar masuk negara  
+- Kegagalan sistem transportasi atau jaringan komunikasi yang menghambat proses pengiriman  
+
+Namun, perlu dicatat bahwa keadaan kahar **tidak secara otomatis** memungkinkan penggantian paspor biasa. Penggantian paspor biasanya dilakukan karena kehilangan, rusak, atau kebutuhan administratif. Keadaan kahar biasanya menjadi dasar untuk **penundaan atau pengurangan tanggung jawab** dalam proses administrasi, bukan alasan langsung untuk penggantian paspor.",246,False,19.44,0.5,0.8,20,512,42012
+QA012,dev,Syarat,3,"Keadaan kahar (force majeure) yang dapat menjadi alasan penggantian paspor biasa meliputi:
+
+- Bencana alam (misalnya gempa bumi, tsunami, banjir, kekeringan)  
+- Perang atau konflik berskala besar  
+- Wabah penyakit (seperti pandemi)  
+- Kegagalan sistem transportasi atau jaringan komunikasi  
+- Kebijakan pemerintah yang tiba-tiba menghambat perjalanan  
+
+Perlu dicatat bahwa keadaan kahar harus **tidak dapat diprediksi, tidak dapat dihindari, dan tidak dapat diatasi** oleh pihak yang terlibat. Penggantian paspor karena alasan ini biasanya diperlukan jika paspor hilang, rusak, atau tidak dapat digunakan akibat kondisi tersebut.",200,False,19.44,0.5,0.8,20,512,42012
+QA012,dev,Syarat,4,"Keadaan kahar (force majeure) yang dapat menjadi alasan penggantian paspor biasa meliputi:
+
+- Bencana alam (misalnya gempa bumi, tsunami, banjir, kekeringan)  
+- Perang atau konflik berskala besar  
+- Wabah penyakit menular (seperti pandemi)  
+- Kebakaran besar  
+- Kegagalan sistem transportasi atau jalan yang mengganggu perjalanan  
+- Kebijakan pemerintah yang tiba-tiba menghambat keluar masuk negara  
+
+Catatan: Penggantian paspor karena keadaan kahar harus dibuktikan secara resmi dan sesuai dengan ketentuan yang ditetapkan oleh Kementerian Dalam Negeri atau Kepolisian RI.",187,False,19.44,0.5,0.8,20,512,42012
+QA012,dev,Syarat,5,"Keadaan kahar (force majeure) yang dapat menjadi alasan penggantian paspor biasa meliputi:
+
+- Bencana alam (misalnya gempa bumi, banjir, kebakaran)  
+- Perang atau konflik berskala besar  
+- Wabah penyakit (seperti pandemi)  
+- Kebijakan pemerintah yang mengubah aturan perjalanan  
+- Kegagalan logistik atau transportasi yang tidak dapat dihindari  
+
+Penggantian paspor karena keadaan kahar biasanya diberikan jika paspor hilang, rusak, atau dibutuhkan karena kondisi darurat yang tidak bisa diprediksi atau dihindari. Perlu diketahui bahwa kebijakan ini bisa berbeda-beda tergantung pada kebijakan Kementerian Dalam Negeri atau Kepolisian.",204,False,19.44,0.5,0.8,20,512,42012
+QA013,dev,Syarat,1,"Tidak ada tambahan persyaratan khusus untuk penggantian paspor hilang karena keadaan kahar. Persyaratan umumnya meliputi:
+
+- Fotokopi KTP dan surat keterangan kehilangan dari kepolisian  
+- Surat keterangan kehilangan dari kepolisian (dengan catatan kehilangan karena keadaan kahar)  
+- Biaya penggantian paspor  
+
+Namun, jika paspor hilang karena keadaan kahar (misalnya terbakar, terluka, atau rusak akibat bencana), penggantian tetap dilakukan sesuai prosedur standar. Tidak diperlukan dokumen tambahan selain yang wajib.  
+
+Silakan hubungi Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) atau kantor konsul terdekat untuk klarifikasi lebih lanjut.",210,False,16.53,0.5,0.8,20,512,42013
+QA013,dev,Syarat,2,"Tidak ada tambahan persyaratan khusus untuk penggantian paspor hilang karena keadaan kahar. Persyaratan umumnya meliputi:
+
+- Fotokopi KTP dan surat keterangan hilang paspor dari kepolisian (jika ada).  
+- Formulir permohonan penggantian paspor.  
+- Biaya penggantian paspor.  
+
+Namun, jika paspor hilang karena keadaan kahar (misalnya terbakar atau rusak), pemohon tetap harus melampirkan bukti kehilangan dan dokumen pendukung lainnya sesuai ketentuan Kementerian Kebudayaan, Kementerian Hukum dan HAM, atau Direktorat Jenderal Imigrasi.  
+
+Pastikan untuk memeriksa terkini di situs resmi Kemenkumham atau Dinas Imigrasi setempat.",207,False,16.53,0.5,0.8,20,512,42013
+QA013,dev,Syarat,3,"Tidak ada tambahan persyaratan khusus untuk penggantian paspor hilang karena keadaan kahar. Persyaratan umumnya meliputi:
+
+- Fotokopi KTP dan KK  
+- Surat keterangan hilang paspor dari kepolisian (dari kepolisian setempat)  
+- Biaya penggantian paspor  
+- Formulir permohonan penggantian paspor  
+
+Penggantian paspor karena keadaan kahar (seperti terbakar, rusak, atau hilang akibat kejadian darurat) tetap mengikuti prosedur yang sama dengan paspor hilang biasa. Namun, dokumen pendukung seperti surat keterangan kejadian atau laporan kehilangan dari pihak berwenang bisa diminta tergantung kebijakan kantor paspor setempat.  
+
+Saran: Kunjungi Kantor Kepolisian setempat atau Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) untuk informasi terkini.",242,False,16.53,0.5,0.8,20,512,42013
+QA013,dev,Syarat,4,"Tidak ada tambahan persyaratan khusus untuk penggantian paspor hilang karena keadaan kahar. Persyaratan umumnya meliputi:
+
+- Fotokopi KTP dan surat keterangan hilang paspor dari kepolisian  
+- Foto berwarna ukuran 3x4 (2 lembar)  
+- Biaya penggantian paspor  
+- Pernyataan penggantian paspor (dalam bentuk formulir resmi)
+
+Penggantian paspor karena keadaan kahar tetap diatur sesuai ketentuan yang sama dengan paspor hilang secara umum.",142,False,16.53,0.5,0.8,20,512,42013
+QA013,dev,Syarat,5,"Tidak ada tambahan persyaratan khusus untuk penggantian paspor hilang karena keadaan kahar. Persyaratan umumnya meliputi:
+
+- Fotokopi KTP dan KK (jika diperlukan)  
+- Surat keterangan hilang paspor dari kepolisian (dari kepolisian setempat)  
+- Biaya penggantian paspor  
+- Pendaftaran di kantor konsulat atau kantor layanan paspor terdekat  
+
+Untuk keadaan kahar, paspor tetap dianggap hilang, dan proses penggantian dilakukan seperti biasa. Jika ada kejadian khusus (misalnya kebakaran, banjir), bisa diberikan kebijakan khusus oleh kantor paspor, tapi tidak menjadi persyaratan tambahan.  
+
+Silakan hubungi Kantor Kementerian Hukum dan HAM atau kantor paspor terdekat untuk informasi terbaru.",223,False,16.53,0.5,0.8,20,512,42013
+QA014,dev,Syarat,1,"Selain akta kelahiran, akta perkawinan, buku nikah, dan ijazah, dokumen yang dapat dilampirkan sebagai bukti pada penggantian paspor rusak adalah:
+
+- KTP (Kartu Tanda Penduduk)  
+- Surat keterangan dari kepolisian (jika diperlukan, terutama untuk kasus kehilangan atau pencurian)  
+- Fotokopi surat keterangan kerja (jika diperlukan untuk keperluan khusus)  
+- Surat keterangan dari instansi lain (jika diperlukan oleh kantor imigrasi)
+
+Namun, dokumen utama yang biasanya diminta adalah **KTP** dan **akta kelahiran**. Dokumen lain hanya diperlukan jika diminta oleh kantor imigrasi atau sesuai kebijakan lokal.
+
+Catatan: Penggantian paspor biasanya hanya membutuhkan **KTP dan akta kelahiran** sebagai dokumen dasar. Dokumen lain hanya sebagai tambahan jika diperlukan.",240,False,17.06,0.5,0.8,20,512,42014
+QA014,dev,Syarat,2,"Selain akta kelahiran, akta perkawinan, buku nikah, dan ijazah, dokumen yang dapat dilampirkan sebagai bukti pada penggantian paspor rusak adalah:
+
+- Kartu tanda penduduk (KTP)  
+- Surat keterangan dari kepolisian (jika diperlukan)  
+- Fotokopi surat keterangan kerja (jika diperlukan)  
+- Surat keterangan tidak bersalah (jika diperlukan)  
+
+Namun, dokumen tersebut **tidak wajib** dan tergantung pada kebijakan kantor paspor setempat. Biasanya, dokumen yang paling penting adalah **KTP** dan **akta kelahiran**.  
+
+Catatan: Penggantian paspor biasanya hanya membutuhkan **akta kelahiran** dan **KTP**, serta **bukti identitas lain** jika diperlukan.",214,False,17.06,0.5,0.8,20,512,42014
+QA014,dev,Syarat,3,"Selain akta kelahiran, akta perkawinan, buku nikah, dan ijazah, dokumen yang dapat dilampirkan sebagai bukti pada penggantian paspor rusak adalah:
+
+- Kartu tanda penduduk (KTP)  
+- Surat keterangan domisili (jika diperlukan)  
+- Foto berwarna terbaru (bukan bagian dari dokumen)  
+- Surat keterangan dari instansi terkait (jika diperlukan, seperti surat keterangan sakit atau kehilangan)  
+
+Namun, dokumen tersebut **tidak wajib** selain KTP. Penggantian paspor biasanya hanya membutuhkan **akta kelahiran**, **KTP**, dan **foto**. Dokumen lain hanya diperlukan jika ada kebutuhan khusus sesuai ketentuan yang dikeluarkan oleh Kementerian Kebudayaan dan Pariwisata (Kemenkumham) atau Direktorat Jenderal Imigrasi.  
+
+**Catatan:** Pastikan untuk memeriksa syarat terkini di situs resmi Kementerian Hukum dan HAM atau Direktorat Jenderal Imigrasi.",276,False,17.06,0.5,0.8,20,512,42014
+QA014,dev,Syarat,4,"Selain akta kelahiran, akta perkawinan, buku nikah, dan ijazah, dokumen yang dapat dilampirkan sebagai bukti pada penggantian paspor rusak adalah:
+
+- KTP (Kartu Tanda Penduduk)  
+- Surat keterangan dari kepolisian (jika diperlukan)  
+- Fotokopi surat keterangan kerja (jika diperlukan untuk keperluan tertentu)  
+- Surat keterangan dari instansi terkait (misalnya surat keterangan penghasilan, surat keterangan pernikahan dari RT/RW, dll.)
+
+Namun, **dokumen utama yang wajib** untuk penggantian paspor adalah **KTP** dan **akta kelahiran**. Dokumen lain hanya sebagai pendukung jika diminta oleh kantor imigrasi.
+
+Catatan: Untuk penggantian paspor, dokumen yang diperlukan tergantung pada jenis paspor dan kebijakan yang berlaku saat ini. Disarankan untuk memeriksa secara langsung di website resmi Kementerian Hukum dan HAM atau kantor imigrasi terdekat.",270,False,17.06,0.5,0.8,20,512,42014
+QA014,dev,Syarat,5,"Selain akta kelahiran, akta perkawinan, buku nikah, dan ijazah, dokumen yang dapat dilampirkan sebagai bukti pada penggantian paspor rusak adalah:
+
+- KTP (Kartu Tanda Penduduk)  
+- Fotokopi KK (Kartu Keluarga)  
+- Surat keterangan dari kepolisian (jika diperlukan, tergantung kebijakan kantor paspor)  
+
+Namun, dokumen utama yang biasanya diminta adalah **KTP** dan **KK**, karena digunakan untuk memverifikasi identitas dan status kependudukan.  
+
+Catatan: Dokumen seperti ijazah atau akta perkawinan biasanya tidak diperlukan untuk penggantian paspor rusak, kecuali jika ada kebutuhan khusus (misalnya untuk paspor anak atau pasangan).  
+
+**Jawaban singkat:** KTP dan KK.",212,False,17.06,0.5,0.8,20,512,42014
+QA017,dev,Biaya,1,"Biaya beban untuk penggantian paspor yang rusak di Indonesia adalah **Rp 100.000** (seratus ribu rupiah). Biaya ini berlaku untuk penggantian paspor yang rusak atau hilang, tergantung pada jenis paspor (paspor biasa atau paspor khusus).  
+
+Catatan: Biaya ini bisa berubah sesuai kebijakan terkini dari Kementerian Hukum dan HAM atau Direktorat Jenderal Imigrasi. Disarankan untuk memeriksa informasi terbaru di situs resmi Kemenkumham atau Imigrasi.",144,False,13.16,0.5,0.8,20,512,42017
+QA017,dev,Biaya,2,"Biaya beban untuk penggantian paspor yang rusak di Indonesia adalah **Rp 100.000** (seratus ribu rupiah). Biaya ini termasuk dalam biaya administrasi penggantian paspor, dan tidak termasuk biaya fotokopi atau biaya lain yang mungkin dikenakan sesuai kebijakan terkini.  
+
+Catatan: Biaya ini bisa berubah sesuai kebijakan terbaru dari Kementerian Hukum dan HAM atau Direktorat Jenderal Kependudukan dan Pencatatan Sipil. Sebaiknya konfirmasi langsung ke kantor Dinas Kependudukan dan Pencatatan Sipil setempat.",162,False,13.16,0.5,0.8,20,512,42017
+QA017,dev,Biaya,3,"Biaya beban untuk penggantian paspor yang rusak di Indonesia adalah **Rp 100.000** (seratus ribu rupiah). Biaya ini dikenakan jika paspor rusak atau hilang dan harus diganti secara resmi. Namun, biaya ini bisa berubah tergantung kebijakan terkini dari Kementerian Dalam Negeri atau Direktorat Jenderal Imigrasi. Disarankan untuk memeriksa langsung di situs resmi Kemenkumham atau Imigrasi setempat.",127,False,13.16,0.5,0.8,20,512,42017
+QA017,dev,Biaya,4,"Biaya beban untuk penggantian paspor yang rusak di Indonesia adalah **Rp 75.000** (sebagai biaya administrasi).  
+
+Catatan: Biaya ini berlaku untuk paspor yang rusak atau hilang, dan bisa berbeda tergantung jenis paspor (paspor biasa atau paspor khusus). Pastikan untuk memeriksa kebijakan terkini di Kantor Kepolisian atau Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat.",124,False,13.16,0.5,0.8,20,512,42017
+QA017,dev,Biaya,5,"Biaya beban untuk penggantian paspor yang rusak di Indonesia adalah **Rp 100.000** (seratus ribu rupiah). Biaya ini dikenakan jika paspor rusak dan perlu diganti, termasuk biaya penggantian dokumen yang dikeluarkan oleh Kementerian Hukum dan HAM melalui Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil).",104,False,13.16,0.5,0.8,20,512,42017
+QA023,dev,Syarat,1,"Dalam layanan pengubahan data paspor, yang dapat diubah hanya terbatas pada data yang **tidak mengubah identitas pribadi secara utama**, seperti:
+
+- Nama tempat tinggal  
+- Alamat email  
+- Nomor telepon  
+- Jenis kelamin (dalam beberapa kasus, tergantung kebijakan)  
+- Tanggal lahir (dengan syarat ada dokumen pendukung)  
+
+Namun, **data yang tidak boleh diubah** meliputi:
+
+- Nama pemegang paspor  
+- Nomor paspor  
+- Kewarganegaraan  
+- Tanggal kelahiran (jika berubah, harus melalui proses penggantian paspor baru)  
+
+Perubahan data harus dilakukan melalui **proses resmi** dan **dengan dokumen pendukung yang valid**. Pengubahan data tidak termasuk perubahan nama atau kewarganegaraan tanpa proses penggantian paspor secara utuh.  
+
+*Catatan: Kebijakan bisa berubah, sebaiknya konfirmasi langsung ke Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) atau Kantor Kepolisian Negara Republik Indonesia (Kepolisian).*",289,False,17.47,0.5,0.8,20,512,42023
+QA023,dev,Syarat,2,"Dalam layanan pengubahan data paspor, yang dapat diubah hanya mencakup data yang **tidak mengubah identitas pribadi secara utama**, seperti:
+
+- Nama tempat tinggal  
+- Alamat email  
+- Nomor telepon  
+- Jenis kelamin (dalam beberapa kasus, jika ada perubahan resmi dan dokumen pendukung)  
+
+Namun, **data yang tidak dapat diubah** antara lain:  
+- Nama lengkap (kecuali ada kesalahan ketik atau perubahan resmi karena alasan hukum)  
+- Nomor paspor  
+- Tanggal lahir  
+- Kewarganegaraan  
+- Foto dan tanda tangan  
+
+Perubahan data harus dilakukan dengan **dokumen pendukung resmi** dan sesuai prosedur yang ditetapkan oleh Kementerian Hukum dan HAM.  
+
+Catatan: Pengubahan data paspor biasanya dilakukan melalui **pengajuan perubahan data secara resmi**, bukan secara langsung di layanan publik.",238,False,17.47,0.5,0.8,20,512,42023
+QA023,dev,Syarat,3,"Dalam layanan pengubahan data paspor, data identitas yang dapat diubah meliputi:
+
+- Nama lengkap  
+- Jenis kelamin  
+- Tempat lahir  
+- Tanggal lahir  
+- Kewarganegaraan  
+
+Catatan: Perubahan data harus sesuai dengan ketentuan hukum dan prosedur yang berlaku, serta biasanya memerlukan dokumen pendukung dan persetujuan resmi.",101,False,17.47,0.5,0.8,20,512,42023
+QA023,dev,Syarat,4,"Dalam layanan pengubahan data paspor, yang dapat diubah hanya mencakup data yang **tidak mengubah identitas pribadi secara utama**, seperti:
+
+- Nama tempat tinggal  
+- Alamat email  
+- Nomor telepon  
+- Tanggal lahir (dengan syarat tidak mengubah identitas dasar)  
+- Jenis kelamin (dengan syarat sesuai dengan data resmi)  
+
+Namun, **data yang tidak dapat diubah** antara lain:  
+- Nama lengkap (jika berbeda dengan data kependudukan)  
+- Nomor paspor  
+- Kewarganegaraan  
+- Tanggal penerbitan atau tanggal kedaluwarsa  
+
+Perubahan harus sesuai dengan ketentuan hukum dan dilakukan melalui prosedur resmi di kantor kependudukan atau kantor paspor terkait.",198,False,17.47,0.5,0.8,20,512,42023
+QA023,dev,Syarat,5,"Dalam layanan pengubahan data paspor, data identitas yang dapat diubah meliputi:
+
+- Nama pemegang paspor  
+- Jenis kelamin  
+- Tanggal lahir  
+- Alamat  
+
+Namun, perubahan ini hanya diperbolehkan dalam kondisi tertentu dan harus disetujui oleh pihak berwenang. Perubahan data seperti ini biasanya memerlukan dokumen pendukung dan proses verifikasi yang ketat.  
+
+Catatan: Perubahan data paspor tidak termasuk nama orang tua, agama, atau status pernikahan.",133,False,17.47,0.5,0.8,20,512,42023
+QA032,dev,Syarat,1,"Dalam persyaratan paspor anak di bawah 17 tahun, yang diperlukan adalah **KTP orang tua atau wali**.",32,False,2.68,0.5,0.8,20,512,42032
+QA032,dev,Syarat,2,"Dalam persyaratan paspor anak di bawah 17 tahun, diperlukan **KTP orang tua atau wali** yang menjadi penanggung jawab.",38,False,2.68,0.5,0.8,20,512,42032
+QA032,dev,Syarat,3,"Dalam persyaratan paspor anak di bawah 17 tahun, yang diperlukan adalah **KTP orang tua atau wali**.",32,False,2.68,0.5,0.8,20,512,42032
+QA032,dev,Syarat,4,"Dalam persyaratan paspor anak di bawah 17 tahun, yang diperlukan adalah **KTP orang tua atau wali**.",32,False,2.68,0.5,0.8,20,512,42032
+QA032,dev,Syarat,5,"Dalam persyaratan paspor anak di bawah 17 tahun, diperlukan **KTP orang tua atau wali** yang menjadi penanggung jawab.",38,False,2.68,0.5,0.8,20,512,42032
+QA033,dev,Syarat,1,"Dalam permohonan paspor anak di bawah 17 tahun, orang tua harus melampirkan:
+
+1. **Kartu Keluarga (KK)** – yang mencantumkan nama dan hubungan orang tua dengan anak.  
+2. **Kartu Tanda Penduduk (KTP) orang tua** – sebagai bukti identitas.  
+3. **Akta Kelahiran anak** – sebagai bukti kelahiran.  
+
+Jika salah satu orang tua tidak bisa hadir, dokumen tersebut dapat dilengkapi dengan surat keterangan dari pihak lain yang berwenang (misalnya, surat keterangan dari pihak sekolah atau instansi terkait).  
+
+Catatan: Dokumen-dokumen ini harus valid dan masih berlaku.",172,False,10.52,0.5,0.8,20,512,42033
+QA033,dev,Syarat,2,"Dalam permohonan paspor anak di bawah 17 tahun, orang tua harus melampirkan:
+
+1. **Kartu Keluarga (KK)** – yang mencantumkan anak dan orang tua sebagai anggota keluarga.  
+2. **Kartu Tanda Penduduk (KTP) orang tua** – sebagai bukti identitas.  
+3. **Akta Kelahiran anak** – sebagai bukti kelahiran.  
+
+Jika salah satu orang tua tidak dapat hadir, bisa disertai surat keterangan dari pihak lain (misalnya wali atau pengasuh) yang diakui oleh instansi terkait.  
+
+Catatan: Dokumen harus valid dan masih berlaku.",161,False,10.52,0.5,0.8,20,512,42033
+QA033,dev,Syarat,3,"Dalam permohonan paspor anak di bawah 17 tahun, orang tua harus melampirkan:
+
+1. **Kartu Keluarga (KK)** – yang mencantumkan anak dan orang tua sebagai anggota keluarga.  
+2. **Kartu Identitas Orang Tua (KTP)** – sebagai bukti identitas orang tua.  
+3. **Akta Kelahiran Anak** – sebagai bukti kelahiran anak.  
+
+Jika salah satu orang tua tidak bisa hadir, dokumen tersebut dapat dilengkapi dengan surat keterangan dari pihak lain (misalnya wali atau pengasuh) yang diterbitkan oleh instansi terkait.  
+
+Catatan: Dokumen harus valid dan belum kadaluarsa.",170,False,10.52,0.5,0.8,20,512,42033
+QA033,dev,Syarat,4,"Dalam permohonan paspor anak di bawah 17 tahun, orang tua harus melampirkan:
+
+1. **Kartu Keluarga (KK)** – yang mencantumkan nama dan hubungan orang tua dengan anak.  
+2. **Kartu Identitas Orang Tua (KTP)** – sebagai bukti identitas orang tua.  
+3. **Surat Keterangan Pernikahan (jika ada)** – jika orang tua berbeda, untuk membuktikan hubungan perkawinan.  
+
+Catatan: Jika anak di bawah 14 tahun, orang tua harus menjadi wali yang mengajukan permohonan.",142,False,10.52,0.5,0.8,20,512,42033
+QA033,dev,Syarat,5,"Dalam permohonan paspor anak di bawah 17 tahun, orang tua harus melampirkan:
+
+1. **Kartu Keluarga (KK)** – yang mencantumkan anak dan orang tua sebagai anggota keluarga.  
+2. **Kartu Identitas Orang Tua (KTP)** – kedua orang tua (jika ada).  
+3. **Akta Kelahiran Anak** – yang tercantum nama, tanggal lahir, dan data orang tua.  
+
+Jika salah satu orang tua tidak hadir atau tidak dapat memberikan dokumen, bisa disertai surat keterangan dari pihak yang berwenang (misalnya, surat keterangan dari pengadilan atau kecamatan).  
+
+Catatan: Dokumen harus valid dan terbaru.",171,False,10.52,0.5,0.8,20,512,42033
+QA037,dev,Syarat,1,"Calon pekerja migran Indonesia **tidak membutuhkan surat rekomendasi** untuk permohonan paspor.  
+
+Permohonan paspor dikeluarkan oleh **Kementerian Kesehatan** melalui **Kantor Pelayanan Kepolisian Negara Republik Indonesia (Polda)** atau **Kantor Pos** terdekat, tergantung jenis paspor dan prosedur yang berlaku.  
+
+Namun, untuk proses **pembiayaan atau pendaftaran pekerja migran**, surat rekomendasi mungkin dibutuhkan oleh **kantor imigrasi atau perusahaan penyedia kerja**, bukan untuk paspor.  
+
+Jadi, **surat rekomendasi tidak diperlukan untuk permohonan paspor**.",179,False,11.28,0.5,0.8,20,512,42037
+QA037,dev,Syarat,2,"Calon pekerja migran Indonesia **tidak perlu surat rekomendasi** untuk permohonan paspor.  
+
+Paspor diterbitkan oleh **Kementerian Dalam Negeri** melalui **Kantor Pelayanan Keimigrasian (Imigrasi)** di tingkat provinsi atau kota.  
+
+Surat rekomendasi biasanya dibutuhkan untuk proses **perekrutan atau pendaftaran sebagai pekerja migran**, bukan untuk permohonan paspor.",114,False,11.28,0.5,0.8,20,512,42037
+QA037,dev,Syarat,3,"Calon pekerja migran Indonesia **tidak perlu surat rekomendasi** untuk permohonan paspor.  
+
+Permohonan paspor dilakukan secara **individual** oleh warga negara Indonesia, dan paspor diterbitkan oleh **Kementerian Dalam Negeri** melalui **Kantor Pelayanan Kepolisian Negara Republik Indonesia (Polda/Polres)**.  
+
+Surat rekomendasi biasanya dibutuhkan untuk **proses pendaftaran sebagai pekerja migran**, bukan untuk permohonan paspor.  
+
+Jadi, jawabannya:  
+**Tidak dibutuhkan surat rekomendasi untuk permohonan paspor. Paspor diterbitkan oleh Kemenkumham melalui Polda/Polres.**",180,False,11.28,0.5,0.8,20,512,42037
+QA037,dev,Syarat,4,"Calon pekerja migran Indonesia **tidak membutuhkan surat rekomendasi** untuk permohonan paspor.  
+
+Permohonan paspor dilakukan secara **langsung oleh calon pekerja migran** ke **Kantor Kepolisian Negara Republik Indonesia (Polri)** di tempat tinggalnya.  
+
+Surat rekomendasi biasanya dibutuhkan untuk **proses pendaftaran sebagai pekerja migran**, bukan untuk paspor. Surat tersebut biasanya dikeluarkan oleh **perusahaan atau instansi yang mengajak bekerja di luar negeri**.  
+
+Jadi, **tidak ada surat rekomendasi yang dibutuhkan untuk paspor**.",159,False,11.28,0.5,0.8,20,512,42037
+QA037,dev,Syarat,5,"Calon pekerja migran Indonesia **tidak perlu** surat rekomendasi untuk permohonan paspor.  
+
+Paspor diterbitkan oleh **Kementerian Dalam Negeri** melalui **Kantor Pelayanan Keimigrasian (KPK)** di setiap daerah.  
+
+Surat rekomendasi biasanya dibutuhkan untuk proses **perekrutan atau pengajuan visa kerja**, bukan untuk permohonan paspor.",107,False,11.28,0.5,0.8,20,512,42037
+QA044,dev,Syarat,1,"Jika paspor biasa hilang atau rusak karena musibah seperti kebakaran, kebanjiran, atau gempa bumi, pemerintah dapat memberikan **paspor darurat (emergency passport)** atau **surat keterangan kehilangan paspor**. Paspor darurat diberikan untuk memungkinkan pemegang paspor tetap melakukan perjalanan dalam keadaan darurat. Permohonan harus diajukan ke kantor Kementerian Luar Negeri atau kantor konsul terdekat.",121,False,13.55,0.5,0.8,20,512,42044
+QA044,dev,Syarat,2,"Jika paspor biasa hilang atau rusak karena musibah seperti kebakaran, kebanjiran, atau gempa bumi, pemerintah dapat memberikan **paspor darurat** (disebut juga paspor sementara) sebagai pengganti. Paspor darurat ini diberikan untuk memudahkan perjalanan dalam situasi darurat dan biasanya dikeluarkan oleh Kementerian Hukum dan HAM atau Dinas Kependudukan dan Pencatatan Sipil setempat.",118,False,13.55,0.5,0.8,20,512,42044
+QA044,dev,Syarat,3,"Jika paspor biasa hilang atau rusak karena musibah seperti kebakaran, kebanjiran, atau gempa bumi, pemerintah dapat mengeluarkan **paspor darurat** atau **surat keterangan kehilangan paspor**. Paspor darurat diberikan untuk memudahkan perjalanan dalam situasi darurat, dan biasanya dikeluarkan oleh Kementerian Kehakiman atau Dinas Kependudukan dan Pencatatan Sipil setempat.",114,False,13.55,0.5,0.8,20,512,42044
+QA044,dev,Syarat,4,"Jika paspor biasa hilang atau rusak karena musibah seperti kebakaran, kebanjiran, atau gempa bumi, pemerintah dapat memberikan **paspor darurat** atau **surat keterangan kehilangan paspor**. Paspor darurat biasanya diberikan untuk keperluan perjalanan darurat, dan harus dilampirkan dengan dokumen pendukung seperti surat keterangan kejadian dari pihak berwenang (misalnya kepolisian atau badan penanggulangan bencana).",125,False,13.55,0.5,0.8,20,512,42044
+QA044,dev,Syarat,5,"Jika paspor biasa hilang atau rusak karena musibah seperti kebakaran, kebanjiran, atau gempa bumi, pemerintah dapat mengeluarkan **paspor darurat** atau **surat keterangan kehilangan paspor**. Paspor darurat biasanya diberikan untuk memungkinkan pemegang paspor tetap bepergian dalam situasi darurat, dengan proses yang lebih cepat. Namun, paspor darurat ini tidak selalu sama dengan paspor biasa dan mungkin memiliki batas waktu atau ketentuan khusus.  
+
+Pemegang paspor harus segera melaporkan kehilangan atau kerusakan ke **Kantor Kepolisian setempat** dan **Kedutaan Besar/Perwakilan Indonesia di luar negeri** atau **Kantor Pelayanan Kepelatihan dan Pelayanan Paspor (KPPA)** untuk proses penggantian resmi.",218,False,13.55,0.5,0.8,20,512,42044
+QA045,dev,Durasi,1,"Penggantian paspor biasa dapat diajukan jika masa berlaku paspor akan habis, yaitu kurang dari **6 bulan**.",36,False,2.49,0.5,0.8,20,512,42045
+QA045,dev,Durasi,2,"Penggantian paspor biasa dapat diajukan jika masa berlaku paspor akan habis, yaitu kurang dari **6 bulan**.",36,False,2.49,0.5,0.8,20,512,42045
+QA045,dev,Durasi,3,"Penggantian paspor biasa dapat diajukan jika masa berlaku paspor akan habis, yaitu kurang dari **6 bulan**.",36,False,2.49,0.5,0.8,20,512,42045
+QA045,dev,Durasi,4,"Penggantian paspor biasa dapat diajukan jika masa berlaku paspor akan habis, yaitu kurang dari **6 bulan**.",36,False,2.49,0.5,0.8,20,512,42045
+QA045,dev,Durasi,5,"Penggantian paspor biasa dapat diajukan jika masa berlaku paspor akan habis, yaitu kurang dari **6 bulan**.",36,False,2.49,0.5,0.8,20,512,42045
+QA046,dev,Syarat,1,"Untuk penggantian paspor biasa yang hilang, diperlukan **Surat Pernyataan Hilang** dari pihak pemilik paspor (warga negara Indonesia) yang diajukan ke **Kantor Kepolisian Setempat** (Polsek atau Polres terdekat).  
+
+Setelah itu, surat tersebut akan digunakan sebagai dasar untuk mengajukan permohonan penggantian paspor ke **Kementerian Kebudayaan dan Pariwisata** atau **Kantor Kepolisian yang berwenang** (biasanya di Dinas Kependudukan dan Pencatatan Sipil atau Kantor Imigrasi).  
+
+Namun, secara umum, prosesnya dimulai dengan **surat pernyataan hilang** ke **polisi**, lalu dilanjutkan dengan pengajuan ke **Kantor Imigrasi**.  
+
+Jadi, surat yang diperlukan:  
+✅ **Surat Pernyataan Hilang Paspor** → dari **Pihak Pemilik Paspor** → ke **Kepolisian Setempat**.",252,False,20.53,0.5,0.8,20,512,42046
+QA046,dev,Syarat,2,"Untuk penggantian paspor biasa yang hilang, diperlukan **Surat Pernyataan Hilang** yang dikeluarkan oleh **pemilik paspor** (biasanya diserahkan ke kantor Kepolisian setempat) dan **surat keterangan dari Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** atau **dokumen identitas lain yang sah**.  
+
+Namun, secara umum, proses penggantian paspor hilang dilakukan dengan:
+
+1. **Surat Pernyataan Hilang Paspor** (dibuat oleh pemilik paspor).
+2. **Surat Keterangan Hilang dari Kepolisian** (dari Polsek setempat).
+3. **Foto dan dokumen identitas lain** (seperti KTP).
+
+Setelah itu, paspor baru dikeluarkan oleh **Kementerian Luar Negeri** melalui **Kantor Pelayanan Kepelatihan dan Pelayanan Paspor (KPP paspor)**.
+
+> Catatan: Paspor biasa tidak perlu surat dari pihak ketiga, hanya surat pernyataan dan surat keterangan hilang dari polisi.",275,False,20.53,0.5,0.8,20,512,42046
+QA046,dev,Syarat,3,"Untuk penggantian paspor biasa yang hilang, diperlukan **Surat Pernyataan Hilang** yang dikeluarkan oleh **pemilik paspor** (biasanya diisi oleh diri sendiri) dan **dibuat di kantor kecamatan atau desa** terdekat. Selain itu, harus disertai dokumen pendukung seperti:
+
+- KTP  
+- Fotokopi KTP  
+- Surat keterangan hilang dari RT/RW (jika diminta)  
+- Foto berwarna ukuran 3x4 (2 lembar)  
+
+Setelah itu, paspor hilang dikirim ke **Kantor Kepolisian Resor** atau **Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** setempat untuk dilaporkan hilang, lalu dilanjutkan ke **Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemenparekraf)** atau **Kementerian Luar Negeri** tergantung jenis paspor.  
+
+Namun, secara umum, proses penggantian paspor hilang dilakukan melalui **Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** atau **Kantor Pelayanan Kepolisian (Polsek)**.  
+
+Catatan: Paspor biasa (bukan paspor diplomatik) biasanya diganti melalui Dukcapil atau Kantor Imigrasi.",335,False,20.53,0.5,0.8,20,512,42046
+QA046,dev,Syarat,4,"Untuk penggantian paspor biasa yang hilang, diperlukan **Surat Pernyataan Hilang** yang dikeluarkan oleh **Kepala Kantor Kementerian Kebudayaan dan Pariwisata (Kemenkumham)** atau **Kantor Kepolisian Setempat**.  
+
+Namun, secara umum, proses penggantian paspor hilang memerlukan:
+
+1. **Surat Pernyataan Hilang Paspor** (dibuat oleh pemilik paspor dan diserahkan ke kantor imigrasi).
+2. **Surat Keterangan dari Kantor Imigrasi** (jika diperlukan).
+3. **Bukti identitas** (KTP).
+4. **Foto berwarna**.
+5. **Biaya administrasi**.
+
+Catatan: Paspor biasa yang hilang biasanya diganti melalui **Kantor Imigrasi** atau **Kantor Kementerian Luar Negeri** terdekat.
+
+**Catatan penting**: Paspor hilang harus dilaporkan secepatnya ke **Kantor Imigrasi** setempat.",259,False,20.53,0.5,0.8,20,512,42046
+QA046,dev,Syarat,5,"Untuk penggantian paspor biasa yang hilang, diperlukan **Surat Pernyataan Kerugian** dari pihak pemilik paspor (biasanya diserahkan langsung ke kantor Kepolisian atau Dinas Kependudukan dan Pencatatan Sipil setempat).  
+
+Namun, secara umum, proses penggantian paspor hilang dilakukan melalui **Kantor Kepolisian** atau **Kantor Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** setempat, dan dokumen utama yang dibutuhkan adalah:
+
+- Surat Pernyataan Kerugian (dibuat oleh pemilik paspor)
+- Fotokopi KTP
+- Fotokopi surat keterangan kerja (jika diperlukan)
+- Foto berwarna ukuran 3x4 (2 lembar)
+
+Setelah itu, paspor baru dikeluarkan oleh **Kementerian Kebudayaan, Pariwisata, dan Kepemudaan** melalui **Kantor Kedutaan atau Kedubes** atau **Kantor Pelayanan Paspor** terdekat.  
+
+Catatan: Paspor biasa tidak bisa diganti langsung tanpa proses kerugian.",291,False,20.53,0.5,0.8,20,512,42046
+QA047,dev,Syarat,1,"Selain surat laporan kehilangan, dokumen yang umum dilampirkan untuk penggantian paspor hilang antara lain:
+
+1. Fotokopi KTP pemilik paspor  
+2. Fotokopi surat keterangan kehilangan (dari kepolisian atau instansi terkait)  
+3. Surat keterangan dari pekerjaan (jika berlaku)  
+4. Foto berwarna terbaru (2×4 cm)  
+5. Formulir permohonan penggantian paspor  
+
+Catatan: Syarat dan dokumen bisa berbeda tergantung kewarganegaraan dan kebijakan kantor paspor setempat.",154,False,12.01,0.5,0.8,20,512,42047
+QA047,dev,Syarat,2,"Selain surat laporan kehilangan, dokumen yang umum dilampirkan untuk penggantian paspor hilang antara lain:
+
+1. Fotokopi KTP  
+2. Fotokopi surat keterangan kehilangan dari kepolisian (dari polisi setempat)  
+3. Fotokopi paspor lama (jika tersedia)  
+4. Surat keterangan dari instansi terkait (jika diperlukan, seperti surat dari pekerjaan atau sekolah)  
+5. Foto berwarna terbaru (2x4 cm)  
+
+Catatan: Syarat dan dokumen bisa berbeda tergantung kebijakan Kemenkumham atau kantor paspor setempat. Sebaiknya periksa di website resmi Kementerian Hukum dan HAM atau kantor paspor terdekat.",193,False,12.01,0.5,0.8,20,512,42047
+QA047,dev,Syarat,3,"Selain surat laporan kehilangan, dokumen yang umum dilampirkan untuk penggantian paspor hilang antara lain:
+
+1. Fotokopi KTP pemilik paspor  
+2. Fotokopi surat keterangan kehilangan dari kepolisian (dari polsek terdekat)  
+3. Fotokopi paspor lama (jika masih ada)  
+4. Surat keterangan dari pekerjaan atau institusi (jika diperlukan)  
+5. Formulir permohonan penggantian paspor (dari kantor imigrasi)  
+
+Catatan: Syarat dan dokumen bisa berbeda tergantung kebijakan kantor imigrasi setempat.",161,False,12.01,0.5,0.8,20,512,42047
+QA047,dev,Syarat,4,"Selain surat laporan kehilangan, dokumen yang umum dilampirkan untuk penggantian paspor hilang antara lain:
+
+1. Fotokopi KTP  
+2. Fotokopi surat keterangan kehilangan dari kepolisian (dari polsek setempat)  
+3. Foto berwarna terbaru (2×4 cm)  
+4. Formulir permohonan penggantian paspor (dari Dinas Kependudukan dan Pencatatan Sipil)  
+5. Surat keterangan dari instansi atau pekerjaan (jika diperlukan, tergantung kebijakan daerah)  
+
+Catatan: Syarat dan prosedur bisa berbeda tergantung daerah dan jenis paspor (baru atau lama). Sebaiknya konfirmasi ke kantor Dinas Kependudukan setempat.",196,False,12.01,0.5,0.8,20,512,42047
+QA047,dev,Syarat,5,"Selain surat laporan kehilangan, dokumen yang umum dilampirkan untuk penggantian paspor hilang antara lain:
+
+1. Fotokopi KTP pemilik paspor  
+2. Fotokopi surat keterangan kehilangan dari kepolisian (surat laporan kehilangan)  
+3. Fotokopi paspor lama (jika masih tersedia)  
+4. Foto berwarna terbaru (2x4 cm)  
+5. Formulir permohonan penggantian paspor  
+
+Catatan: Syarat dan prosedur bisa berbeda tergantung wilayah dan jenis paspor (dalam negeri atau luar negeri). Sebaiknya cek di situs resmi Kemenkumham atau kantor Dinas Kependudukan dan Pencatatan Sipil setempat.",189,False,12.01,0.5,0.8,20,512,42047
+QA050,dev,Instansi,1,Permohonan penggantian paspor bagi anak WNI yang lahir di luar wilayah Indonesia diajukan kepada **Kedutaan Besar atau Konsulat Republik Indonesia di negara tersebut**.,48,False,2.97,0.5,0.8,20,512,42050
+QA050,dev,Instansi,2,Permohonan penggantian paspor bagi anak WNI yang lahir di luar wilayah Indonesia diajukan kepada **Kedutaan Besar atau Kedutaan Negara Indonesia di negara tersebut**.,47,False,2.97,0.5,0.8,20,512,42050
+QA050,dev,Instansi,3,Permohonan penggantian paspor bagi anak WNI yang lahir di luar wilayah Indonesia diajukan kepada **Kedutaan Besar atau Konsulat Republik Indonesia di negara tersebut**.,48,False,2.97,0.5,0.8,20,512,42050
+QA050,dev,Instansi,4,Permohonan penggantian paspor bagi anak WNI yang lahir di luar wilayah Indonesia diajukan kepada **Kedutaan Besar atau Kedutaan Negara Indonesia di negara tersebut**.,47,False,2.97,0.5,0.8,20,512,42050
+QA050,dev,Instansi,5,Permohonan penggantian paspor bagi anak WNI yang lahir di luar wilayah Indonesia diajukan kepada **Kedutaan Besar atau Kedutaan Negara Indonesia di negara tersebut**.,47,False,2.97,0.5,0.8,20,512,42050
+QA067,dev,Syarat,1,"Untuk penerbitan KTP-el baru karena KTP-el hilang bagi WNI, yang dilampirkan adalah **Surat Keterangan Hilangnya KTP-el** yang dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.",68,False,5.01,0.5,0.8,20,512,42067
+QA067,dev,Syarat,2,"Untuk penerbitan KTP-el baru karena KTP-el hilang bagi WNI, yang dilampirkan adalah **Surat Keterangan Hilangnya KTP-el** dari Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.",63,False,5.01,0.5,0.8,20,512,42067
+QA067,dev,Syarat,3,"Untuk penerbitan KTP-el baru karena KTP-el hilang bagi WNI, yang dilampirkan adalah **Surat Keterangan Hilangnya KTP-el** dari kepolisian atau instansi terkait.",50,False,5.01,0.5,0.8,20,512,42067
+QA067,dev,Syarat,4,"Untuk penerbitan KTP-el baru karena KTP-el hilang bagi WNI, yang dilampirkan adalah **Surat Keterangan Hilangnya KTP-el** yang dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.",68,False,5.01,0.5,0.8,20,512,42067
+QA067,dev,Syarat,5,"Untuk penerbitan KTP-el baru karena KTP-el hilang bagi WNI, yang dilampirkan adalah **Surat Keterangan Hilangnya KTP-el** yang dikeluarkan oleh Kantor Kelurahan atau Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.",73,False,5.01,0.5,0.8,20,512,42067
+QA068,dev,Syarat,1,"Untuk pindah datang antar kabupaten/kota/provinsi bagi WNI, dokumen yang dilampirkan untuk KTP-el baru adalah **Surat Pindah** yang dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) tempat tinggal baru.",72,False,7.51,0.5,0.8,20,512,42068
+QA068,dev,Syarat,2,"Untuk pindah datang antar kabupaten/kota/provinsi bagi WNI, dokumen yang dilampirkan untuk KTP-el baru adalah **Surat Pindah Domisili** (dari Dinas Kependudukan dan Pencatatan Sipil tempat asal) dan **Surat Keterangan Pindah** (dari Dinas Kependudukan dan Pencatatan Sipil tempat tujuan).  
+
+Catatan: KTP-el tidak memerlukan dokumen tambahan selain surat-surat tersebut untuk proses pindah datang.",129,False,7.51,0.5,0.8,20,512,42068
+QA068,dev,Syarat,3,"Untuk pindah datang antar kabupaten/kota/provinsi bagi WNI, dokumen yang dilampirkan untuk KTP-el baru adalah **Surat Pindah Domisili** yang dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) tempat tinggal baru.",75,False,7.51,0.5,0.8,20,512,42068
+QA068,dev,Syarat,4,"Untuk pemohon KTP-el baru karena pindah antar kabupaten/kota/provinsi bagi WNI, yang dilampirkan adalah **Surat Keterangan Pindah (SKP)** dari Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) tempat asal dan tempat tujuan.  
+
+Catatan: SKP ini harus diterbitkan oleh Disdukcapil setempat dan diperlukan sebagai bukti perpindahan tempat tinggal.",112,False,7.51,0.5,0.8,20,512,42068
+QA068,dev,Syarat,5,"Untuk pindah datang antar kabupaten/kota/provinsi bagi WNI, dokumen yang dilampirkan untuk KTP-el baru adalah **Surat Pindah Domisili** yang dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) tempat tinggal baru.",75,False,7.51,0.5,0.8,20,512,42068
+QA073,dev,Durasi,1,Masa berlaku KIA baru untuk anak yang berusia kurang dari 5 tahun berlaku hingga usia **5 tahun**.,32,False,2.08,0.5,0.8,20,512,42073
+QA073,dev,Durasi,2,Masa berlaku KIA baru untuk anak yang berusia kurang dari 5 tahun berlaku hingga usia **5 tahun**.,32,False,2.08,0.5,0.8,20,512,42073
+QA073,dev,Durasi,3,Masa berlaku KIA baru untuk anak yang berusia kurang dari 5 tahun berlaku sampai usia **5 tahun**.,32,False,2.08,0.5,0.8,20,512,42073
+QA073,dev,Durasi,4,Masa berlaku KIA baru untuk anak yang berusia kurang dari 5 tahun berlaku sampai usia **5 tahun**.,32,False,2.08,0.5,0.8,20,512,42073
+QA073,dev,Durasi,5,Masa berlaku KIA baru untuk anak yang berusia kurang dari 5 tahun berlaku **sampai usia 5 tahun**.,33,False,2.08,0.5,0.8,20,512,42073
+QA074,dev,Durasi,1,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak berusia 5 tahun adalah **selama 5 tahun dari tanggal penerbitan**. Jika KIA tidak diperbarui atau diperpanjang, maka akan kedaluwarsa setelah 5 tahun. Anak yang sudah berusia 5 tahun tetap bisa memperpanjang KIA, namun harus melalui proses pendaftaran ulang di Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.",126,False,9.77,0.5,0.8,20,512,42074
+QA074,dev,Durasi,2,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak berusia 5 tahun adalah **selama 5 tahun dari tanggal penerbitan**. Jika KIA tidak diperbarui atau diperpanjang, maka akan kedaluwarsa setelah 5 tahun. Anak yang berusia 5 tahun harus memiliki KIA yang masih berlaku untuk bisa mengikuti pendidikan formal dan kegiatan lainnya.",100,False,9.77,0.5,0.8,20,512,42074
+QA074,dev,Durasi,3,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak berusia 5 tahun adalah **selama 5 tahun dari tanggal penerbitan**, atau sampai anak berusia 10 tahun, tergantung pada ketentuan yang berlaku saat ini. Namun, KIA biasanya diperbarui saat anak berusia 5 tahun atau saat anak mencapai usia 10 tahun, tergantung kebijakan pemerintah.  
+
+Jadi, **KIA berlaku hingga anak berusia 10 tahun**. Setelah itu, harus diperbarui dengan Kartu Tanda Penduduk (KTP) anak.",154,False,9.77,0.5,0.8,20,512,42074
+QA074,dev,Durasi,4,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak berusia 5 tahun adalah **selama 5 tahun dari tanggal penerbitan**. Jika KIA tidak diperpanjang, maka akan kedaluwarsa setelah 5 tahun. Anak yang berusia 5 tahun masih bisa menggunakan KIA hingga masa berlakunya habis, namun perlu diperbarui jika ingin digunakan di masa depan.",103,False,9.77,0.5,0.8,20,512,42074
+QA074,dev,Durasi,5,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak berusia 5 tahun adalah **selama 5 tahun dari tanggal penerbitan**, atau sampai anak berusia **15 tahun**, yang mana KIA berlaku hingga usia 15 tahun. Jika anak sudah berusia 15 tahun, KIA harus diperbarui atau diganti dengan KTP anak.",93,False,9.77,0.5,0.8,20,512,42074
+QA075,dev,Syarat,1,"Foto anak yang dibutuhkan untuk KIA anak usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3x4 cm, dengan latar belakang putih atau terang, dan anak harus berdiri dengan pakaian rapi, wajah terlihat jelas, tanpa topi atau aksesori yang mengganggu. Foto harus segar dan tidak terlalu tua.",98,False,8.49,0.5,0.8,20,512,42075
+QA075,dev,Syarat,2,"Foto anak yang dibutuhkan untuk KIA anak usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3x4 cm, dengan latar belakang putih atau warna netral, dan anak berpakaian rapi, terlihat sehat, serta tidak memakai aksesori yang mengganggu. Foto harus jelas, tidak terdistorsi, dan menunjukkan wajah anak secara utuh.",104,False,8.49,0.5,0.8,20,512,42075
+QA075,dev,Syarat,3,"Foto anak yang dibutuhkan untuk KIA (Kartu Identitas Anak) usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3,5 cm x 4,5 cm, berformat digital (PNG atau JPG), dengan latar belakang putih, dan anak berpakaian rapi, wajah terlihat jelas, tidak terlalu berubah ekspresi, serta tidak memakai aksesori yang mengganggu. Foto harus baru, tidak lebih dari 1 hari sebelum pengisian KIA.",131,False,8.49,0.5,0.8,20,512,42075
+QA075,dev,Syarat,4,"Foto anak yang dibutuhkan untuk KIA (Kartu Identitas Anak) usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3,5 cm x 4,5 cm, berformat digital (JPEG), dengan latar belakang putih, dan anak berpakaian rapi, wajah terlihat jelas, tanpa topi atau aksesori yang mengganggu. Foto harus segar, tidak terlalu tua, dan tidak mengandung modifikasi.",119,False,8.49,0.5,0.8,20,512,42075
+QA075,dev,Syarat,5,"Foto anak yang dibutuhkan untuk KIA (Kartu Identitas Anak) usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3x4 cm, berlatar belakang putih, dengan latar belakang terang, dan anak berpakaian rapi, terlihat wajahnya jelas, tidak terlalu berdiri atau bergerak. Foto harus berwarna, tidak hitam-putih, dan tidak memakai aksesori yang mengganggu wajah.",126,False,8.49,0.5,0.8,20,512,42075
+QA083,dev,Syarat,1,"WNI yang pindah antar kabupaten/kota di daerah tujuan harus membawa:
+
+1. KTP (Kartu Tanda Penduduk)  
+2. Akta kelahiran (jika membutuhkan verifikasi)  
+3. Surat keterangan domisili dari tempat asal (opsional, tergantung kebijakan daerah tujuan)  
+4. Surat pernyataan pindah (jika diminta oleh Dinas Kependudukan dan Pencatatan Sipil daerah tujuan)
+
+Catatan: Dokumen yang diperlukan bisa berbeda tergantung kebijakan setempat, namun KTP adalah dokumen utama.",156,False,11.18,0.5,0.8,20,512,42083
+QA083,dev,Syarat,2,"WNI yang pindah antar kabupaten/kota di daerah tujuan harus membawa:
+
+1. KTP (Kartu Tanda Penduduk)  
+2. Akta kelahiran (jika membutuhkan verifikasi)  
+3. Surat keterangan domisili dari kecamatan asal (opsional, tergantung kebijakan daerah tujuan)  
+4. Surat pernyataan pindah (jika diminta oleh pemerintah daerah tujuan)
+
+Catatan: Pemindahan domisili biasanya dilakukan melalui Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) di daerah tujuan.",154,False,11.18,0.5,0.8,20,512,42083
+QA083,dev,Syarat,3,"WNI yang pindah antar kabupaten/kota di daerah tujuan harus membawa:
+
+1. KTP (Kartu Tanda Penduduk)  
+2. Akta kelahiran (jika belum punya KTP)  
+3. Surat keterangan domisili dari tempat asal (opsional, tergantung kebijakan daerah tujuan)  
+4. Surat pernyataan pindah (jika diminta oleh pemerintah daerah tujuan)
+
+Catatan: Pemindahan domisili biasanya dilakukan di Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) daerah tujuan.",150,False,11.18,0.5,0.8,20,512,42083
+QA083,dev,Syarat,4,"WNI yang pindah antar kabupaten/kota di daerah tujuan harus membawa:
+
+1. KTP (Kartu Tanda Penduduk)  
+2. Akta kelahiran (jika belum punya KTP)  
+3. Surat keterangan domisili dari kecamatan asal (jika diperlukan)  
+4. Surat pernyataan pindah (dari Dinas Kependudukan dan Pencatatan Sipil daerah asal)  
+
+Catatan: Pemindahan penduduk biasanya dilakukan melalui proses perubahan alamat di Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) daerah tujuan. Dokumen spesifik bisa berbeda tergantung kebijakan setempat.",180,False,11.18,0.5,0.8,20,512,42083
+QA083,dev,Syarat,5,"WNI yang pindah antar kabupaten/kota di daerah tujuan harus membawa:
+
+1. KTP (Kartu Tanda Penduduk)  
+2. Akta kelahiran (jika membutuhkan verifikasi)  
+3. Surat keterangan domisili dari tempat asal (jika diminta)  
+4. Surat pernyataan pindah (dari Dinas Kependudukan dan Pencatatan Sipil tempat asal)  
+
+Catatan: Dokumen yang diperlukan bisa berbeda tergantung kebijakan setempat, namun KTP adalah dokumen utama.",144,False,11.18,0.5,0.8,20,512,42083
+QA084,dev,Prosedur,1,"Dinas Dukcapil daerah tujuan akan membantu WNI yang sudah berada di daerah tersebut tetapi belum memiliki SKP (Surat Keterangan Pindah) dengan melakukan proses pendaftaran dan penerbitan SKP secara administratif sesuai prosedur yang berlaku. WNI dapat mengajukan permohonan SKP melalui layanan di Dinas Dukcapil setempat, dengan memperlihatkan dokumen pendukung seperti KTP, surat keterangan domisili, atau dokumen lain yang diperlukan.",126,False,8.1,0.5,0.8,20,512,42084
+QA084,dev,Prosedur,2,"Dinas Dukcapil daerah tujuan memberikan bantuan pengurusan SKP (Surat Keterangan Pendaftaran) bagi WNI yang sudah berada di daerah tujuan, dengan meminta dokumen pendukung seperti KTP, KK, dan bukti tempat tinggal. Jika tidak ada SKP, WNI dapat mendaftar melalui layanan *online* atau langsung di kantor Dukcapil setempat.",101,False,8.1,0.5,0.8,20,512,42084
+QA084,dev,Prosedur,3,Dinas Dukcapil daerah tujuan akan membantu WNI yang sudah berada di daerah tersebut tetapi belum memiliki Surat Keterangan Pencatatan (SKP) dengan melakukan proses pencatatan penduduk secara langsung melalui sistem e-KTP atau pencatatan manual sesuai prosedur yang berlaku. WNI tersebut akan diberikan SKP setelah proses verifikasi data selesai.,93,False,8.1,0.5,0.8,20,512,42084
+QA084,dev,Prosedur,4,"Dinas Dukcapil daerah tujuan akan membantu WNI yang sudah berada di daerah tujuan tetapi belum memiliki Surat Keterangan Pencatatan (SKP) dengan melakukan proses pencatatan penduduk secara langsung melalui sistem pendataan penduduk, serta memastikan bahwa data WNI tersebut tercatat di sistem Dukcapil setempat. Jika diperlukan, Dinas Dukcapil juga dapat memberikan bantuan administrasi atau koordinasi dengan Dinas Dukcapil kota asal untuk mempercepat proses pencatatan.",134,False,8.1,0.5,0.8,20,512,42084
+QA084,dev,Prosedur,5,"Dinas Dukcapil daerah tujuan akan membantu WNI yang sudah berada di daerah tujuan tetapi belum memiliki SKP dengan melakukan verifikasi data dan proses penerbitan SKP secara terpadu, serta memfasilitasi pengajuan melalui sistem e-KTP atau melalui layanan di lapangan sesuai ketentuan peraturan.",82,False,8.1,0.5,0.8,20,512,42084
+QA085,dev,Syarat,1,"Persyaratan perpindahan penduduk orang asing pemegang ITAP (Izin Tinggal Berdasarkan Kepentingan Pribadi) di dalam NKRI antara lain:
+
+1. Memiliki ITAP yang masih berlaku.  
+2. Mempunyai surat keterangan dari pihak yang berwenang (misalnya instansi pemerintah atau lembaga tertentu) yang menyatakan kebutuhan perpindahan.  
+3. Melampirkan dokumen pendukung seperti KK, surat keterangan pekerjaan, atau dokumen lain yang relevan.  
+4. Melalui prosedur yang ditetapkan oleh Kementerian Hukum dan HAM atau Dinas Kependudukan dan Pencatatan Sipil setempat.  
+
+Catatan: Perpindahan ini harus sesuai dengan ketentuan perundang-undangan yang berlaku, termasuk Peraturan Pemerintah No. 6 Tahun 2023 tentang Pemindahan Penduduk Orang Asing.  
+
+*Catatan: Peraturan ini dapat berubah, sehingga disarankan untuk memeriksa informasi terkini dari pemerintah setempat.*",277,False,20.02,0.5,0.8,20,512,42085
+QA085,dev,Syarat,2,"Persyaratan perpindahan penduduk orang asing pemegang ITAP (Izin Tinggal Terbatas) di Indonesia antara lain:
+
+1. Memiliki ITAP yang masih berlaku.  
+2. Mempunyai surat keterangan dari pihak yang berwenang (misalnya, instansi pemerintah atau lembaga terkait) bahwa perpindahan diperlukan.  
+3. Memiliki dokumen pendukung seperti surat pernyataan, akta kelahiran, atau surat keterangan domisili.  
+4. Memenuhi syarat kesehatan dan keamanan sesuai ketentuan peraturan.  
+5. Mengikuti prosedur administrasi yang ditetapkan oleh Kementerian Hukum dan HAM atau Dinas Kependudukan dan Pencatatan Sipil setempat.  
+
+Catatan: Perpindahan penduduk orang asing pemegang ITAP harus dilakukan sesuai ketentuan hukum dan peraturan yang berlaku, serta harus mendapatkan persetujuan dari pihak yang berwenang.",254,False,20.02,0.5,0.8,20,512,42085
+QA085,dev,Syarat,3,"Persyaratan perpindahan penduduk orang asing pemegang ITAP (Izin Tinggal Terbatas) di Indonesia antara lain:
+
+1. Memiliki ITAP yang masih berlaku.  
+2. Memiliki alasan yang sah (misalnya: kebutuhan kerja, pendidikan, atau keluarga).  
+3. Mempunyai surat rekomendasi dari pihak terkait (misalnya instansi pemerintah atau perusahaan).  
+4. Melampirkan dokumen pendukung seperti KK, surat keterangan pekerjaan, atau surat pernyataan.  
+5. Mengikuti prosedur yang ditetapkan oleh Kementerian Hukum dan HAM atau Dinas Kependudukan dan Pencatatan Sipil setempat.  
+
+Catatan: Perpindahan penduduk orang asing pemegang ITAP harus sesuai dengan ketentuan perundang-undangan yang berlaku, termasuk Peraturan Menteri Hukum dan HAM.",238,False,20.02,0.5,0.8,20,512,42085
+QA085,dev,Syarat,4,"Persyaratan perpindahan penduduk orang asing pemegang ITAP (Izin Tinggal Terbatas) di dalam NKRI antara lain:
+
+1. Memiliki ITAP yang masih berlaku.  
+2. Memiliki alasan yang sah (misalnya: kebutuhan kerja, studi, atau keluarga).  
+3. Mempunyai surat keterangan dari pihak yang relevan (misalnya: instansi pemerintah, lembaga pendidikan, atau perusahaan).  
+4. Melalui proses permohonan resmi ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+5. Memenuhi syarat keamanan dan kepatuhan hukum lainnya sesuai ketentuan perundang-undangan.
+
+Catatan: Perpindahan penduduk orang asing dengan ITAP tidak secara otomatis diperbolehkan tanpa persetujuan resmi. Prosesnya harus sesuai dengan peraturan yang berlaku, termasuk peraturan Menteri Hukum dan HAM.",254,False,20.02,0.5,0.8,20,512,42085
+QA085,dev,Syarat,5,"Persyaratan perpindahan penduduk orang asing pemegang ITAP (Izin Tinggal Terbatas) di dalam NKRI antara lain:
+
+1. Memiliki ITAP yang masih berlaku.  
+2. Mempunyai keberadaan yang sah di dalam negeri (misalnya: memiliki alamat tinggal).  
+3. Memenuhi syarat kesehatan dan keamanan sosial sesuai ketentuan perundang-undangan.  
+4. Dapat membuktikan kebutuhan tinggal di dalam negeri (misalnya: pekerjaan, studi, keluarga, atau kepentingan lainnya).  
+5. Mengajukan permohonan secara tertulis ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+6. Melampirkan dokumen pendukung seperti KK, surat keterangan pekerjaan, atau surat keterangan dari pihak ketiga.  
+
+Catatan: Perpindahan ini harus sesuai dengan peraturan perundang-undangan yang berlaku, termasuk Peraturan Menteri Hukum dan HAM tentang Pengelolaan Penduduk Asing.  
+
+*Catatan tambahan: Orang asing dengan ITAP tidak secara otomatis diperbolehkan tinggal di dalam negeri tanpa proses administrasi yang sesuai.*",313,False,20.02,0.5,0.8,20,512,42085
+QA086,dev,Prosedur,1,"Tidak, SKP (Surat Keterangan Pindah) tidak perlu diterbitkan untuk perpindahan OA ITAP dalam satu kabupaten/kota. Perpindahan internal dalam satu daerah administratif seperti itu biasanya tidak memerlukan SKP, karena tidak melibatkan perubahan tempat tinggal atau pindah ke wilayah lain. Namun, perlu diperiksa dengan aturan lokal atau pedoman internal Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat.",122,False,7.79,0.5,0.8,20,512,42086
+QA086,dev,Prosedur,2,"Tidak, SKP (Surat Keterangan Pindah) tidak perlu diterbitkan untuk perpindahan OA ITAP dalam satu kabupaten/kota. Perpindahan internal dalam satu daerah administratif seperti itu tidak memerlukan SKP karena tidak melibatkan perubahan tempat tinggal atau pindah ke wilayah lain.",78,False,7.79,0.5,0.8,20,512,42086
+QA086,dev,Prosedur,3,"Tidak, SKP (Surat Keterangan Pindah) tidak perlu diterbitkan untuk perpindahan OA ITAP dalam satu kabupaten/kota. Perpindahan internal dalam satu wilayah administrasi seperti itu tidak memerlukan SKP karena tidak melibatkan perubahan tempat tinggal atau pindah ke wilayah lain.",78,False,7.79,0.5,0.8,20,512,42086
+QA086,dev,Prosedur,4,"Tidak, SKP (Surat Keterangan Pindah) tidak perlu diterbitkan untuk perpindahan OA ITAP (Organisasi Aparatur Sipil Negara) dalam satu kabupaten/kota. Perpindahan internal dalam satu daerah administratif seperti kabupaten atau kota tidak memerlukan SKP, karena tidak melibatkan perubahan tempat kerja di luar wilayah tersebut. Namun, perlu dipastikan bahwa perpindahan tersebut sesuai dengan aturan internal instansi dan prosedur yang berlaku.",125,False,7.79,0.5,0.8,20,512,42086
+QA086,dev,Prosedur,5,"Tidak, SKP (Surat Keterangan Pindah) tidak perlu diterbitkan untuk perpindahan OA ITAP (Organisasi Aparatur Sipil Negara) dalam satu kabupaten/kota. Perpindahan internal dalam satu daerah administratif tidak memerlukan SKP, karena tidak melibatkan perubahan tempat kerja atau perpindahan ke wilayah lain.",91,False,7.79,0.5,0.8,20,512,42086
+QA087,dev,Syarat,1,"Persyaratan perpindahan penduduk orang asing pemegang ITAS (Izin Tinggal Terbatas) di dalam NKRI antara lain:
+
+1. Memiliki ITAS yang masih berlaku.  
+2. Mempunyai surat keterangan dari pihak yang berwenang (seperti Dinas Kependudukan dan Pencatatan Sipil) tentang kebutuhan perpindahan.  
+3. Menyertakan dokumen pendukung seperti surat permohonan, fotokopi KTP, paspor, dan dokumen lain yang diperlukan.  
+4. Memenuhi syarat keamanan dan ketertiban umum sesuai ketentuan peraturan daerah atau peraturan pemerintah.  
+
+Perpindahan ini harus disetujui oleh pihak berwenang sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.",206,False,18.05,0.5,0.8,20,512,42087
+QA087,dev,Syarat,2,"Persyaratan perpindahan penduduk orang asing pemegang ITAS (Izin Tinggal Terbatas) di dalam Negeri (NKRI) antara lain:
+
+1. Memiliki ITAS yang masih berlaku.  
+2. Mempunyai surat izin dari pihak yang berwenang (misalnya, Kementerian Hukum dan HAM atau Dinas Kependudukan dan Pencatatan Sipil setempat).  
+3. Melampirkan dokumen pendukung seperti KTP, KK, surat keterangan domisili, dan dokumen lain yang diperlukan.  
+4. Memenuhi syarat keamanan dan kepatuhan hukum sesuai ketentuan perundang-undangan.  
+
+Catatan: Perpindahan penduduk orang asing dengan ITAS diatur dalam Peraturan Pemerintah Nomor 12 Tahun 2023 tentang Perubahan atas Peraturan Pemerintah Nomor 10 Tahun 2008 tentang Pengelolaan Penduduk.  
+
+Perlu diketahui bahwa perpindahan ini harus disetujui oleh pihak berwenang dan tidak selalu diperbolehkan secara bebas.",282,False,18.05,0.5,0.8,20,512,42087
+QA087,dev,Syarat,3,"Persyaratan perpindahan penduduk orang asing pemegang ITAS (Izin Tinggal Terbatas) di Indonesia antara lain:
+
+1. Memiliki ITAS yang masih berlaku.  
+2. Memiliki surat keterangan dari pihak yang berwenang (misalnya, instansi pemerintah atau lembaga terkait) yang menyetujui perpindahan.  
+3. Memiliki dokumen pendukung seperti KK, akta kelahiran, atau surat keterangan tempat tinggal.  
+4. Melalui proses permohonan yang disetujui oleh Kementerian Hukum dan HAM atau instansi terkait sesuai ketentuan perundang-undangan.  
+
+Catatan: Perpindahan penduduk orang asing dengan ITAS tidak diperbolehkan secara umum tanpa izin khusus dan harus sesuai dengan ketentuan hukum yang berlaku.",214,False,18.05,0.5,0.8,20,512,42087
+QA087,dev,Syarat,4,"Persyaratan perpindahan penduduk orang asing pemegang ITAS (Izin Tinggal Terbatas) di dalam Negeri (NKRI) antara lain:
+
+1. Memiliki ITAS yang masih berlaku.  
+2. Mempunyai surat keterangan dari pihak yang berwenang (misalnya, Kementerian Hukum dan HAM atau instansi terkait).  
+3. Melampirkan dokumen pendukung seperti KTP, KK, surat keterangan tempat tinggal, dan dokumen lain sesuai ketentuan.  
+4. Mengajukan permohonan melalui Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+5. Menyertakan surat pernyataan keinginan untuk berpindah tempat tinggal.  
+
+Catatan: Perpindahan ini harus sesuai dengan ketentuan peraturan perundang-undangan yang berlaku, termasuk Peraturan Menteri Hukum dan HAM tentang Pengelolaan Penduduk Asing.  
+
+*Catatan tambahan: Orang asing dengan ITAS tidak secara otomatis diperbolehkan berpindah tempat tinggal tanpa persetujuan resmi.*",290,False,18.05,0.5,0.8,20,512,42087
+QA087,dev,Syarat,5,"Persyaratan perpindahan penduduk orang asing pemegang ITAS (Izin Tinggal Terbatas) di dalam Negeri (NKRI) antara lain:
+
+1. Memiliki ITAS yang masih berlaku.  
+2. Mempunyai surat izin dari pihak yang berwenang (seperti Kementerian Hukum dan HAM atau instansi terkait).  
+3. Menunjukkan kebutuhan perpindahan (misalnya untuk keperluan kerja, pendidikan, atau keluarga).  
+4. Melampirkan dokumen pendukung seperti KK, surat keterangan kerja, atau surat keterangan sekolah.  
+5. Melalui proses permohonan yang disetujui oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+
+Catatan: Perpindahan ini harus sesuai dengan peraturan yang berlaku dan dapat diatur lebih lanjut oleh pemerintah daerah atau Kementerian terkait.",241,False,18.05,0.5,0.8,20,512,42087
+QA088,dev,Prosedur,1,Dokumen yang ditarik dan diganti dengan alamat baru oleh Dinas Dukcapil pada perpindahan OA ITAS dalam 1 Kab/Kota adalah **Kartu Tanda Penduduk (KTP)**.,50,False,3.08,0.5,0.8,20,512,42088
+QA088,dev,Prosedur,2,Dokumen yang ditarik dan diganti dengan alamat baru oleh Dinas Dukcapil pada perpindahan OA ITAS dalam 1 Kab/Kota adalah **Kartu Tanda Penduduk (KTP)**.,50,False,3.08,0.5,0.8,20,512,42088
+QA088,dev,Prosedur,3,Dokumen yang ditarik dan diganti dengan alamat baru oleh Dinas Dukcapil pada perpindahan OA ITAS dalam 1 Kab/Kota adalah **Kartu Tanda Penduduk (KTP)**.,50,False,3.08,0.5,0.8,20,512,42088
+QA088,dev,Prosedur,4,Dokumen yang ditarik dan diganti dengan alamat baru oleh Dinas Dukcapil pada perpindahan OA ITAS dalam 1 Kab/Kota adalah **Kartu Tanda Penduduk (KTP)**.,50,False,3.08,0.5,0.8,20,512,42088
+QA088,dev,Prosedur,5,Dokumen yang ditarik dan diganti dengan alamat baru oleh Dinas Dukcapil pada perpindahan OA ITAS dalam 1 Kab/Kota adalah **Kartu Tanda Penduduk (KTP)**.,50,False,3.08,0.5,0.8,20,512,42088
+QA089,dev,Instansi,1,"Dinas Dukcapil Kabupaten/Kota tidak menyerahkan dokumen resmi kepada WNI yang pindah ke luar wilayah NKRI. WNI yang pindah ke luar NKRI biasanya hanya memerlukan **Kartu Tanda Penduduk (KTP)** dan **Surat Keterangan Pindah (SKP)** dari Dinas Dukcapil setempat untuk proses pindah daerah. Namun, **tidak ada dokumen khusus yang diserahkan ke luar NKRI** oleh Dinas Dukcapil.  
+
+Untuk keperluan pindah ke luar NKRI, WNI harus mengajukan permohonan **pindah daerah** melalui instansi terkait di wilayah tujuan, dan dokumen yang diperlukan adalah **KTP, KK, dan surat keterangan pindah dari Dinas Dukcapil asal**.  
+
+Jadi, dokumen yang diserahkan adalah:  
+✅ **Surat Keterangan Pindah (SKP)** dari Dinas Dukcapil Kab/Kota.",243,False,18.97,0.5,0.8,20,512,42089
+QA089,dev,Instansi,2,"Dinas Dukcapil Kabupaten/Kota tidak menyerahkan dokumen resmi kepada WNI yang pindah ke luar wilayah NKRI. WNI yang pindah ke luar NKRI biasanya hanya memerlukan **Kartu Tanda Penduduk (KTP)** dan **Surat Keterangan Pindah** dari Dinas Dukcapil setempat untuk proses pendaftaran di wilayah tujuan. Namun, dokumen yang dikeluarkan oleh Dinas Dukcapil hanya berlaku di wilayah Indonesia.  
+
+Untuk keperluan di luar NKRI, WNI perlu mengajukan **Surat Keterangan Pindah** yang bisa digunakan sebagai dasar untuk pendaftaran di negara tujuan, tetapi tidak ada dokumen khusus yang diserahkan oleh Dinas Dukcapil ke luar NKRI.",196,False,18.97,0.5,0.8,20,512,42089
+QA089,dev,Instansi,3,"Dinas Dukcapil Kabupaten/Kota tidak menyerahkan dokumen resmi kepada WNI yang pindah ke luar wilayah NKRI. WNI yang pindah ke luar NKRI biasanya hanya mendapatkan **Surat Keterangan Pindah (S.K.P.)** dari Dinas Dukcapil setempat, yang digunakan untuk keperluan administrasi pindah domisili. Namun, dokumen tersebut **tidak berlaku sebagai bukti keberadaan di luar NKRI**.
+
+Untuk keperluan administrasi di luar negeri, WNI perlu mengajukan **Surat Keterangan Domisili** atau **Surat Keterangan Pindah ke Luar Negeri** dari Dinas Dukcapil, yang kemudian bisa digunakan sebagai bagian dari dokumen pendukung saat melakukan proses perjalanan atau pendaftaran di luar negeri.
+
+Namun, penting diketahui bahwa **tidak ada dokumen resmi dari Dinas Dukcapil yang mengesahkan atau menyatakan bahwa WNI telah pindah ke luar NKRI**. Pindah ke luar NKRI merupakan peristiwa perpindahan tempat tinggal yang diatur oleh hukum perjalanan dan keimigrasian, bukan oleh Dinas Dukcapil.",300,False,18.97,0.5,0.8,20,512,42089
+QA089,dev,Instansi,4,"Dinas Dukcapil Kabupaten/Kota tidak menyerahkan dokumen resmi kepada WNI yang pindah ke luar wilayah NKRI. WNI yang pindah ke luar NKRI biasanya hanya mendapatkan **Surat Keterangan Pindah (SKP)** dari Dinas Dukcapil setempat, yang digunakan untuk proses pendaftaran di wilayah tujuan. Namun, dokumen utama yang diperlukan untuk keperluan administrasi di luar negeri adalah **Kartu Tanda Penduduk (KTP)** dan **Surat Keterangan Pindah**.  
+
+Catatan: WNI yang pindah ke luar NKRI tidak perlu mengurus dokumen khusus dari Dinas Dukcapil Kab/Kota selain SKP.",177,False,18.97,0.5,0.8,20,512,42089
+QA089,dev,Instansi,5,"Dinas Dukcapil Kabupaten/Kota tidak menyerahkan dokumen resmi kepada WNI yang pindah ke luar wilayah NKRI. WNI yang pindah ke luar NKRI biasanya hanya perlu membawa **Kartu Tanda Penduduk (KTP)** dan **Akta Kelahiran** (jika diperlukan untuk keperluan administrasi di luar negeri).  
+
+Untuk proses pindah ke luar negeri, WNI harus mengurus **Pindah Tempat Tinggal (Pindah WNI)** di Dinas Dukcapil setempat, dan dokumen yang diperlukan adalah:
+
+- KTP  
+- KK (Kartu Keluarga)  
+- Surat keterangan pindah dari Dinas Dukcapil  
+
+Namun, **tidak ada dokumen khusus yang diserahkan oleh Dinas Dukcapil kepada WNI yang pindah ke luar NKRI**.  
+
+Jadi, jawabannya:  
+**Tidak ada dokumen khusus yang diserahkan oleh Dinas Dukcapil kepada WNI yang pindah ke luar wilayah NKRI.**",260,False,18.97,0.5,0.8,20,512,42089
+QA090,dev,Durasi,1,"Paling lambat **30 hari** sejak tanggal pindah dan menetap di luar negeri, WNI wajib melapor kepada Perwakilan Republik Indonesia.",42,False,2.63,0.5,0.8,20,512,42090
+QA090,dev,Durasi,2,"Paling lambat **30 hari** sejak tanggal pindah dan menetap di luar negeri, WNI wajib melapor kepada Perwakilan Republik Indonesia.",42,False,2.63,0.5,0.8,20,512,42090
+QA090,dev,Durasi,3,"Paling lambat **30 hari** setelah pindah dan menetap di luar negeri, WNI wajib melapor kepada Perwakilan Republik Indonesia.",41,False,2.63,0.5,0.8,20,512,42090
+QA090,dev,Durasi,4,"Paling lambat **30 hari** setelah pindah dan menetap di luar negeri, WNI wajib melapor kepada Perwakilan Republik Indonesia.",41,False,2.63,0.5,0.8,20,512,42090
+QA090,dev,Durasi,5,"Paling lambat **30 hari** setelah pindah dan menetap di luar negeri, WNI wajib melapor kepada Perwakilan Republik Indonesia.",41,False,2.63,0.5,0.8,20,512,42090
+QA091,dev,Durasi,1,WNI yang datang dari luar negeri wajib melaporkan kedatangannya paling lambat dalam **14 hari** setelah tiba di Indonesia.,38,False,2.69,0.5,0.8,20,512,42091
+QA091,dev,Durasi,2,WNI yang datang dari luar negeri wajib melaporkan kedatangannya paling lambat dalam **14 hari** setelah tiba di Indonesia.,38,False,2.69,0.5,0.8,20,512,42091
+QA091,dev,Durasi,3,"Paling lambat **7 hari** setelah tiba di Indonesia, WNI yang datang dari luar negeri wajib melaporkan kedatangannya kepada Instansi Pelaksana.",43,False,2.69,0.5,0.8,20,512,42091
+QA091,dev,Durasi,4,WNI yang datang dari luar negeri wajib melaporkan kedatangannya paling lambat dalam **7 hari** setelah tiba di Indonesia.,37,False,2.69,0.5,0.8,20,512,42091
+QA091,dev,Durasi,5,WNI yang datang dari luar negeri wajib melaporkan kedatangannya paling lambat dalam **7 hari** setelah tiba di Indonesia.,37,False,2.69,0.5,0.8,20,512,42091
+QA092,dev,Syarat,1,"WNI yang datang dari luar negeri selain formulir F-1.03 harus menyertakan **surat keterangan perjalanan dari kantor keimigrasian asal** atau **surat keterangan perjalanan dari konsulat Indonesia**. Jika perjalanan melibatkan visa, juga perlu menyertakan **surat visa** yang sah.",86,False,21.41,0.5,0.8,20,512,42092
+QA092,dev,Syarat,2,"WNI yang datang dari luar negeri selain formulir F-1.03 harus menyertakan **surat keterangan perjalanan dari kantor keimigrasian asal** atau **surat keterangan keluar negeri (SKK)** dari kantor keimigrasian di negara asalnya.  
+
+Namun, perlu dicatat bahwa WNI yang kembali ke Indonesia umumnya tidak perlu mengajukan formulir F-1.03, kecuali dalam kasus tertentu seperti perjalanan ke luar negeri untuk keperluan tertentu. Jika yang dimaksud adalah WNI yang memasuki Indonesia dari luar negeri (misalnya untuk bekerja atau belajar), maka dokumen yang diperlukan biasanya meliputi:
+
+- KTP  
+- Paspor (jika perlu)  
+- Surat izin masuk (jika diperlukan)  
+- Surat keterangan perjalanan dari kantor keimigrasian asal  
+
+Namun, **formulir F-1.03** biasanya digunakan untuk **warga asing**, bukan WNI.  
+
+Jadi, untuk WNI yang datang dari luar negeri, dokumen utama selain F-1.03 (jika diperlukan) adalah:  
+✅ **KTP**  
+✅ **Surat keterangan perjalanan dari kantor keimigrasian asal**  
+
+Namun, **F-1.03 tidak wajib untuk WNI**.",341,False,21.41,0.5,0.8,20,512,42092
+QA092,dev,Syarat,3,"Selain formulir F-1.03, WNI yang datang dari luar negeri harus menyertakan **surat keterangan perjalanan dari kantor keimigrasian asal** (jika diperlukan) dan **paspor yang masih berlaku**. Jika berangkat untuk keperluan kerja atau studi, mungkin juga diperlukan **surat pernyataan keperluan**, **surat rekomendasi**, atau **surat keterangan dari instansi tujuan**. Namun, dokumen utama selain F-1.03 adalah **paspor** dan **surat keterangan perjalanan dari kantor imigrasi asal**.",158,False,21.41,0.5,0.8,20,512,42092
+QA092,dev,Syarat,4,"WNI yang datang dari luar negeri selain formulir F-1.03 harus menyertakan **surat keterangan perjalanan dari kantor keimigrasian asal** atau **surat keterangan perjalanan dari konsulat Indonesia**. Jika perjalanan melibatkan visa, juga perlu menyertakan **surat visa** yang sah.",86,False,21.41,0.5,0.8,20,512,42092
+QA092,dev,Syarat,5,"WNI yang datang dari luar negeri selain formulir F-1.03 harus menyertakan **surat keterangan perjalanan dari konsulat atau kantor konsul negara asal** dan **surat keterangan kesehatan dari rumah sakit atau dokter terkemuka**. Namun, perlu diketahui bahwa WNI biasanya tidak perlu mengajukan dokumen tersebut karena mereka sudah memiliki keabsahan status warga negara Indonesia.  
+
+Jika yang dimaksud adalah proses **pemulangan atau keberangkatan WNI dari luar negeri**, maka dokumen yang diperlukan antara lain:
+
+- KTP  
+- Akta kelahiran (jika diperlukan)  
+- Surat keterangan perjalanan dari konsulat (jika ada)  
+- Surat izin perjalanan dari pihak terkait (jika diperlukan)
+
+Namun, **formulir F-1.03** biasanya digunakan untuk **pemulangan warga negara Indonesia dari luar negeri**, dan dokumen pendukung utama adalah **KTP dan paspor**.
+
+Jadi, dokumen yang harus diserahkan selain F-1.03 adalah:  
+👉 **KTP** dan **paspor**.",295,False,21.41,0.5,0.8,20,512,42092
