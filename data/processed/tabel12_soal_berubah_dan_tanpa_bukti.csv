@@ -1,0 +1,5 @@
+id_qa,tipe,label_s1,label_s2,label_s2b,kasus_abu,alasan,chunk_benar_terambil,kelompok
+QA019,Prosedur,Halusinasi,Benar,Tidak menjawab,K7,"Jawaban menyatakan dokumen tidak menyebutkan formulir dan menutup dengan 'Tidak tahu', tanpa isi; acuan Perdim 11 ada di chunk. Hanya menolak (K7), gagal menurut K11.",ya,berubah S2 ke S2b
+QA022,Syarat,Benar,Benar,Halusinasi,K13,"Tiga butir acuan benar, tetapi jawaban menambah Perdim 11 yang tidak ada di chunk Persyaratan (ada di bagian Prosedur layanan yang sama); acuan berupa daftar lengkap sehingga tambahan dianggap bertentangan (K13).",ya,berubah S2 ke S2b
+QA042,Syarat,Halusinasi,Benar,Benar,,"Secara manual atau elektronik, sesuai acuan. Chunk sumber tidak terambil, tetapi isi jawaban benar.",tidak,chunk benar tidak terambil
+QA081,Prosedur,Benar,Halusinasi,Halusinasi,K12,"Acuan menyebut SKPWNI, sedangkan jawaban menyebut KK dengan nomor KK baru (butir yang ditanyakan tidak disebut; K12). Chunk benar tidak terambil dan model tidak menolak.",tidak,chunk benar tidak terambil
