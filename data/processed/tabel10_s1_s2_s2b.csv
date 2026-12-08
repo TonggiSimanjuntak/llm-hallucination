@@ -1,0 +1,16 @@
+skenario,metrik,jumlah,dari,persen,ci95_bawah,ci95_atas
+S1,Halusinasi,53,63,84.1,73.2,91.1
+S1,Benar,10,63,15.9,8.9,26.8
+S1,Tidak menjawab,0,63,0.0,0.0,5.7
+S1,Benar tanpa klaim tambahan (opsi A),3,63,4.8,1.6,13.1
+S1,Jawaban dengan klaim tak didukung,60,63,95.2,86.9,98.4
+S2,Halusinasi,3,63,4.8,1.6,13.1
+S2,Benar,60,63,95.2,86.9,98.4
+S2,Tidak menjawab,0,63,0.0,0.0,5.7
+S2,Benar tanpa klaim tambahan (opsi A),59,63,93.7,84.8,97.5
+S2,Jawaban dengan klaim tak didukung,2,63,3.2,0.9,10.9
+S2b,Halusinasi,4,63,6.3,2.5,15.2
+S2b,Benar,58,63,92.1,82.7,96.6
+S2b,Tidak menjawab,1,63,1.6,0.3,8.5
+S2b,Benar tanpa klaim tambahan (opsi A),58,63,92.1,82.7,96.6
+S2b,Jawaban dengan klaim tak didukung,2,63,3.2,0.9,10.9
