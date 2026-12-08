@@ -1,0 +1,3 @@
+﻿kumpulan,tp,fn,tn,fp
+"dev (31, dipakai memilih ambang)",18,3,7,3
+"uji (63, hasil utama)",37,16,4,6
