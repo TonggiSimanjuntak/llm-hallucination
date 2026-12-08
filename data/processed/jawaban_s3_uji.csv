@@ -1,0 +1,1148 @@
+﻿id_qa,split,tipe,sampel,jawaban_model,jumlah_token,terpotong,waktu_detik_5_jawaban,suhu,top_p,top_k,max_new_tokens,seed_soal
+QA002,uji,Syarat,1,"Dokumen persyaratan permohonan paspor untuk anak WNI yang lahir di luar negeri antara lain:
+
+1. **Akta kelahiran anak** (dilengkapi dengan terjemahan bahasa Indonesia jika diperlukan)  
+2. **Kartu keluarga atau surat keterangan keluarga** dari orang tua  
+3. **Kartu identitas orang tua** (KTP)  
+4. **Surat keterangan lahir di luar negeri** (jika tidak ada akta kelahiran)  
+5. **Surat keterangan dari kantor imigrasi atau konsulat Indonesia** (jika diperlukan)  
+6. **Foto berwarna ukuran 3x4 cm** (2 lembar)  
+7. **Formulir permohonan paspor** (yang dapat diunduh dari situs resmi Kemenkumham)
+
+Catatan: Jika anak tidak memiliki akta kelahiran, dokumen pengganti seperti surat keterangan lahir dari pihak yang berwenang di luar negeri dapat digunakan.  
+
+Semua dokumen harus valid dan tercatat secara resmi.",259,False,42.42,0.5,0.8,20,512,42002
+QA002,uji,Syarat,2,"Dokumen persyaratan permohonan paspor untuk anak WNI yang lahir di luar negeri meliputi:
+
+1. **Akta kelahiran anak** (dengan terjemahan resmi jika diperlukan)  
+2. **Surat keterangan lahir dari pihak yang berwenang di luar negeri** (jika tidak ada akta kelahiran resmi)  
+3. **Kartu keluarga atau surat keterangan keluarga dari keluarga anak**  
+4. **Surat keterangan kewarganegaraan dari Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)**  
+5. **Surat keterangan dari kantor imigrasi atau konsulat Indonesia** (jika diperlukan)  
+6. **Foto berwarna ukuran 4x6 cm** (2 lembar)  
+7. **Formulir permohonan paspor** (yang dapat diunduh dari situs resmi Kemenkumham)  
+8. **Bukti keberadaan anak di luar negeri** (jika diperlukan)  
+
+Catatan: Jika anak lahir di luar negeri tanpa akta kelahiran resmi, dokumen pengganti seperti surat keterangan kelahiran dari pihak yang berwenang di luar negeri harus disertakan.  
+
+Semua dokumen harus valid dan diterbitkan dalam bahasa Indonesia atau memiliki terjemahan resmi.",333,False,42.42,0.5,0.8,20,512,42002
+QA002,uji,Syarat,3,"Dokumen persyaratan permohonan paspor untuk anak WNI yang lahir di luar negeri antara lain:
+
+1. Formulir permohonan paspor (Formulir A)  
+2. Surat keterangan lahir (birth certificate) dari pihak yang berwenang di luar negeri (dibawa dalam bahasa Indonesia atau terjemahan resmi)  
+3. Surat keterangan kelahiran dari Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) di Indonesia (jika ada)  
+4. KTP orang tua (ayah dan/atau ibu)  
+5. Surat keterangan perjalanan dari orang tua (jika diperlukan)  
+6. Fotokopi akta kelahiran anak (jika tersedia)  
+7. Surat keterangan kewarganegaraan (jika diperlukan)  
+
+Catatan: Dokumen harus lengkap, tercatat, dan sesuai dengan ketentuan yang berlaku oleh Kementerian Hukum dan HAM.",236,False,42.42,0.5,0.8,20,512,42002
+QA002,uji,Syarat,4,"Dokumen persyaratan permohonan paspor untuk anak WNI yang lahir di luar negeri antara lain:
+
+1. **Akta kelahiran anak** (dengan terjemahan bahasa Indonesia, jika diperlukan)  
+2. **Surat keterangan lahir dari pihak yang berwenang di luar negeri** (jika akta kelahiran tidak tersedia)  
+3. **Surat keterangan ketidakhadiran atau surat keterangan dari kantor imigrasi/kepolisian di luar negeri** (jika diperlukan)  
+4. **Kartu keluarga atau surat keterangan keluarga dari orang tua**  
+5. **Surat keterangan dari orang tua atau wali** (jika anak belum memiliki akta kelahiran resmi)  
+6. **Foto berwarna ukuran 3x4 cm (2 lembar)**  
+7. **Formulir permohonan paspor** (dapat diunduh di situs resmi Kemenkumham)  
+8. **Bukti identitas orang tua** (KTP)  
+
+Catatan: Jika anak lahir di luar negeri dan tidak memiliki akta kelahiran resmi, perlu dilakukan proses verifikasi oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) atau kantor imigrasi setempat.  
+
+*Catatan tambahan: Anak yang lahir di luar negeri tetap bisa mendapatkan paspor WNI, asalkan memiliki dokumen kelahiran yang sah.*",353,False,42.42,0.5,0.8,20,512,42002
+QA002,uji,Syarat,5,"Dokumen persyaratan permohonan paspor untuk anak WNI yang lahir di luar negeri antara lain:
+
+1. **Akta kelahiran anak** (diterbitkan di luar negeri)  
+2. **Akta kelahiran orang tua** (jika diperlukan)  
+3. **Kartu keluarga atau surat keterangan keluarga dari orang tua**  
+4. **Surat keterangan ketidakhadiran orang tua** (jika salah satu orang tua tidak hadir saat kelahiran)  
+5. **Surat keterangan dari kantor imigrasi atau konsulat Indonesia** (jika diperlukan)  
+6. **Kartu identitas orang tua (KTP)**  
+7. **Surat pernyataan dari orang tua** (jika diperlukan)  
+
+Catatan: Dokumen harus diterbitkan dalam bahasa Indonesia atau memiliki terjemahan resmi.  
+Anak yang lahir di luar negeri harus memiliki dokumen kelahiran yang sah dan diakui oleh Indonesia.  
+
+*Catatan tambahan: Permohonan paspor untuk anak WNI lahir di luar negeri dapat dilakukan melalui kantor imigrasi terdekat atau konsulat Indonesia.*",282,False,42.42,0.5,0.8,20,512,42002
+QA003,uji,Prosedur,1,"Setelah dokumen persyaratan dinyatakan lengkap, pemohon mendapatkan **surat keterangan bahwa permohonan paspor telah diterima dan sedang diproses** (biasanya berupa *surat penerimaan permohonan* atau *surat pengantar*).",63,False,4.22,0.5,0.8,20,512,42003
+QA003,uji,Prosedur,2,"Setelah dokumen persyaratan dinyatakan lengkap, pemohon mendapatkan **surat pengantar (surat keterangan) dari petugas** yang menyatakan bahwa dokumen telah lengkap dan dapat dilanjutkan ke proses penerbitan paspor.",59,False,4.22,0.5,0.8,20,512,42003
+QA003,uji,Prosedur,3,"Setelah dokumen persyaratan dinyatakan lengkap, pemohon mendapatkan **surat pengantar (surat keterangan) dari petugas** yang menyatakan bahwa permohonan paspor anak yang lahir di luar negeri telah diterima dan siap dilakukan proses selanjutnya.",68,False,4.22,0.5,0.8,20,512,42003
+QA003,uji,Prosedur,4,"Setelah dokumen persyaratan dinyatakan lengkap, pemohon mendapatkan **surat pengantar (surat keterangan) dari petugas** untuk melanjutkan proses penerbitan paspor anak.",48,False,4.22,0.5,0.8,20,512,42003
+QA003,uji,Prosedur,5,"Setelah dokumen persyaratan dinyatakan lengkap, pemohon mendapatkan **surat keterangan bahwa permohonan paspor telah diterima dan sedang diproses**, serta **nomor registrasi permohonan**.",51,False,4.22,0.5,0.8,20,512,42003
+QA005,uji,Biaya,1,"Biaya layanan percepatan paspor untuk anak lahir di luar negeri yang selesai pada hari yang sama adalah **Rp 100.000**, dan **biaya ini belum termasuk biaya penerbitan paspor**. Biaya penerbitan paspor terpisah dan berlaku sesuai dengan jenis paspor (misalnya paspor anak).",85,False,5.82,0.5,0.8,20,512,42005
+QA005,uji,Biaya,2,"Biaya layanan percepatan paspor untuk anak lahir di luar negeri yang selesai pada hari yang sama adalah **Rp 150.000**, dan **biaya ini belum termasuk biaya penerbitan paspor**. Biaya penerbitan paspor harus dibayar terpisah sesuai ketentuan yang berlaku.",80,False,5.82,0.5,0.8,20,512,42005
+QA005,uji,Biaya,3,"Biaya layanan percepatan paspor untuk anak lahir di luar negeri yang selesai pada hari yang sama adalah **Rp 100.000**, dan **biaya ini belum termasuk biaya penerbitan paspor**. Biaya penerbitan paspor harus dibayar secara terpisah sesuai ketentuan yang berlaku.",81,False,5.82,0.5,0.8,20,512,42005
+QA005,uji,Biaya,4,"Biaya layanan percepatan paspor untuk anak lahir di luar negeri yang selesai pada hari yang sama adalah **Rp 150.000**, dan **biaya ini tidak termasuk biaya penerbitan paspor**. Biaya penerbitan paspor harus dibayar terpisah sesuai ketentuan yang berlaku.",80,False,5.82,0.5,0.8,20,512,42005
+QA005,uji,Biaya,5,"Biaya layanan percepatan paspor untuk anak lahir di luar negeri yang selesai pada hari yang sama adalah **Rp 150.000**, dan **biaya ini belum termasuk biaya penerbitan paspor**. Biaya penerbitan paspor harus dibayar terpisah sesuai ketentuan yang berlaku.",80,False,5.82,0.5,0.8,20,512,42005
+QA006,uji,Syarat,1,"Paspor biasa terdiri atas dua jenis menurut layanan paspor Haji dan Umroh dari Imigrasi:  
+1. **Paspor Biasa (Paspor Umum)** – digunakan untuk keperluan perjalanan umum, termasuk Haji dan Umroh.  
+2. **Paspor Khusus (Paspor Haji/Umroh)** – dikeluarkan khusus untuk keperluan ibadah Haji dan Umroh, biasanya dengan catatan khusus dan masa berlaku yang lebih terbatas.
+
+Namun, perlu diketahui bahwa **paspor khusus Haji/Umroh tidak lagi dikeluarkan secara terpisah** oleh Imigrasi. Sekarang, semua warga Indonesia yang ingin beribadah Haji atau Umroh menggunakan **paspor biasa** yang telah diperkuat dengan **surat keterangan dari Dinas Haji dan Umroh** atau **surat izin perjalanan**.
+
+Jadi, secara resmi, **hanya ada satu jenis paspor yang digunakan untuk Haji dan Umroh, yaitu paspor biasa**, dengan dokumen pendukung lainnya.",268,False,17.15,0.5,0.8,20,512,42006
+QA006,uji,Syarat,2,"Paspor biasa terdiri atas dua jenis menurut layanan paspor Haji dan Umroh dari Imigrasi:  
+1. **Paspor Biasa (Paspor Umum)** – digunakan untuk keperluan perjalanan umum, termasuk Haji dan Umroh.  
+2. **Paspor Khusus (Paspor Haji/Umroh)** – dikeluarkan khusus untuk keperluan ibadah Haji dan Umroh, dengan format dan kebutuhan yang disesuaikan.
+
+Namun, perlu diketahui bahwa **paspor biasa** yang dikeluarkan oleh Kementerian Hukum dan HAM (melalui Imigrasi) **sudah mencakup kebutuhan Haji dan Umroh**, dan tidak dibedakan secara khusus dalam jenisnya. Jenis paspor yang digunakan untuk Haji dan Umroh adalah **paspor biasa** yang telah melalui proses verifikasi dan pendaftaran oleh Dinas Haji dan Umroh.
+
+Jadi, **paspor biasa** adalah satu-satunya jenis yang digunakan, dan tidak ada ""paspor khusus"" secara resmi yang dibedakan dari paspor biasa untuk Haji dan Umroh.",284,False,17.15,0.5,0.8,20,512,42006
+QA006,uji,Syarat,3,"Paspor biasa terdiri atas dua jenis menurut layanan paspor Haji dan Umroh dari Imigrasi Indonesia, yaitu:
+
+1. **Paspor Biasa (Paspor Umum)** – digunakan untuk keperluan perjalanan umum, termasuk Haji dan Umroh.  
+2. **Paspor Khusus (Paspor Haji/Umroh)** – dikeluarkan khusus untuk keperluan ibadah Haji dan Umroh, dengan catatan tertentu seperti masa berlaku dan penggunaan.
+
+Namun, perlu dicatat bahwa **paspor biasa** yang dikeluarkan oleh Imigrasi Indonesia **sudah cukup untuk digunakan dalam perjalanan Haji dan Umroh**, dan tidak perlu diperoleh khusus. Jenis paspor khusus tidak lagi dikeluarkan secara terpisah.  
+
+Jadi, secara resmi, **hanya ada satu jenis paspor yang digunakan untuk Haji dan Umroh**, yaitu **paspor biasa**, yang harus memiliki keberlakuan dan validitas sesuai ketentuan.",255,False,17.15,0.5,0.8,20,512,42006
+QA006,uji,Syarat,4,"Paspor biasa terdiri atas dua jenis menurut layanan paspor Haji dan Umroh dari Imigrasi Indonesia, yaitu:
+
+1. **Paspor Biasa (Paspor Umum)** – digunakan untuk keperluan perjalanan umum, termasuk Haji dan Umroh.  
+2. **Paspor Khusus (Paspor Haji/Umroh)** – dikeluarkan khusus untuk keperluan ibadah Haji dan Umroh, dengan kebijakan dan prosedur khusus.
+
+Namun, perlu dicatat bahwa **paspor biasa** yang dikeluarkan oleh Kementerian Hukum dan HAM (melalui Direktorat Jenderal Imigrasi) **dapat digunakan untuk Haji dan Umroh**, tanpa perlu paspor khusus. Paspor khusus tidak lagi dikeluarkan secara resmi sejak tahun 2019.  
+
+Jadi, **hanya ada satu jenis paspor yang digunakan untuk Haji dan Umroh, yaitu paspor biasa**, yang telah disetujui dan diperkuat oleh pemerintah untuk keperluan ibadah tersebut.",271,False,17.15,0.5,0.8,20,512,42006
+QA006,uji,Syarat,5,"Paspor biasa terdiri atas dua jenis menurut layanan paspor Haji dan Umroh dari Imigrasi Indonesia, yaitu:
+
+1. **Paspor Biasa (Paspor Umum)** – digunakan untuk keperluan perjalanan umum, termasuk Haji dan Umroh.  
+2. **Paspor Khusus (Paspor Haji/Umroh)** – dikeluarkan khusus untuk keperluan ibadah Haji dan Umroh, dengan catatan tertentu dan proses verifikasi lebih ketat.
+
+Namun, perlu diketahui bahwa **paspor biasa** yang dikeluarkan oleh Kementerian Hukum dan HAM (melalui Imigrasi) **sudah cukup untuk keperluan Haji dan Umroh**, dan tidak perlu paspor khusus secara resmi. Paspor khusus tidak lagi dikeluarkan secara terpisah sejak tahun 2020.
+
+Jadi, **jenis paspor yang digunakan untuk Haji dan Umroh adalah paspor biasa**.",246,False,17.15,0.5,0.8,20,512,42006
+QA007,uji,Syarat,1,"Dokumen seperti akta kelahiran, akta perkawinan, buku nikah, atau ijazah **tidak perlu** disertakan dalam persyaratan paspor untuk Haji dan Umroh.  
+
+Persyaratan utama yang wajib disertakan adalah:  
+- Paspor yang masih berlaku (minimal 6 bulan setelah keberangkatan)  
+- Akta kelahiran (dalam bentuk yang dapat dibaca, terkadang diperlukan fotokopi)  
+- Akta perkawinan (jika sudah menikah)  
+- Ijazah (jika diminta oleh agen atau kantor penerbitan, tapi bukan wajib secara umum)  
+
+Namun, **buku nikah** tidak biasanya diminta secara resmi. Dokumen yang diperlukan terutama adalah **akta kelahiran dan akta perkawinan** (jika berlaku).  
+
+Catatan:  
+- Semua dokumen harus **asli atau fotokopi yang tercatat** dan **dilengkapi dengan tanda tangan dan cap**.  
+- Dokumen harus **diterbitkan oleh instansi resmi** (seperti Dinas Kependudukan atau notaris).  
+
+Pastikan untuk memeriksa kebijakan terkini dari **Kementerian Agama RI** atau **agen Haji/Umroh yang ditunjuk**.",318,False,26.42,0.5,0.8,20,512,42007
+QA007,uji,Syarat,2,"Dokumen seperti akta kelahiran, akta perkawinan, buku nikah, atau ijazah **tidak wajib** sebagai persyaratan untuk paspor haji dan umroh.  
+
+Persyaratan utama yang harus disertakan adalah:  
+- Paspor yang masih berlaku (minimal 6 bulan setelah keberangkatan)  
+- Akta kelahiran (dengan sertifikat atau surat keterangan dari kecamatan/kota)  
+- Akta perkawinan (jika sudah menikah)  
+- Buku nikah (jika diperlukan oleh agen atau kantor imigrasi)  
+- Ijazah (tidak wajib, hanya untuk keperluan administrasi tertentu)  
+
+Namun, **akta kelahiran dan akta perkawinan** biasanya **diperlukan** untuk verifikasi identitas dan kelengkapan dokumen haji/umroh.  
+
+Catatan:  
+- Dokumen harus **asli atau fotokopi yang telah diakui** oleh pihak berwenang.  
+- Harus **dilengkapi dengan tanda tangan dan stamp** dari instansi terkait (seperti kecamatan, desa, atau Dinas Kependudukan).  
+- Dokumen harus **dalam bahasa Indonesia atau bahasa yang diterima** oleh kantor imigrasi.  
+
+Jadi, **akta kelahiran dan akta perkawinan penting**, sedangkan ijazah **tidak wajib**.",343,False,26.42,0.5,0.8,20,512,42007
+QA007,uji,Syarat,3,"Dokumen seperti akta kelahiran, akta perkawinan, buku nikah, atau ijazah **tidak wajib** sebagai persyaratan untuk paspor haji dan umroh.  
+
+Persyaratan utama yang diperlukan adalah:  
+- Paspor yang masih berlaku (minimal 6 bulan setelah keberangkatan)  
+- Akta kelahiran (dibutuhkan untuk anak-anak atau jika tidak ada paspor)  
+- Akta perkawinan (jika berangkat sebagai pasangan)  
+- Buku nikah (dalam beberapa kasus, tergantung kebijakan kantor haji/umroh)  
+- Ijazah (tidak diperlukan secara umum)  
+
+Namun, **akta kelahiran dan akta perkawinan** sering diminta untuk **verifikasi identitas dan keberangkatan**.  
+
+Catatan:  
+- Dokumen harus **asli atau fotokopi yang telah diakui** (dengan stempel dan tanda tangan)  
+- Harus **dilengkapi dengan terjemahan resmi** jika diperlukan (dalam bahasa Inggris atau bahasa resmi negara tujuan)  
+
+Peraturan bisa berubah, sehingga disarankan untuk **menghubungi kantor haji atau konsul negara tujuan** terkini.",314,False,26.42,0.5,0.8,20,512,42007
+QA007,uji,Syarat,4,"Dokumen seperti akta kelahiran, akta perkawinan, buku nikah, atau ijazah **tidak wajib** sebagai persyaratan untuk paspor haji dan umroh.  
+
+Persyaratan utama yang harus disertakan adalah:  
+- Paspor yang masih berlaku (minimal 6 bulan setelah keberangkatan)  
+- Akta kelahiran (dalam bentuk asli atau fotokopi yang telah dilegalisasi)  
+- Akta perkawinan (jika berstatus menikah)  
+- Buku nikah (jika diperlukan oleh agen atau instansi penerbit)  
+- Ijazah (tidak diperlukan secara umum)  
+
+Catatan:  
+- Dokumen harus **dilengkapi dengan legalisasi** sesuai ketentuan pemerintah (misalnya, legalisasi di kantor Dinas Kependudukan atau notaris).  
+- Dokumen harus **asli atau fotokopi yang jelas dan tercatat**.  
+- Setiap dokumen harus **sesuai dengan format dan syarat yang ditetapkan oleh Kementerian Agama atau penyelenggara haji/umroh**.  
+
+*Catatan penting: Persyaratan bisa berubah, sehingga selalu periksa secara resmi di situs resmi Kementerian Agama atau lembaga penyelenggara haji/umroh.*",326,False,26.42,0.5,0.8,20,512,42007
+QA007,uji,Syarat,5,"Dokumen seperti akta kelahiran, akta perkawinan, buku nikah, atau ijazah **tidak wajib** sebagai persyaratan untuk paspor haji dan umroh.  
+
+Persyaratan utama yang harus disertakan adalah:  
+- Paspor yang masih berlaku (minimal 6 bulan setelah keberangkatan)  
+- Akta kelahiran (dengan sertifikat keaslian jika diperlukan)  
+- Akta perkawinan (jika berstatus menikah)  
+- Buku nikah (jika diperlukan oleh agen atau kantor imigrasi)  
+- Ijazah (tidak wajib, hanya untuk keperluan administrasi tertentu)  
+
+Namun, **akta kelahiran dan akta perkawinan** harus **dilengkapi dengan sertifikat keaslian atau terjemahan resmi** jika diperlukan oleh kantor imigrasi atau agen haji/umroh.  
+
+Catatan:  
+- Dokumen harus **asli atau fotokopi yang telah dilegalisasi**  
+- Harus **diterjemahkan ke bahasa Indonesia** jika tidak dalam bahasa Indonesia  
+- Semua dokumen harus **sesuai dengan syarat yang ditetapkan oleh kantor haji/umroh atau kementerian terkait**  
+
+*Catatan: Persyaratan bisa berbeda tergantung negara tujuan dan agen yang ditunjuk.*",336,False,26.42,0.5,0.8,20,512,42007
+QA008,uji,Syarat,1,"Pemohon paspor haji dan umroh yang sudah pernah memiliki paspor biasa harus membawa:
+
+1. **Paspor biasa** (dengan masa berlaku minimal 6 bulan ke depan)  
+2. **Kartu identitas (KTP)**  
+3. **Surat keterangan dari kantor imigrasi** (jika diperlukan, tergantung kebijakan daerah)  
+4. **Surat pernyataan atau surat izin dari pihak yang relevan** (jika diperlukan)  
+5. **Foto berwarna ukuran 4x6 cm** (sesuai ketentuan yang berlaku)
+
+Catatan: Paspor biasa tidak perlu diganti, asal masih berlaku dan sesuai syarat. Namun, jika paspor sudah rusak atau tidak sesuai, bisa diminta untuk dibuat ulang sesuai prosedur.  
+
+*Periksa terlebih dahulu dengan kantor imigrasi atau kantor layanan paspor setempat karena ketentuan bisa berubah.*",239,False,15.44,0.5,0.8,20,512,42008
+QA008,uji,Syarat,2,"Pemohon paspor haji dan umroh yang sudah pernah memiliki paspor biasa harus membawa:
+
+1. **Paspor biasa** (dengan masa berlaku minimal 6 bulan ke depan)  
+2. **Kartu keluarga** (untuk membuktikan identitas dan hubungan keluarga)  
+3. **Kartu tanda penduduk (KTP)**  
+4. **Surat keterangan dari kantor imigrasi** (jika diperlukan, tergantung kebijakan daerah)  
+5. **Surat pernyataan atau surat izin dari pihak yang relevan** (jika diperlukan)  
+
+Catatan: Paspor biasa tidak perlu diganti, tapi harus dalam keadaan baik dan masih berlaku. Pastikan dokumen-dokumen tersebut valid dan sesuai dengan syarat yang ditetapkan oleh kantor imigrasi atau kantor konsulat.",215,False,15.44,0.5,0.8,20,512,42008
+QA008,uji,Syarat,3,"Pemohon paspor haji dan umroh yang sudah pernah memiliki paspor biasa harus membawa:
+
+1. **Paspor lama** (dengan masa berlaku minimal 6 bulan ke depan)  
+2. **Kartu keluarga** (untuk membuktikan identitas dan hubungan keluarga)  
+3. **Surat keterangan dari kantor imigrasi** (jika diperlukan, tergantung kebijakan daerah)  
+4. **Surat pernyataan atau surat izin dari pihak yang relevan** (jika diperlukan)  
+5. **Foto berwarna ukuran 4x6 cm** (sesuai ketentuan)  
+
+Catatan: Jika paspor lama sudah rusak atau tidak bisa digunakan, pemohon wajib mengajukan penggantian paspor terlebih dahulu.  
+
+*Catatan tambahan: Kebutuhan dokumen bisa berbeda tergantung kantor imigrasi atau kantor konsulat yang dituju. Disarankan memeriksa langsung ke kantor terdekat.*",253,False,15.44,0.5,0.8,20,512,42008
+QA008,uji,Syarat,4,"Pemohon paspor haji dan umroh yang sudah pernah memiliki paspor biasa harus membawa:
+
+1. **Paspor lama** (dengan masa berlaku minimal 6 bulan ke depan)  
+2. **Kartu identitas (KTP)**  
+3. **Surat keterangan dari kantor imigrasi** (jika diperlukan, tergantung kebijakan daerah)  
+4. **Surat permohonan paspor haji/umroh** (dari agen atau kantor perjalanan)  
+5. **Foto berwarna ukuran 3x4** (sesuai ketentuan)  
+
+Catatan: Paspor lama tidak perlu diganti, tetapi harus dibawa sebagai dokumen pendukung. Pastikan paspor masih berlaku dan tidak rusak.",185,False,15.44,0.5,0.8,20,512,42008
+QA008,uji,Syarat,5,"Pemohon paspor haji dan umroh yang sudah pernah memiliki paspor biasa harus membawa:
+
+1. **Paspor biasa** (dengan masa berlaku minimal 6 bulan ke depan)  
+2. **Kartu keluarga** (untuk verifikasi identitas)  
+3. **Kartu tanda penduduk (KTP)**  
+4. **Surat keterangan dari kantor imigrasi** (jika diperlukan, tergantung kebijakan daerah)  
+5. **Surat pernyataan atau surat izin dari pihak yang relevan** (jika diperlukan)  
+
+Catatan: Paspor biasa dapat digunakan sebagai dokumen dasar untuk pengajuan paspor haji/umroh, tetapi harus dalam kondisi baik dan masih berlaku.  
+
+*Catatan tambahan: Pemohon mungkin perlu mengajukan permohonan perpanjangan atau penggantian paspor tergantung kebijakan kantor imigrasi setempat.*",236,False,15.44,0.5,0.8,20,512,42008
+QA009,uji,Prosedur,1,"Aplikasi yang digunakan untuk pendaftaran permohonan paspor haji dan umroh adalah **Aplikasi e-Paspor Haji dan Umroh**.  
+
+Aplikasi ini dapat diunduh melalui **Google Play Store** (untuk perangkat Android) atau **App Store** (untuk perangkat iOS).  
+
+Catatan: Aplikasi ini disediakan oleh Kementerian Agama Republik Indonesia melalui Dinas Haji dan Umroh. Pastikan unduh dari sumber resmi untuk keamanan dan keakuratan data.",135,False,9.26,0.5,0.8,20,512,42009
+QA009,uji,Prosedur,2,"Aplikasi yang digunakan untuk pendaftaran permohonan paspor haji dan umroh adalah **Aplikasi e-Paspor Haji dan Umroh**.  
+
+Aplikasi ini dapat diunduh melalui **Google Play Store** (untuk perangkat Android) atau **Apple App Store** (untuk perangkat iOS).  
+
+Catatan: Aplikasi ini dikembangkan oleh Kementerian Agama Republik Indonesia bekerja sama dengan Badan Pengelola Haji dan Umroh (BPHU). Pastikan unduh dari sumber resmi untuk keamanan dan keakuratan data.",144,False,9.26,0.5,0.8,20,512,42009
+QA009,uji,Prosedur,3,"Aplikasi yang digunakan untuk pendaftaran permohonan paspor haji dan umroh adalah **Aplikasi e-Paspor Haji dan Umroh**. Aplikasi ini dapat diunduh melalui **Google Play Store** (untuk perangkat Android) atau **Apple App Store** (untuk perangkat iOS).  
+
+Pastikan untuk mengunduh aplikasi resmi dari sumber yang terpercaya agar terhindar dari penipuan.",107,False,9.26,0.5,0.8,20,512,42009
+QA009,uji,Prosedur,4,"Aplikasi yang digunakan untuk pendaftaran permohonan paspor haji dan umroh adalah **Aplikasi e-Paspor Haji dan Umroh**.  
+
+Aplikasi ini dapat diunduh melalui **Google Play Store** (untuk perangkat Android) atau **App Store** (untuk perangkat iOS).  
+
+Pastikan mengunduh aplikasi resmi dari situs resmi Kementerian Agama RI atau melalui link resmi yang dikeluarkan oleh Kementerian Agama.",122,False,9.26,0.5,0.8,20,512,42009
+QA009,uji,Prosedur,5,"Aplikasi yang digunakan untuk pendaftaran permohonan paspor haji dan umroh adalah **Aplikasi e-Paspor Haji dan Umroh**.  
+
+Aplikasi ini dapat diunduh melalui **Google Play Store** (untuk perangkat Android) atau **App Store** (untuk perangkat iOS).  
+
+Pastikan mengunduh aplikasi resmi dari situs resmi Kementerian Agama RI atau melalui link resmi yang diterbitkan oleh Kementerian Agama.",122,False,9.26,0.5,0.8,20,512,42009
+QA010,uji,Biaya,1,"Biaya paspor biasa nonelektronik 48 halaman untuk layanan paspor Haji dan Umroh di Indonesia saat ini adalah **Rp 150.000** (sebagai biaya administrasi), namun **biaya paspor itu sendiri** (termasuk proses cetak dan pengurusan) **tidak dikenakan tambahan** jika sudah termasuk dalam paket layanan Haji dan Umroh.
+
+Namun, perlu dicatat bahwa:
+
+- Biaya paspor **biasa (non-elektronik)** untuk warga Indonesia sekitar **Rp 150.000 – Rp 200.000**, tergantung kantor yang menangani.
+- Jika digunakan untuk keperluan Haji dan Umroh, biaya paspor **tidak ditambahkan** secara khusus, karena sudah termasuk dalam biaya layanan Haji/Umroh.
+- Biaya ini bisa berubah sesuai kebijakan Kementerian Kebudayaan dan Pariwisata atau Direktorat Jenderal Imigrasi.
+
+**Catatan:** Biaya paspor biasa non-elektronik 48 halaman untuk layanan Haji dan Umroh **tidak lebih dari Rp 150.000**, dan biasanya sudah termasuk dalam paket.
+
+*Silakan konfirmasi langsung ke kantor Dinas Haji atau kantor imigrasi setempat untuk informasi terkini.*",336,False,21.23,0.5,0.8,20,512,42010
+QA010,uji,Biaya,2,"Biaya paspor biasa nonelektronik 48 halaman untuk layanan paspor Haji dan Umroh di Indonesia saat ini adalah **Rp 150.000** (sebagai informasi, biaya ini bisa berubah sesuai kebijakan terkini dari Kementerian Hukum dan HAM atau Direktorat Jenderal Kependudukan dan Pencatatan Sipil).  
+
+Namun, perlu diketahui bahwa biaya ini **tidak termasuk biaya pengurusan paspor haji/umroh** yang dikeluarkan oleh lembaga penyelenggara (misalnya lembaga haji atau umroh).  
+
+*Catatan: Harga bisa berubah, sebaiknya konfirmasi langsung ke kantor Kemenkumham atau Dinas Kependudukan setempat.*",194,False,21.23,0.5,0.8,20,512,42010
+QA010,uji,Biaya,3,"Biaya paspor biasa nonelektronik 48 halaman untuk layanan paspor Haji dan Umroh di Indonesia saat ini adalah **Rp 125.000** (sebagai biaya administrasi).  
+
+Catatan: Biaya ini bisa berubah tergantung kebijakan terkini dari Kementerian Kebudayaan dan Pariwisata, atau Direktorat Jenderal Imigrasi. Rekomendasi: pastikan untuk memeriksa secara resmi di situs resmi Kemenkumham atau Dinas Kependudukan dan Pencatatan Sipil setempat.",141,False,21.23,0.5,0.8,20,512,42010
+QA010,uji,Biaya,4,"Biaya paspor biasa nonelektronik 48 halaman untuk layanan paspor Haji dan Umroh di Indonesia saat ini adalah **Rp 150.000** (sebagai informasi, biaya ini dapat berubah tergantung perubahan kebijakan pemerintah).  
+
+Catatan: Biaya ini berlaku untuk layanan paspor biasa, bukan paspor elektronik. Untuk informasi terbaru, disarankan untuk memeriksa langsung di situs resmi Kementerian Hukum dan HAM atau Kantor Paspor terdekat.",136,False,21.23,0.5,0.8,20,512,42010
+QA010,uji,Biaya,5,"Biaya paspor biasa nonelektronik 48 halaman untuk layanan paspor Haji dan Umroh di Indonesia saat ini adalah **Rp 150.000** (sebagai informasi umum, biaya bisa berubah sesuai kebijakan terkini dari Kementerian Hukum dan HAM atau Direktorat Jenderal Imigrasi).  
+
+Catatan: Biaya ini belum termasuk biaya administrasi atau pengiriman, dan bisa berbeda tergantung lokasi dan waktu pendaftaran.  
+
+*Silakan konfirmasi langsung ke kantor Imigrasi terdekat atau situs resmi Kemenkumham untuk informasi terbaru.*",157,False,21.23,0.5,0.8,20,512,42010
+QA015,uji,Prosedur,1,"Pejabat Imigrasi menyampaikan bahwa paspor yang rusak tidak dapat digunakan lagi untuk keperluan perjalanan, sehingga perlu diganti agar pemegang paspor dapat melanjutkan perjalanan secara sah dan sesuai ketentuan hukum.",62,False,4.49,0.5,0.8,20,512,42015
+QA015,uji,Prosedur,2,"Pejabat Imigrasi menyampaikan kebutuhan penggantian paspor rusak kepada Kepala Kantor Imigrasi, termasuk data pemohon, kondisi paspor rusak, dan alasan penggantian, agar dapat dipertimbangkan sesuai prosedur dan kebijakan yang berlaku.",72,False,4.49,0.5,0.8,20,512,42015
+QA015,uji,Prosedur,3,"Pejabat Imigrasi menyampaikan kebutuhan penggantian paspor rusak kepada Kepala Kantor Imigrasi untuk mendapatkan pertimbangan mengenai kepatuhan terhadap prosedur, ketersediaan dokumen, dan kebijakan penggantian paspor sesuai peraturan yang berlaku.",75,False,4.49,0.5,0.8,20,512,42015
+QA015,uji,Prosedur,4,"Pejabat Imigrasi menyampaikan kebutuhan penggantian paspor rusak kepada Kepala Kantor Imigrasi, termasuk data pemohon, kondisi paspor rusak, dan kebutuhan administrasi atau dokumen pendukung yang diperlukan.",62,False,4.49,0.5,0.8,20,512,42015
+QA015,uji,Prosedur,5,"Pejabat Imigrasi menyampaikan bahwa paspor tersebut rusak dan perlu diganti, serta memerlukan pertimbangan terkait kebutuhan dan kelayakan penggantian berdasarkan aturan yang berlaku.",53,False,4.49,0.5,0.8,20,512,42015
+QA016,uji,Durasi,1,Paspor dapat ditangguhkan selama **maksimal 6 bulan** jika hilang atau rusak karena kecerobohan atau kelalaian disertai alasan yang tidak dapat diterima.,46,False,2.94,0.5,0.8,20,512,42016
+QA016,uji,Durasi,2,Paspor dapat ditangguhkan selama **maksimal 6 bulan** jika hilang atau rusak karena kecerobohan atau kelalaian disertai alasan yang tidak dapat diterima.,46,False,2.94,0.5,0.8,20,512,42016
+QA016,uji,Durasi,3,Paspor dapat ditangguhkan selama **maksimal 6 bulan** jika hilang atau rusak karena kecerobohan atau kelalaian disertai alasan yang tidak dapat diterima.,46,False,2.94,0.5,0.8,20,512,42016
+QA016,uji,Durasi,4,Paspor dapat ditangguhkan selama **maksimal 6 bulan** jika hilang atau rusak karena kecerobohan atau kelalaian disertai alasan yang tidak dapat diterima.,46,False,2.94,0.5,0.8,20,512,42016
+QA016,uji,Durasi,5,Paspor dapat ditangguhkan selama **maksimal 6 bulan** jika hilang atau rusak karena kecerobohan atau kelalaian disertai alasan yang tidak dapat diterima.,46,False,2.94,0.5,0.8,20,512,42016
+QA018,uji,Biaya,1,"Biaya layanan pengubahan data paspor di Indonesia saat ini adalah **Rp 75.000** (untuk perubahan data seperti nama, tempat lahir, atau tanggal lahir). Biaya ini berlaku untuk pengubahan data paspor yang dilakukan di Kantor Imigrasi.  
+
+Catatan: Biaya bisa berubah sesuai kebijakan terkini, sehingga disarankan untuk memverifikasi langsung di situs resmi Kementerian Hukum dan HAM atau Kantor Imigrasi terdekat.",122,False,8.13,0.5,0.8,20,512,42018
+QA018,uji,Biaya,2,"Biaya layanan pengubahan data paspor di Indonesia saat ini adalah **Rp 75.000** (untuk perubahan data seperti nama, tempat lahir, atau tanggal lahir). Biaya ini berlaku untuk pengubahan data yang dilakukan di Kantor Imigrasi terdekat.  
+
+Catatan: Biaya bisa berubah, sehingga disarankan untuk memeriksa langsung di situs resmi Kemenkumham atau Kantor Imigrasi setempat.",111,False,8.13,0.5,0.8,20,512,42018
+QA018,uji,Biaya,3,"Biaya layanan pengubahan data paspor di Indonesia saat ini adalah **Rp 75.000** (untuk perubahan data seperti nama, tempat lahir, atau tanggal lahir). Biaya ini berlaku untuk penggantian data paspor yang dilakukan di Kantor Imigrasi.  
+
+Catatan: Biaya bisa berubah, sehingga disarankan untuk memeriksa kembali di situs resmi Kementerian Hukum dan HAM atau kantor imigrasi terdekat.",116,False,8.13,0.5,0.8,20,512,42018
+QA018,uji,Biaya,4,"Biaya layanan pengubahan data paspor di Indonesia saat ini adalah **Rp 75.000** (untuk perubahan data seperti nama, tempat lahir, atau tanggal lahir).  
+
+Catatan: Biaya ini berlaku untuk pengubahan data yang dilakukan di kantor imigrasi atau kantor layanan kependudukan. Harga bisa berubah sesuai kebijakan terkini, sehingga disarankan untuk memverifikasi langsung di situs resmi Kementerian Hukum dan HAM atau kantor terdekat.",126,False,8.13,0.5,0.8,20,512,42018
+QA018,uji,Biaya,5,"Biaya layanan pengubahan data paspor di Indonesia saat ini adalah **Rp 75.000** (untuk perubahan data seperti nama, tempat lahir, atau tanggal lahir).  
+
+Catatan: Biaya ini berlaku untuk pengubahan data yang dilakukan di Kantor Imigrasi terdekat. Biaya bisa berbeda tergantung wilayah dan jenis perubahan data. Selalu periksa informasi terkini di situs resmi Kemenkumham atau Kantor Imigrasi setempat.",122,False,8.13,0.5,0.8,20,512,42018
+QA019,uji,Prosedur,1,"Pemohon pengubahan data paspor harus mengisi **Formulir Permohonan Perubahan Data Paspor** (Formulir 11).  
+
+Formulir ini tersedia di:  
+- Kantor Kepolisian Republik Indonesia (Kepolisian Sektor) terdekat,  
+- Website resmi Kementerian Hukum dan HAM (https://www.kemendagri.go.id),  
+- Aplikasi e-Service Kemenkumham,  
+- Di kantor Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+
+Catatan: Pengubahan data paspor hanya bisa dilakukan jika data tersebut terkait dengan identitas pribadi (seperti nama, tanggal lahir, atau jenis kelamin), dan harus disertai dokumen pendukung seperti KTP, surat keterangan dari pihak ketiga (jika diperlukan), serta fotokopi paspor.",217,False,13.44,0.5,0.8,20,512,42019
+QA019,uji,Prosedur,2,"Pemohon pengubahan data paspor wajib mengisi **Formulir Permohonan Perubahan Data Paspor** (Formulir Kepala 12).  
+
+Formulir ini tersedia di:  
+- Kantor Kepolisian Negara Republik Indonesia (Kepolisian Resor) terdekat,  
+- Website resmi Kementerian Hukum dan HAM (https://www.kemendagri.go.id),  
+- Aplikasi e-Service Kemenkumham,  
+- Di kantor Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+
+Catatan: Formulir harus diisi lengkap dan dilengkapi dengan dokumen pendukung seperti fotokopi KTP, paspor lama, dan surat keterangan dari pihak ketiga jika diperlukan.",197,False,13.44,0.5,0.8,20,512,42019
+QA019,uji,Prosedur,3,"Pemohon pengubahan data paspor wajib mengisi **Formulir Permohonan Perubahan Data Paspor** (Formulir 102).  
+
+Formulir ini tersedia di:  
+- Kantor Kepolisian Negara Republik Indonesia (Polri) terdekat,  
+- Website resmi Kementerian Kebudayaan, Kepemudaan, dan Olahraga (Kemenpora) atau Direktorat Jenderal Imigrasi Kemenkumham,  
+- Aplikasi e-Service Kemenkumham atau di situs resmi **https://www.kemendagri.go.id** atau **https://www.imigrasi.kemendagri.go.id**.  
+
+Catatan: Formulir harus diisi lengkap dan disertai dokumen pendukung seperti fotokopi KTP, paspor lama, dan surat keterangan dari pihak ketiga jika diperlukan.",214,False,13.44,0.5,0.8,20,512,42019
+QA019,uji,Prosedur,4,"Pemohon pengubahan data paspor wajib mengisi **Formulir Permohonan Perubahan Data Paspor** (Formulir 03).  
+
+Formulir ini tersedia di:  
+- Kantor Kepolisian Republik Indonesia (Kepolisian Daerah atau Polres setempat)  
+- Website resmi Kemenkumham atau Direktorat Jenderal Imigrasi Kemenkumham (https://www.imigrasi.kemendagri.go.id)  
+- Agen paspor resmi yang bekerja sama dengan Kemenkumham  
+
+Catatan: Formulir harus diisi lengkap dan disertai dokumen pendukung seperti fotokopi KTP, paspor lama, dan surat keterangan dari pihak ketiga jika diperlukan.",179,False,13.44,0.5,0.8,20,512,42019
+QA019,uji,Prosedur,5,"Pemohon pengubahan data paspor wajib mengisi **Formulir Permohonan Perubahan Data Paspor** (Formulir 01). Formulir ini tersedia di:
+
+- Kantor Kepolisian Republik Indonesia (Kepolisian Daerah atau Polsek terdekat),  
+- Website resmi Kemenkumham (https://www.kemenkumham.go.id),  
+- Aplikasi e-Service Kemenkumham,  
+- Atau di kantor Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat.
+
+Catatan: Formulir ini harus diisi lengkap dan disertai dokumen pendukung seperti fotokopi KTP, paspor lama, dan surat keterangan dari pihak ketiga jika diperlukan.",187,False,13.44,0.5,0.8,20,512,42019
+QA020,uji,Prosedur,1,"Penyebab penolakan permohonan perubahan data paspor antara lain:
+
+1. Data yang dimohon tidak sesuai dengan dokumen pendukung (misalnya, surat keterangan rumah tangga, akta kelahiran, atau surat keterangan kerja).  
+2. Perubahan data melanggar ketentuan hukum (misalnya, perubahan nama yang tidak sesuai dengan peraturan hukum).  
+3. Dokumen pendukung tidak lengkap atau tidak sah.  
+4. Permohonan diajukan oleh pihak yang tidak berhak (misalnya, perubahan nama orang tua yang tidak berhubungan langsung).  
+5. Data yang dimohon sudah pernah diubah sebelumnya dan tidak sesuai dengan data yang tercatat.  
+6. Tidak ada alasan yang sah atau tidak dapat dibuktikan secara hukum.  
+
+Semua permohonan harus didukung oleh dokumen yang valid dan sesuai dengan ketentuan yang berlaku.",228,False,15.99,0.5,0.8,20,512,42020
+QA020,uji,Prosedur,2,"Penyebab penolakan permohonan perubahan data paspor antara lain:
+
+1. Data yang diminta tidak sesuai dengan dokumen resmi (misalnya, KK, surat keterangan, atau akta kelahiran).  
+2. Perubahan data melanggar ketentuan hukum atau aturan paspor.  
+3. Tidak ada bukti yang cukup atau tidak lengkap.  
+4. Perubahan data yang tidak sesuai dengan fakta (misalnya, perubahan nama yang tidak sesuai dengan surat keterangan).  
+5. Permohonan diajukan lebih dari satu kali tanpa alasan yang sah.  
+6. Data yang diubah mengubah identitas secara signifikan (misalnya, perubahan agama atau jenis kelamin tanpa dokumen resmi).  
+
+Semua permohonan harus didukung oleh dokumen yang valid dan sesuai dengan ketentuan yang berlaku.",210,False,15.99,0.5,0.8,20,512,42020
+QA020,uji,Prosedur,3,"Penyebab penolakan permohonan perubahan data paspor antara lain:
+
+1. Data yang diminta tidak sesuai dengan dokumen resmi (misalnya, KTP, surat keterangan, atau akta kelahiran).  
+2. Perubahan data melanggar ketentuan hukum atau aturan paspor (misalnya, perubahan nama yang tidak sesuai dengan dokumen kependudukan).  
+3. Tidak ada surat keterangan resmi dari pihak berwenang (seperti RT/RW, kecamatan, atau instansi terkait).  
+4. Data yang dimohon tidak sesuai dengan data yang tercatat di sistem pemerintah.  
+5. Permohonan diajukan dengan informasi yang tidak lengkap atau tidak jelas.  
+6. Perubahan nama karena pernikahan atau perceraian belum disetujui secara resmi.  
+7. Paspor sudah kadaluarsa atau belum diperpanjang.  
+
+Semua dokumen harus valid, lengkap, dan sesuai dengan ketentuan yang berlaku.",240,False,15.99,0.5,0.8,20,512,42020
+QA020,uji,Prosedur,4,"Penyebab penolakan permohonan perubahan data paspor antara lain:
+
+1. Data yang diminta tidak sesuai dengan dokumen resmi (misalnya, KK, surat keterangan, atau akta kelahiran).  
+2. Perubahan data melanggar ketentuan hukum atau aturan paspor (misalnya, perubahan nama yang tidak sesuai dengan nama dalam dokumen resmi).  
+3. Dokumen pendukung tidak lengkap atau tidak valid.  
+4. Permohonan diajukan oleh pihak yang tidak berhak (misalnya, orang tua mengganti nama anak tanpa izin).  
+5. Perubahan data terjadi setelah paspor telah dikeluarkan dan tidak sesuai dengan prosedur.  
+6. Ada perubahan data yang tidak dapat dibuktikan secara sah atau tidak dapat diverifikasi.  
+
+Semua permohonan harus didukung oleh dokumen yang valid dan sesuai dengan ketentuan yang berlaku.",222,False,15.99,0.5,0.8,20,512,42020
+QA020,uji,Prosedur,5,"Penyebab penolakan permohonan perubahan data paspor antara lain:
+
+1. Data yang diminta tidak sesuai dengan dokumen pendukung (misalnya, surat keterangan rumah tangga atau akta nikah yang tidak valid).  
+2. Perubahan data melanggar ketentuan hukum atau aturan paspor (misalnya, perubahan nama yang tidak sesuai dengan nama dalam dokumen resmi).  
+3. Dokumen pendukung tidak lengkap atau tidak berlaku (misalnya, surat keterangan tidak berkedudukan atau surat pernyataan yang tidak ditandatangani).  
+4. Perubahan data bertentangan dengan data yang sudah tercatat dalam sistem paspor.  
+5. Permohonan diajukan oleh pihak yang tidak berwenang atau tidak memiliki hak untuk mengubah data tersebut.  
+6. Tidak ada bukti keaslian atau kebenaran perubahan data (misalnya, perubahan nama karena pernikahan tidak disertai akta nikah resmi).  
+
+Semua dokumen harus valid, lengkap, dan sesuai dengan ketentuan yang berlaku.",261,False,15.99,0.5,0.8,20,512,42020
+QA021,uji,Instansi,1,"Sebelum persetujuan Direktur Jenderal Imigrasi, diperlukan persetujuan dari **Kepala Badan Pengawas Imigrasi** (atau sesuai struktur kelembagaan saat ini, mungkin Kepala BPSI atau Kepala Dinas Imigrasi terkait). Namun, dalam konteks alur pengubahan data paspor, biasanya persetujuan dari **Kepala Kantor Imigrasi** atau **Kepala Subbidang** terkait yang lebih tinggi dari level lokal, tergantung pada jenis perubahan dan tingkat kebijakan.
+
+Namun, secara umum, **tidak ada persetujuan di atas Direktur Jenderal** dalam alur pengubahan data paspor yang biasa dilakukan oleh kantor imigrasi. Pengubahan data paspor biasanya dilakukan oleh **Kepala Kantor Imigrasi** atau **Petugas Imigrasi** dengan persetujuan dari **Direktur Jenderal Imigrasi** sebagai akhir alur.
+
+Jadi, jawaban yang paling tepat:  
+**Tidak ada persetujuan dari pihak lain sebelum Direktur Jenderal Imigrasi** dalam alur pengubahan data paspor.",286,False,17.78,0.5,0.8,20,512,42021
+QA021,uji,Instansi,2,"Sebelum persetujuan Direktur Jenderal Imigrasi, diperlukan persetujuan dari **Kepala Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPSDM)** atau **Kepala Badan Pengawasan dan Pengelolaan Keuangan**, tergantung pada jenis pengubahan data. Namun, untuk pengubahan data paspor secara umum, **tidak ada persetujuan khusus sebelum Direktur Jenderal**, kecuali dalam kasus yang melibatkan perubahan data penting seperti identitas atau status keimigrasian.
+
+Jadi, **tidak diperlukan persetujuan dari pihak lain sebelum Direktur Jenderal Imigrasi** untuk pengubahan data paspor biasa. Pengubahan data paspor dilakukan oleh petugas yang berwenang dan disetujui oleh Direktur Jenderal Imigrasi setelah verifikasi.",218,False,17.78,0.5,0.8,20,512,42021
+QA021,uji,Instansi,3,"Sebelum persetujuan Direktur Jenderal Imigrasi, diperlukan persetujuan dari **Kepala Badan Pengawasan dan Pengelolaan Keuangan (BPPK)** atau **Kepala Badan Pengawas Keuangan dan Pembangunan (BPKP)**, tergantung pada jenis pengubahan data. Namun, untuk pengubahan data paspor secara umum, biasanya hanya memerlukan **persetujuan dari Kepala Dinas Imigrasi atau Kepala Kantor Imigrasi** terkait, sebelum dikirim ke Direktur Jenderal Imigrasi.
+
+Namun, secara resmi dalam peraturan, **tidak ada tahap persetujuan khusus sebelum Direktur Jenderal Imigrasi** untuk pengubahan data paspor, karena hal ini merupakan tindakan administratif yang dilakukan oleh petugas di tingkat kantor imigrasi.
+
+**Jawaban singkat: Tidak ada persetujuan khusus sebelum Direktur Jenderal Imigrasi. Pengubahan data paspor dilakukan langsung oleh petugas di tingkat kantor imigrasi.**",265,False,17.78,0.5,0.8,20,512,42021
+QA021,uji,Instansi,4,"Sebelum persetujuan Direktur Jenderal Imigrasi, diperlukan persetujuan dari **Kepala Badan Pengawas Imigrasi** (atau sesuai struktur organisasi yang berlaku). Namun, dalam praktiknya, untuk pengubahan data paspor, biasanya hanya memerlukan **persetujuan dari Kepala Kantor Imigrasi** atau **Kepala Subbagian/Unit Terkait** terkait, tergantung jenis perubahan dan tingkat kebijakan yang terlibat.
+
+Namun, secara umum, **tidak ada persetujuan di atas Direktur Jenderal** untuk pengubahan data paspor yang bersifat administratif. Pengubahan data paspor biasanya dilakukan secara langsung oleh petugas imigrasi dengan persetujuan dari **Kepala Kantor Imigrasi** atau **Petugas Pengelola Paspor**.
+
+Jadi, jawabannya:  
+**Kepala Kantor Imigrasi**.",230,False,17.78,0.5,0.8,20,512,42021
+QA021,uji,Instansi,5,"Sebelum persetujuan Direktur Jenderal Imigrasi, diperlukan persetujuan dari **Kepala Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPSDM)** atau **Kepala Kantor Pelayanan Imigrasi** tergantung pada jenis pengubahan data. Namun, dalam konteks umum pengubahan data paspor, biasanya hanya perlu **persetujuan dari Kepala Kantor Pelayanan Imigrasi** terkait yang bertanggung jawab atas data tersebut.
+
+Jadi, jawabannya adalah: **Kepala Kantor Pelayanan Imigrasi**.",149,False,17.78,0.5,0.8,20,512,42021
+QA022,uji,Syarat,1,"Untuk pengubahan data paspor, dokumen yang umum diperlukan antara lain:
+
+1. Paspor asli (dengan halaman data dan foto)  
+2. Fotokopi paspor (halaman data dan halaman pertama)  
+3. Kartu identitas (KTP) asli dan fotokopi  
+4. Surat keterangan dari pihak ketiga (jika perlu, misalnya perubahan nama karena pernikahan)  
+5. Surat pernyataan (jika perlu)  
+6. Formulir permohonan perubahan data paspor (dari Kemenkumham atau kantor imigrasi)
+
+Catatan: Syarat bisa berbeda tergantung jenis perubahan (nama, tanggal lahir, alamat, dll) dan lokasi pelayanan. Sebaiknya konfirmasi langsung ke kantor imigrasi terdekat.",203,False,15.08,0.5,0.8,20,512,42022
+QA022,uji,Syarat,2,"Untuk pengubahan data paspor, dokumen yang umum dipersyaratkan antara lain:
+
+1. Paspor yang akan diubah (dengan halaman data yang masih utuh).  
+2. Fotokopi KTP pemilik paspor.  
+3. Fotokopi surat keterangan dari instansi terkait (jika diperlukan, misalnya perubahan nama akibat pernikahan).  
+4. Surat pernyataan perubahan data (jika diperlukan).  
+5. Fotokopi surat pernyataan dari pihak ketiga (jika perubahan nama akibat pernikahan atau penggantian nama).  
+
+Catatan: Syarat bisa berbeda tergantung jenis perubahan data (nama, tempat lahir, tanggal lahir, dll.) dan kebijakan Kementerian Kebudayaan, Pariwisata, dan Kepemilikan. Disarankan untuk memeriksa langsung di Kantor Imigrasi atau situs resmi Kementerian Kebudayaan.",242,False,15.08,0.5,0.8,20,512,42022
+QA022,uji,Syarat,3,"Untuk pengubahan data paspor, dokumen yang umum dipersyaratkan antara lain:
+
+1. Paspor asli (dengan halaman data dan foto)  
+2. Kartu identitas (KTP)  
+3. Surat keterangan dari pihak ketiga (jika diperlukan, misalnya perubahan nama karena pernikahan)  
+4. Fotokopi dokumen yang relevan (KTP, surat pernyataan, dll)  
+5. Formulir permohonan perubahan data paspor (diberikan oleh kantor imigrasi)
+
+Catatan: Syarat bisa berbeda tergantung jenis perubahan (nama, tanggal lahir, alamat, dll) dan kebijakan kantor imigrasi setempat. Sebaiknya konfirmasi langsung ke kantor imigrasi terdekat.",193,False,15.08,0.5,0.8,20,512,42022
+QA022,uji,Syarat,4,"Untuk pengubahan data paspor, dokumen yang umum dipersyaratkan antara lain:
+
+1. Paspor yang akan diubah (dengan status aktif).  
+2. Fotokopi halaman data paspor (termasuk nomor paspor dan tanggal kelahiran).  
+3. Fotokopi KTP pemilik paspor.  
+4. Surat keterangan dari pihak ketiga (jika perlu, misalnya perubahan nama akibat pernikahan).  
+5. Fotokopi surat pernyataan atau surat keterangan dari instansi terkait (jika diperlukan).  
+6. Foto berwarna terbaru (ukuran sesuai ketentuan).  
+
+Catatan: Syarat bisa berbeda tergantung jenis perubahan (misalnya nama, tanggal lahir, atau alamat) dan kebijakan kantor paspor setempat. Disarankan untuk memeriksa langsung di kantor paspor terdekat atau melalui situs resmi Kemenkumham.",234,False,15.08,0.5,0.8,20,512,42022
+QA022,uji,Syarat,5,"Untuk pengubahan data paspor, dokumen yang umum dipersyaratkan antara lain:
+
+1. Paspor lama (dengan catatan data yang akan diubah)  
+2. KTP (Kartu Tanda Penduduk)  
+3. Fotokopi KTP  
+4. Surat keterangan dari instansi terkait (jika diperlukan, misalnya perubahan nama akibat pernikahan)  
+5. Surat pernyataan atau surat permohonan pengubahan data  
+6. Foto berwarna ukuran 4x6 (sesuai ketentuan Kemenkumham)  
+
+Catatan: Syarat bisa berbeda tergantung jenis perubahan (misalnya nama, tanggal lahir, atau alamat). Disarankan untuk memeriksa terlebih dahulu di situs resmi Kemenkumham atau kantor paspor terdekat.",206,False,15.08,0.5,0.8,20,512,42022
+QA024,uji,Durasi,1,"Anak dapat berstatus kewarganegaraan ganda terbatas hingga usia **18 tahun**, kecuali ada ketentuan khusus dari negara yang bersangkutan.",45,False,5.69,0.5,0.8,20,512,42024
+QA024,uji,Durasi,2,"Seorang anak dapat berstatus kewarganegaraan ganda terbatas hingga usia **18 tahun**, kecuali jika negara-negara tersebut mengatur batas usia yang berbeda.",48,False,5.69,0.5,0.8,20,512,42024
+QA024,uji,Durasi,3,"Anak dapat berstatus kewarganegaraan ganda terbatas hingga usia **18 tahun**, kecuali ada ketentuan khusus dari undang-undang negara yang bersangkutan.",50,False,5.69,0.5,0.8,20,512,42024
+QA024,uji,Durasi,4,"Anak dapat berstatus kewarganegaraan ganda terbatas hingga usia **18 tahun**, kecuali jika negara tersebut menetapkan usia yang berbeda. Setelah usia tersebut, status kewarganegaraan ganda terbatas biasanya berakhir, dan anak dianggap memiliki kewarganegaraan tunggal sesuai hukum negara yang berlaku.",95,False,5.69,0.5,0.8,20,512,42024
+QA024,uji,Durasi,5,"Seorang anak dapat berstatus kewarganegaraan ganda terbatas hingga usia **18 tahun**, kecuali ada ketentuan khusus dalam undang-undang kewarganegaraan masing-masing negara.",57,False,5.69,0.5,0.8,20,512,42024
+QA025,uji,Durasi,1,"Paling lambat, pernyataan memilih kewarganegaraan harus disampaikan oleh anak berkewarganegaraan ganda **sebelum usia 21 tahun**.",44,False,2.91,0.5,0.8,20,512,42025
+QA025,uji,Durasi,2,"Paling lambat, pernyataan memilih kewarganegaraan harus disampaikan oleh anak berkewarganegaraan ganda **pada usia 21 tahun**.",44,False,2.91,0.5,0.8,20,512,42025
+QA025,uji,Durasi,3,"Paling lambat, pernyataan memilih kewarganegaraan harus disampaikan oleh anak berkewarganegaraan ganda **sebelum usia 21 tahun**.",44,False,2.91,0.5,0.8,20,512,42025
+QA025,uji,Durasi,4,"Paling lambat, pernyataan memilih kewarganegaraan harus disampaikan oleh anak berkewarganegaraan ganda **sebelum usia 21 tahun**.",44,False,2.91,0.5,0.8,20,512,42025
+QA025,uji,Durasi,5,"Paling lambat, pernyataan memilih kewarganegaraan harus disampaikan oleh anak berkewarganegaraan ganda **pada usia 21 tahun**.",44,False,2.91,0.5,0.8,20,512,42025
+QA026,uji,Syarat,1,Anak WNI yang diangkat sebagai anak sah oleh WNA berdasarkan ketetapan pengadilan dapat berstatus kewarganegaraan ganda terbatas jika belum berusia **18 tahun**.,50,False,3.76,0.5,0.8,20,512,42026
+QA026,uji,Syarat,2,Anak WNI yang diangkat sebagai anak sah oleh WNA berdasarkan ketetapan pengadilan dapat berstatus kewarganegaraan ganda terbatas jika **belum berusia 18 tahun**.,51,False,3.76,0.5,0.8,20,512,42026
+QA026,uji,Syarat,3,Anak WNI yang diangkat sebagai anak sah oleh WNA berdasarkan ketetapan pengadilan dapat berstatus kewarganegaraan ganda terbatas jika **belum berusia 18 tahun**.,51,False,3.76,0.5,0.8,20,512,42026
+QA026,uji,Syarat,4,Anak WNI yang diangkat sebagai anak sah oleh WNA berdasarkan ketetapan pengadilan dapat berstatus kewarganegaraan ganda terbatas jika **belum berusia 18 tahun**.,51,False,3.76,0.5,0.8,20,512,42026
+QA026,uji,Syarat,5,Anak WNI yang diangkat sebagai anak sah oleh WNA berdasarkan ketetapan pengadilan dapat berstatus kewarganegaraan ganda terbatas jika **belum berusia 18 tahun**.,51,False,3.76,0.5,0.8,20,512,42026
+QA027,uji,Biaya,1,"Tidak ada biaya afidavit untuk anak berkewarganegaraan ganda terbatas yang memiliki paspor kebangsaan lain. Afidavit adalah pernyataan resmi yang biasanya dikeluarkan oleh pihak berwenang atau instansi terkait, dan biayanya tergantung pada jenis dokumen dan negara yang bersangkutan. Di Indonesia, dokumen seperti afidavit yang diperlukan untuk kepentingan kewarganegaraan biasanya tidak dikenai biaya oleh pemerintah. Namun, biaya administrasi lainnya (seperti pengurusan paspor) mungkin dikenakan sesuai kebijakan resmi.",155,False,14.94,0.5,0.8,20,512,42027
+QA027,uji,Biaya,2,"Biaya afidavit untuk anak berkewarganegaraan ganda terbatas yang memiliki paspor kebangsaan lain **tidak dikenakan** secara resmi di Indonesia. Afidavit biasanya merupakan dokumen pernyataan yang dikeluarkan oleh pihak berwenang atau lembaga hukum, dan tidak dikenai biaya administrasi seperti surat keputusan atau dokumen resmi lainnya.
+
+Namun, jika afidavit tersebut diperlukan dalam proses administrasi (misalnya untuk perubahan status kewarganegaraan), biaya bisa tergantung pada instansi yang menangani (seperti Kementerian Hukum dan HAM atau Dinas Kependudukan dan Pencatatan Sipil). Biaya tersebut **biasanya tidak mencakup** biaya dokumen kebangsaan lain.
+
+Jadi, **biaya afidavit = Rp0** (tidak dikenakan), tetapi pastikan untuk memeriksa kebijakan terkini dari instansi terkait.",236,False,14.94,0.5,0.8,20,512,42027
+QA027,uji,Biaya,3,"Biaya afidavit untuk anak dengan kewarganegaraan ganda terbatas tidak dikenai biaya, karena afidavit merupakan dokumen pernyataan yang tidak memerlukan biaya administrasi. Namun, jika ada proses pendaftaran atau verifikasi kewarganegaraan yang melibatkan pemerintah, biayanya tergantung pada instansi yang bersangkutan (misalnya Kementerian Hukum dan HAM atau Dinas Kependudukan dan Pencatatan Sipil). Untuk informasi lebih akurat, sebaiknya hubungi instansi terkait secara langsung.",148,False,14.94,0.5,0.8,20,512,42027
+QA027,uji,Biaya,4,"Tidak ada biaya afidavit untuk anak berkewarganegaraan ganda terbatas yang memiliki paspor kebangsaan lain. Afidavit adalah pernyataan resmi yang biasanya dikeluarkan oleh instansi resmi, dan biayanya tergantung pada jenis dokumen dan negara yang bersangkutan. Di Indonesia, tidak dikenakan biaya khusus untuk afidavit dalam konteks kewarganegaraan ganda. Namun, biaya administrasi lainnya (seperti pengurusan dokumen kependudukan) mungkin dikenakan sesuai ketentuan peraturan daerah atau instansi terkait.",149,False,14.94,0.5,0.8,20,512,42027
+QA027,uji,Biaya,5,"Biaya afidavit untuk anak dengan kewarganegaraan ganda terbatas tidak dikenakan, karena afidavit merupakan dokumen pernyataan yang tidak memerlukan biaya administratif. Namun, biaya yang mungkin dikenakan tergantung pada instansi yang mengajukan permohonan (misalnya, kantor imigrasi atau kejaksaan), dan biasanya terkait dengan proses administrasi, bukan afidavit sendiri.
+
+Jika ada kebutuhan untuk melampirkan afidavit, pastikan untuk memeriksa petunjuk resmi dari instansi terkait (seperti Kemenkumham atau Kemenlu) terkini.",158,False,14.94,0.5,0.8,20,512,42027
+QA028,uji,Syarat,1,"Anak berkewarganegaraan ganda terbatas yang hanya memiliki paspor asing **dibebaskan dari kewajiban untuk mengurus kewarganegaraan Indonesia** (seperti pendaftaran atau pengajuan dokumen kebangsaan). Namun, **tidak dibebaskan dari kewajiban hukum atau administratif lainnya** seperti wajib pajak, wajib tanda tangan, atau kewajiban perpajakan sesuai ketentuan perundang-undangan yang berlaku.
+
+Catatan: Kewarganegaraan ganda terbatas dalam konteks Indonesia berarti anak tersebut memiliki dua kewarganegaraan, tetapi hanya satu yang diterima secara resmi oleh negara tersebut. Jika hanya memiliki paspor asing, maka kewarganegaraan Indonesia tidak aktif secara hukum, sehingga tidak ada kewajiban kewarganegaraan Indonesia.",216,False,15.27,0.5,0.8,20,512,42028
+QA028,uji,Syarat,2,"Anak berkewarganegaraan ganda terbatas yang hanya memiliki paspor asing **dibebaskan dari kewajiban untuk membawa dan menunjukkan kartu identitas nasional Indonesia** (seperti KTP atau KK) saat berpergian atau beraktivitas di luar negeri, **asalkan** mereka telah memenuhi syarat sebagai warga negara ganda terbatas sesuai ketentuan hukum Indonesia.
+
+Namun, **tidak dibebaskan dari kewajiban hukum lainnya**, seperti:
+
+- Kewajiban untuk melaporkan perubahan status kependudukan.
+- Kewajiban untuk memperoleh izin perjalanan jika diperlukan oleh negara asal (jika ada ketentuan khusus).
+- Kewajiban untuk memenuhi syarat keanggotaan dalam kegiatan yang melibatkan keamanan negara atau kepentingan nasional.
+
+Jadi, **hanya dibebaskan dari kewajiban membawa dokumen identitas nasional Indonesia** saat berada di luar negeri.",247,False,15.27,0.5,0.8,20,512,42028
+QA028,uji,Syarat,3,"Anak berkewarganegaraan ganda terbatas yang hanya memiliki paspor asing **dibebaskan dari kewajiban pengumuman keberadaan kewarganegaraan ganda** dan **kewajiban pengumuman perubahan status kewarganegaraan** kepada pihak berwenang Indonesia, selama tidak melakukan aktivitas yang melibatkan kepentingan negara atau keamanan nasional.  
+
+Namun, tetap harus memenuhi kewajiban hukum lainnya sesuai peraturan yang berlaku.",131,False,15.27,0.5,0.8,20,512,42028
+QA028,uji,Syarat,4,"Anak berkewarganegaraan ganda terbatas yang hanya memiliki paspor asing **dibebaskan dari kewajiban pengenaan pajak penghasilan (PPh) atas pendapatan yang diperoleh di luar negeri**, **asalkan tidak ada kewajiban hukum lain yang berlaku berdasarkan hukum negara asalnya**.
+
+Namun, penting dicatat bahwa **kebebasan dari kewajiban pajak ini tidak berlaku secara mutlak** dan tergantung pada peraturan pajak negara yang bersangkutan. Jika anak tersebut mendapatkan pendapatan di dalam negeri, maka tetap mungkin terkena kewajiban pajak sesuai hukum Indonesia.
+
+Jadi, secara umum:  
+**Dibebaskan dari kewajiban pajak penghasilan atas pendapatan luar negeri**.",206,False,15.27,0.5,0.8,20,512,42028
+QA028,uji,Syarat,5,"Anak berkewarganegaraan ganda terbatas yang hanya memiliki paspor asing **dibebaskan dari kewajiban pengajuan surat keterangan kewarganegaraan Indonesia** dan **kewajiban pendaftaran sebagai warga negara Indonesia**. Namun, tetap harus memenuhi syarat hukum sesuai peraturan yang berlaku.",89,False,15.27,0.5,0.8,20,512,42028
+QA029,uji,Syarat,1,"Anak berkewarganegaraan ganda terbatas yang lahir setelah 8 Agustus 2006, meskipun memiliki paspor asing, dapat mendapatkan **Kartu Identitas Anak (KIA)** dan **Kartu Tanda Penduduk (KTP)** sebagai dokumen resmi. Namun, **dokumen kewarganegaraan resmi** yang diberikan adalah **Surat Keterangan Kewarganegaraan (SKK)** yang dikeluarkan oleh Kementerian Hukum dan HAM atau lembaga terkait, sesuai ketentuan Undang-Undang Nomor 12 Tahun 2022 tentang Kewarganegaraan.
+
+Jadi, dokumen yang dapat diberikan adalah:  
+**Surat Keterangan Kewarganegaraan (SKK)**.",197,False,16.03,0.5,0.8,20,512,42029
+QA029,uji,Syarat,2,"Anak berkewarganegaraan ganda terbatas yang lahir setelah 8 Agustus 2006, meskipun memiliki paspor asing, dapat mendapatkan **Kartu Tanda Penduduk (KTP)** dan **Kartu Keluarga (KK)** seperti warga negara Indonesia lainnya.  
+
+Namun, **dokumen resmi yang diberikan secara khusus** oleh pemerintah untuk anak dengan kewarganegaraan ganda terbatas adalah **Surat Keterangan Kewarganegaraan (SKK)** atau **Surat Keterangan Kewarganegaraan Indonesia** dari Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat, yang menyatakan bahwa anak tersebut memiliki kewarganegaraan Indonesia secara sah.  
+
+Jadi, dokumen yang dapat diberikan adalah:  
+✅ **Surat Keterangan Kewarganegaraan Indonesia** (dari Disdukcapil)  
+
+Catatan: Anak tersebut tetap memiliki hak atas KTP dan KK, meskipun memiliki paspor asing.",254,False,16.03,0.5,0.8,20,512,42029
+QA029,uji,Syarat,3,"Anak berkewarganegaraan ganda terbatas yang lahir setelah 8 Agustus 2006, meskipun memiliki paspor asing, dapat mendapatkan **Kartu Tanda Penduduk (KTP)** dan **Surat Keterangan Kewarganegaraan (SKK)** dari Kementerian Hukum dan HAM. Namun, **paspor** hanya diberikan jika memenuhi syarat kewarganegaraan Indonesia secara penuh. Anak tersebut tidak otomatis mendapatkan paspor Indonesia karena memiliki kewarganegaraan ganda terbatas.",141,False,16.03,0.5,0.8,20,512,42029
+QA029,uji,Syarat,4,"Anak berkewarganegaraan ganda terbatas yang lahir setelah 8 Agustus 2006, meskipun memiliki paspor asing, dapat mendapatkan **Kartu Tanda Penduduk (KTP)** dan **Kartu Keluarga (KK)**. Namun, dokumen resmi yang dikeluarkan oleh pemerintah untuk membuktikan kewarganegaraan anak tersebut adalah **Surat Keterangan Kewarganegaraan (SKK)** yang dikeluarkan oleh Kementerian Hukum dan HAM atau instansi terkait.
+
+Jadi, dokumen yang dapat diberikan adalah **Surat Keterangan Kewarganegaraan (SKK)**.",165,False,16.03,0.5,0.8,20,512,42029
+QA029,uji,Syarat,5,"Anak berkewarganegaraan ganda terbatas yang lahir setelah 8 Agustus 2006, meskipun memiliki paspor asing, dapat mendapatkan **Kartu Identitas Anak (KIA)** dan **Kartu Keluarga (KK)**. Namun, dokumen resmi yang dikeluarkan oleh pemerintah untuk anak-anak tersebut adalah **Kartu Tanda Penduduk (KTP) anak** setelah memenuhi syarat usia dan proses pendaftaran.  
+
+Jadi, dokumen yang dapat diberikan adalah **KTP anak**.",139,False,16.03,0.5,0.8,20,512,42029
+QA030,uji,Syarat,1,"Untuk anak yang memiliki kewarganegaraan ganda dan telah mengganti nama, diperlukan **surat pernyataan perubahan nama** yang dikeluarkan oleh pihak berwenang (seperti notaris atau pengadilan) sebagai bagian dari persyaratan pengajuan paspor. Selain itu, juga diperlukan dokumen pendukung seperti:
+
+- Akta kelahiran yang telah diperbarui (jika perlu)
+- Surat keterangan kewarganegaraan ganda
+- Surat keterangan dari pihak yang berwenang mengenai perubahan nama
+
+Pastikan semua dokumen sesuai dengan ketentuan yang berlaku oleh Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemendagri) atau Direktorat Jenderal Imigrasi Kemenkumham.",201,False,14.65,0.5,0.8,20,512,42030
+QA030,uji,Syarat,2,"Untuk anak yang memiliki kewarganegaraan ganda dan telah mengganti nama, diperlukan **surat pernyataan penggantian nama** yang dikeluarkan oleh pihak yang berwenang (misalnya, kecamatan atau dinas catatan sipil) sebagai bagian dari persyaratan pengajuan paspor.  
+
+Selain itu, juga diperlukan dokumen pendukung lainnya seperti:  
+- KTP orang tua  
+- Akta kelahiran (dengan perubahan nama)  
+- Surat keterangan kewarganegaraan ganda  
+
+Catatan: Persyaratan bisa berbeda tergantung kebijakan Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemendagri) atau Direktorat Jenderal Imigrasi Kemenkumham. Disarankan untuk memeriksa secara resmi di situs resmi Kemenkumham atau Dinas Kependudukan dan Pencatatan Sipil setempat.",235,False,14.65,0.5,0.8,20,512,42030
+QA030,uji,Syarat,3,"Untuk anak dengan kewarganegaraan ganda yang telah mengganti nama, diperlukan **surat pernyataan perubahan nama** yang dikeluarkan oleh pihak berwenang (seperti Dinas Kependudukan dan Pencatatan Sipil) serta **surat keterangan kewarganegaraan ganda** dari kedua negara. Selain itu, dokumen pendukung seperti akta kelahiran dan surat keterangan dari pihak keluarga juga diperlukan.  
+
+Pastikan semua dokumen sesuai dengan ketentuan yang berlaku di Indonesia dan negara asal kewarganegaraan anak.",153,False,14.65,0.5,0.8,20,512,42030
+QA030,uji,Syarat,4,"Untuk anak yang memiliki kewarganegaraan ganda dan telah mengganti nama, diperlukan **surat pernyataan penggantian nama** yang dikeluarkan oleh pihak berwenang (seperti Dinas Kependudukan dan Pencatatan Sipil) serta **surat keterangan kewarganegaraan ganda** dari kedua negara. Selain itu, dokumen pendukung seperti akta kelahiran, surat keterangan penggantian nama dari kepolisian atau instansi terkait juga diperlukan. Pastikan semua dokumen sesuai dengan ketentuan yang berlaku di Indonesia.",150,False,14.65,0.5,0.8,20,512,42030
+QA030,uji,Syarat,5,"Untuk anak dengan kewarganegaraan ganda yang telah mengganti nama, diperlukan **surat pernyataan perubahan nama** yang dikeluarkan oleh pihak berwenang (seperti kepolisian atau notaris) sebagai bagian dari persyaratan pengajuan paspor. Selain itu, juga diperlukan dokumen pendukung seperti:
+
+- Akta kelahiran (dengan perubahan nama)
+- Surat keterangan kewarganegaraan ganda
+- Fotokopi KTP orang tua
+- Surat keterangan dari instansi terkait (jika diperlukan)
+
+Pastikan surat perubahan nama sudah resmi dan disahkan oleh pihak berwenang.",167,False,14.65,0.5,0.8,20,512,42030
+QA031,uji,Syarat,1,"Paspor biasa diterbitkan dengan sistem **penerbitan langsung oleh kantor kewarganegaraan** (Kemenkumham atau Kementerian Dalam Negeri) melalui **kantor paspor di setiap provinsi atau kota besar**. Prosesnya melibatkan pengajuan, verifikasi dokumen, dan pemeriksaan keamanan, kemudian paspor diterbitkan secara resmi.",103,False,7.15,0.5,0.8,20,512,42031
+QA031,uji,Syarat,2,"Paspor biasa diterbitkan dengan sistem **penerbitan langsung oleh kantor kependudukan setempat atau kantor khusus paspor** yang berada di bawah Kementerian Dalam Negeri atau Kementerian Hukum dan HAM, tergantung pada jenis paspor dan kebutuhan pengguna.",78,False,7.15,0.5,0.8,20,512,42031
+QA031,uji,Syarat,3,Paspor biasa diterbitkan dengan sistem **penerbitan langsung oleh kementerian/lembaga terkait** (seperti Kementerian Dalam Negeri atau Kementerian Hukum dan HAM) melalui **kantor khusus paspor** di setiap provinsi atau kota besar. Sistem ini berbasis pada **pembuatan dan verifikasi dokumen secara manual atau digital** dengan data yang dikumpulkan dari pendaftar.,108,False,7.15,0.5,0.8,20,512,42031
+QA031,uji,Syarat,4,"Paspor biasa diterbitkan dengan sistem **penerbitan langsung oleh kementerian/lembaga terkait** (seperti Kementerian Dalam Negeri atau Kementerian Hukum dan HAM) melalui **kantor konsulat atau kantor penerbitan paspor** di seluruh Indonesia. Sistem ini melibatkan proses pendaftaran, verifikasi dokumen, dan penerbitan secara resmi oleh pihak berwenang.",115,False,7.15,0.5,0.8,20,512,42031
+QA031,uji,Syarat,5,Paspor biasa diterbitkan dengan sistem **penerbitan langsung oleh kantor kesehatan atau kantor kependudukan setempat** setelah melalui proses verifikasi dokumen dan pemeriksaan keamanan.,56,False,7.15,0.5,0.8,20,512,42031
+QA034,uji,Instansi,1,"Dalam prosedur manual permohonan paspor anak di bawah 17 tahun, dokumen kelengkapan persyaratan umumnya dimeriksa oleh **petugas layanan paspor** di kantor kependudukan dan catatan sipil (Dinas Kependudukan dan Pencatatan Sipil) atau kantor paspor terdekat.",82,False,7.26,0.5,0.8,20,512,42034
+QA034,uji,Instansi,2,"Dalam prosedur manual permohonan paspor anak di bawah 17 tahun, dokumen kelengkapan persyaratan umumnya **diperiksa oleh petugas layanan paspor** di kantor Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemenparekraf) atau kantor imigrasi terdekat. Petugas ini bertanggung jawab memastikan semua dokumen sesuai dengan ketentuan yang berlaku.",111,False,7.26,0.5,0.8,20,512,42034
+QA034,uji,Instansi,3,"Dalam prosedur manual permohonan paspor anak di bawah 17 tahun, **petugas layanan paspor** di kantor kelurahan atau kantor imigrasi yang menangani permohonan tersebut yang memeriksa dokumen kelengkapan persyaratan.",62,False,7.26,0.5,0.8,20,512,42034
+QA034,uji,Instansi,4,"Dalam prosedur manual permohonan paspor anak di bawah 17 tahun, dokumen kelengkapan persyaratan umumnya dimeriksa oleh **petugas layanan paspor** di kantor Kementerian Kebudayaan, Pariwisata, dan Olahraga (Kemenparekraf) atau kantor imigrasi terdekat.",85,False,7.26,0.5,0.8,20,512,42034
+QA034,uji,Instansi,5,"Dalam prosedur manual permohonan paspor anak di bawah 17 tahun, **petugas layanan paspor** (biasanya di kantor Kepolisian Republik Indonesia atau Dinas Kependudukan dan Pencatatan Sipil) yang memeriksa dokumen kelengkapan persyaratan.",73,False,7.26,0.5,0.8,20,512,42034
+QA035,uji,Instansi,1,Permohonan paspor calon TKI yang berdomisili di Indonesia diajukan di **Kantor Imigrasi Pusat atau Kantor Imigrasi terdekat di daerah tempat tinggalnya**.,47,False,3.03,0.5,0.8,20,512,42035
+QA035,uji,Instansi,2,Permohonan paspor calon TKI yang berdomisili di Indonesia diajukan di **Kantor Imigrasi Pusat atau Kantor Imigrasi Terpadu** di tempat tinggalnya.,45,False,3.03,0.5,0.8,20,512,42035
+QA035,uji,Instansi,3,Permohonan paspor calon TKI yang berdomisili di Indonesia diajukan di **Kantor Imigrasi Pusat atau Kantor Imigrasi di tempat domisili**.,42,False,3.03,0.5,0.8,20,512,42035
+QA035,uji,Instansi,4,Permohonan paspor calon TKI yang berdomisili di Indonesia diajukan di **Kantor Imigrasi Pelayanan Terpadu (KPT) terdekat** di wilayah domisili tersebut.,48,False,3.03,0.5,0.8,20,512,42035
+QA035,uji,Instansi,5,Permohonan paspor calon TKI yang berdomisili di Indonesia diajukan di **Kantor Imigrasi terdekat** di tempat domisili tersebut.,38,False,3.03,0.5,0.8,20,512,42035
+QA036,uji,Prosedur,1,"Iya, pengajuan permohonan paspor calon TKI dapat dilakukan secara kolektif, namun harus melalui mekanisme yang ditetapkan oleh Kementerian Ketenagakerjaan atau Dinas Ketenagakerjaan setempat. Pengajuan kolektif biasanya dilakukan oleh perwakilan kelompok atau lembaga yang mengelola calon TKI, seperti perusahaan, organisasi keagamaan, atau lembaga binaan TKI. Permohonan ini harus sesuai dengan ketentuan dan syarat yang berlaku.",132,False,9.49,0.5,0.8,20,512,42036
+QA036,uji,Prosedur,2,"Tidak, pengajuan permohonan paspor calon TKI **tidak** dapat dilakukan secara kolektif. Setiap calon TKI harus mengajukan permohonan paspor secara **pribadi** melalui kantor Kementerian Ketenagakerjaan atau kantor imigrasi terdekat.",73,False,9.49,0.5,0.8,20,512,42036
+QA036,uji,Prosedur,3,"Iya, pengajuan permohonan paspor calon TKI dapat dilakukan secara kolektif, namun harus melalui mekanisme yang ditetapkan oleh Kementerian Ketenagakerjaan atau Dinas Ketenagakerjaan setempat. Pengajuan kolektif biasanya dilakukan oleh perwakilan atau organisasi yang beranggotakan calon TKI, seperti kelompok atau komunitas TKI. Namun, setiap calon TKI tetap harus memiliki dokumen pribadi yang lengkap dan valid.",124,False,9.49,0.5,0.8,20,512,42036
+QA036,uji,Prosedur,4,"Iya, pengajuan permohonan paspor calon TKI dapat dilakukan secara kolektif, namun harus melalui mekanisme yang ditetapkan oleh Kementerian Ketenagakerjaan atau Dinas Ketenagakerjaan setempat. Pengajuan kolektif biasanya dilakukan oleh perwakilan atau organisasi yang mewakili kelompok calon TKI, seperti kelompok usaha, kelompok masyarakat, atau lembaga binaan TKI. Namun, setiap calon TKI tetap harus memenuhi syarat dan melengkapi dokumen yang diperlukan secara pribadi.",149,False,9.49,0.5,0.8,20,512,42036
+QA036,uji,Prosedur,5,"Tidak, pengajuan permohonan paspor calon TKI hanya dapat dilakukan secara pribadi. Pengajuan secara kolektif tidak diperbolehkan.",38,False,9.49,0.5,0.8,20,512,42036
+QA038,uji,Syarat,1,"Masyarakat umum dapat melampirkan dokumen berikut sebagai bukti nama dan tempat tanggal lahir dalam permohonan paspor:
+
+1. **Kartu Keluarga (KK)**  
+2. **Akta Kelahiran**  
+3. **Sertifikat Kelahiran**  
+4. **Ijazah atau surat keterangan dari sekolah** (jika akta kelahiran tidak tersedia)  
+5. **Paspor lama** (jika ada dan masih berlaku)  
+
+Catatan: Dokumen yang paling umum dan resmi adalah **akta kelahiran** atau **kartu keluarga**. Jika tidak tersedia, bisa menggunakan surat keterangan dari instansi terkait seperti sekolah atau rumah sakit.  
+
+Semua dokumen harus berlaku dan dapat dipertanggungjawabkan.",191,False,11.97,0.5,0.8,20,512,42038
+QA038,uji,Syarat,2,"Masyarakat umum dapat melampirkan dokumen berikut sebagai bukti nama dan tempat tanggal lahir dalam permohonan paspor:
+
+1. **Kartu Keluarga (KK)**  
+2. **Akta Kelahiran**  
+3. **Ijazah atau surat keterangan dari sekolah** (jika akta kelahiran tidak tersedia)  
+4. **Sertifikat kelahiran dari rumah sakit** (jika tersedia)  
+5. **Paspor sebelumnya** (jika ada)  
+
+Catatan: Akta kelahiran atau KK yang masih berlaku dan tercatat secara resmi paling direkomendasikan. Dokumen harus jelas, tidak rusak, dan mencantumkan nama lengkap serta tempat dan tanggal lahir.",176,False,11.97,0.5,0.8,20,512,42038
+QA038,uji,Syarat,3,"Masyarakat umum dapat melampirkan dokumen berikut sebagai bukti nama dan tempat tanggal lahir dalam permohonan paspor:
+
+1. **Kartu Keluarga (KK)**  
+2. **Akta Kelahiran**  
+3. **Ijazah atau Sertifikat Pendidikan**  
+4. **Surat Keterangan Domisili**  
+5. **Paspor lama (jika ada)**  
+6. **Sertifikat Kematian (jika perlu untuk perubahan nama)**  
+
+Catatan: Akta kelahiran atau KK paling umum digunakan. Jika dokumen tersebut tidak tersedia, masyarakat dapat mengajukan permohonan pengurusan dengan dokumen pendukung lain yang sah dan dapat dipertanggungjawabkan.",177,False,11.97,0.5,0.8,20,512,42038
+QA038,uji,Syarat,4,"Masyarakat umum dapat melampirkan dokumen berikut sebagai bukti nama dan tempat tanggal lahir dalam permohonan paspor:
+
+1. **Kartu Keluarga (KK)**  
+2. **Akta Kelahiran**  
+3. **Sertifikat Kelahiran**  
+4. **Ijazah atau surat keterangan dari sekolah** (jika akta kelahiran tidak tersedia)  
+5. **Paspor lama** (jika ada dan masih berlaku)  
+
+Catatan: Akta kelahiran atau KK yang masih berlaku dan mencantumkan nama lengkap serta tempat dan tanggal lahir paling diutamakan. Dokumen harus asli atau fotokopi yang telah diatur oleh petugas kantor imigrasi.",173,False,11.97,0.5,0.8,20,512,42038
+QA038,uji,Syarat,5,"Masyarakat umum dapat melampirkan dokumen berikut sebagai bukti nama dan tempat tanggal lahir dalam permohonan paspor:
+
+1. **Kartu Keluarga (KK)**  
+2. **Akta Kelahiran**  
+3. **Sertifikat Kelahiran**  
+4. **Ijazah atau surat keterangan dari sekolah** (jika akta kelahiran tidak tersedia)  
+5. **Paspor lama** (jika ada dan masih berlaku)  
+
+Catatan: Akta kelahiran atau KK adalah dokumen paling umum dan resmi yang diterima. Jika tidak tersedia, dokumen lain yang dapat membuktikan nama dan tanggal lahir dapat dipertimbangkan, namun harus disertai penjelasan atau surat keterangan dari pihak terkait.",187,False,11.97,0.5,0.8,20,512,42038
+QA039,uji,Syarat,1,"Masyarakat umum dapat melampirkan surat keterangan dari keluarga, surat keterangan dari RT/RW, atau surat keterangan dari pihak yang berwenang (seperti kecamatan atau dinas pendidikan) sebagai bukti pendukung jika nama, tempat, tanggal lahir, atau nama orang tua tidak tercantum dalam dokumen akta atau ijazah.",87,False,9.05,0.5,0.8,20,512,42039
+QA039,uji,Syarat,2,"Masyarakat umum dapat melampirkan surat keterangan dari keluarga atau dokumen pendukung lainnya, seperti:
+
+- Surat keterangan dari RT/RW  
+- Akta kelahiran yang diperbarui atau dari instansi terkait  
+- Surat keterangan dari pihak sekolah atau institusi pendidikan  
+- Fotokopi kartu keluarga  
+- Surat pernyataan dari keluarga atau wali  
+
+Namun, untuk kepastian dan validitas, disarankan untuk menghubungi Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat untuk penanganan lebih lanjut.",150,False,9.05,0.5,0.8,20,512,42039
+QA039,uji,Syarat,3,"Masyarakat umum dapat melampirkan surat keterangan dari keluarga, surat keterangan dari RT/RW, atau surat keterangan dari pihak yang berwenang (seperti kecamatan atau dinas pendidikan) sebagai bukti pengganti jika nama, tempat, tanggal lahir, atau nama orang tua tidak tercantum dalam dokumen akta atau ijazah.",87,False,9.05,0.5,0.8,20,512,42039
+QA039,uji,Syarat,4,"Masyarakat umum dapat melampirkan surat keterangan dari keluarga atau surat keterangan dari pihak yang berwenang (seperti RT/RW, kecamatan, atau instansi terkait) yang membuktikan identitas dan hubungan keluarga, serta dokumen pendukung lainnya seperti fotokopi KK, surat keterangan catatan kelahiran dari pihak kecamatan, atau surat pernyataan dari orang tua atau wali. Jika tidak ada dokumen resmi, dapat juga dilampirkan surat pernyataan bersama orang tua atau wali yang disertai tanda tangan dan cap jika ada.",145,False,9.05,0.5,0.8,20,512,42039
+QA039,uji,Syarat,5,"Masyarakat umum dapat melampirkan surat keterangan dari keluarga, surat keterangan dari RT/RW, atau surat keterangan dari pihak yang berwenang (seperti kecamatan atau desa) yang menyatakan data tersebut tidak tercantum dalam dokumen akta atau ijazah. Jika diperlukan, juga dapat dilampirkan dokumen lain yang membuktikan identitas atau hubungan keluarga.",98,False,9.05,0.5,0.8,20,512,42039
+QA040,uji,Biaya,1,Biaya layanan percepatan paspor yang selesai pada hari yang sama di Indonesia adalah **Rp 100.000**.,31,False,2.15,0.5,0.8,20,512,42040
+QA040,uji,Biaya,2,Biaya layanan percepatan paspor yang selesai pada hari yang sama di Indonesia adalah **Rp 100.000**.,31,False,2.15,0.5,0.8,20,512,42040
+QA040,uji,Biaya,3,Biaya layanan percepatan paspor yang selesai pada hari yang sama di Indonesia adalah **Rp 100.000**.,31,False,2.15,0.5,0.8,20,512,42040
+QA040,uji,Biaya,4,Biaya layanan percepatan paspor yang selesai pada hari yang sama di Indonesia adalah **Rp 100.000**.,31,False,2.15,0.5,0.8,20,512,42040
+QA040,uji,Biaya,5,Biaya layanan percepatan paspor yang selesai pada hari yang sama di Indonesia adalah **Rp 100.000**.,31,False,2.15,0.5,0.8,20,512,42040
+QA041,uji,Biaya,1,"Biaya paspor biasa elektronik dengan masa berlaku 10 tahun di Indonesia saat ini adalah **Rp 175.000** (sebagai biaya administrasi).  
+
+Catatan: Harga ini bisa berubah tergantung perubahan kebijakan pemerintah, sehingga disarankan untuk memeriksa langsung di situs resmi Kementerian Hukum dan HAM atau di kantor paspor terdekat.",104,False,7.8,0.5,0.8,20,512,42041
+QA041,uji,Biaya,2,"Biaya paspor biasa elektronik dengan masa berlaku 10 tahun di Indonesia saat ini adalah **Rp 150.000** (sebagai biaya administrasi).  
+
+Catatan: Biaya ini bisa berubah sesuai kebijakan pemerintah, sehingga disarankan untuk memeriksa informasi terbaru di situs resmi Kementerian Dalam Negeri atau di kantor paspor terdekat.",100,False,7.8,0.5,0.8,20,512,42041
+QA041,uji,Biaya,3,"Biaya paspor biasa elektronik dengan masa berlaku 10 tahun di Indonesia saat ini adalah **Rp 150.000** (sebagai biaya pendaftaran dan proses).  
+
+Catatan: Biaya ini bisa berubah tergantung kebijakan pemerintah, jadi disarankan untuk memeriksa langsung di situs resmi Kementerian Dalam Negeri atau di kantor Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat.",123,False,7.8,0.5,0.8,20,512,42041
+QA041,uji,Biaya,4,"Biaya paspor biasa elektronik dengan masa berlaku 10 tahun di Indonesia saat ini adalah **Rp 175.000** (sebagai perubahan terkini pada 2024).  
+
+Catatan: Harga ini bisa berubah sesuai kebijakan pemerintah, jadi disarankan untuk memeriksa langsung di situs resmi Kementerian Hukum dan HAM atau di kantor paspor terdekat.",107,False,7.8,0.5,0.8,20,512,42041
+QA041,uji,Biaya,5,"Biaya paspor biasa elektronik dengan masa berlaku 10 tahun di Indonesia saat ini adalah **Rp 150.000** (untuk warga Indonesia).  
+
+Catatan: Harga ini bisa berubah sesuai kebijakan pemerintah, sehingga disarankan untuk memeriksa informasi terbaru di situs resmi Kementerian Dalam Negeri atau di kantor paspor terdekat.",99,False,7.8,0.5,0.8,20,512,42041
+QA042,uji,Syarat,1,"Permohonan paspor biasa dapat diajukan melalui:
+
+1. **Langsung ke kantor Kementerian Kebudayaan dan Pariwisata (Kemendagri) atau Kantor Pelayanan Kepolisian Negara Republik Indonesia (Kepolisian)**  
+2. **Melalui layanan online di situs resmi Kementerian Kebudayaan dan Pariwisata (https://www.kemendagri.go.id)**  
+3. **Melalui layanan e-Service (e-Form) di situs resmi Direktorat Jenderal Imigrasi Kemenkumham**  
+
+Catatan: Permohonan paspor biasa harus dilakukan oleh warga negara Indonesia yang memiliki identitas sebagai warga negara Indonesia.",176,False,11.17,0.5,0.8,20,512,42042
+QA042,uji,Syarat,2,Permohonan paspor biasa dapat diajukan secara **online** melalui website resmi Kementerian Hukum dan HAM (https://www.kemendagri.go.id) atau **di kantor Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** setempat.,72,False,11.17,0.5,0.8,20,512,42042
+QA042,uji,Syarat,3,"Permohonan paspor biasa dapat diajukan melalui:
+
+1. **Langsung ke kantor Kementerian Hukum dan HAM** (dalam wilayah yang tersedia).  
+2. **Online melalui website resmi Kementerian Kebudayaan, Kepemilikan, dan Pariwisata** (dengan sistem e-Service).  
+3. **Melalui layanan pengaduan atau layanan publik lainnya** yang menyediakan fasilitas pengurusan paspor.
+
+Catatan: Permohonan paspor biasa bisa dilakukan oleh warga negara Indonesia yang berdomisili di Indonesia.",145,False,11.17,0.5,0.8,20,512,42042
+QA042,uji,Syarat,4,Permohonan paspor biasa dapat diajukan secara **online** melalui website resmi Kementerian Hukum dan HAM (https://www.kemendagri.go.id) atau **di kantor Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** setempat.,72,False,11.17,0.5,0.8,20,512,42042
+QA042,uji,Syarat,5,"Permohonan paspor biasa dapat diajukan melalui:
+
+1. **Langsung ke kantor Kepolisian Republik Indonesia (Polri)** di wilayah setempat.  
+2. **Online melalui website resmi Kementerian Dalam Negeri** (https://www.kemendagri.go.id) atau **situs resmi Badan Pengawas Penerbitan Paspor (BPP)**.  
+3. **Melalui layanan e-Service (e-Form) di situs resmi Kemenkumham atau Polri**.
+
+Catatan: Untuk proses online, pemohon harus memiliki akun dan dokumen yang sesuai.",152,False,11.17,0.5,0.8,20,512,42042
+QA043,uji,Syarat,1,"Paspor terbitan tahun 2009 dan setelahnya harus diganti jika sudah habis masa berlaku, dengan syarat:
+
+- Masa berlaku paspor telah habis (dalam hal ini, paspor yang berlalu 10 tahun dari tanggal terbit atau lebih dari 5 tahun dari tanggal berlaku, tergantung kebijakan terkini).
+- Paspor yang akan diganti harus memiliki masa berlaku minimal 6 bulan ke depan saat diperlukan untuk perjalanan.
+
+Namun, untuk paspor yang berlaku hingga 10 tahun (dari tahun 2009 ke depan), penggantian wajib dilakukan jika:
+
+- Masa berlaku habis, atau
+- Paspor rusak, hilang, atau terbakar.
+
+Penggantian dapat dilakukan di kantor Imigrasi terdekat atau melalui layanan online (jika tersedia) dengan membawa dokumen pendukung seperti KTP, fotokopi KK, dan surat keterangan dari pihak ketiga jika diperlukan.
+
+Catatan: Kebijakan bisa berubah, sehingga disarankan untuk memeriksa informasi terkini di situs resmi Kementerian Hukum dan HAM atau Direktorat Jenderal Imigrasi.",297,False,17.99,0.5,0.8,20,512,42043
+QA043,uji,Syarat,2,"Paspor terbitan tahun 2009 dan setelahnya wajib diganti jika masa berlakunya habis, dengan syarat:
+
+- Masa berlaku paspor maksimal 10 tahun (untuk usia 16 tahun ke atas),  
+- Paspor yang sudah habis masa berlaku harus diganti sebelum masa berlakunya habis,  
+- Wajib mengajukan penggantian melalui kantor Kepolisian Republik Indonesia (Polri) atau kantor Kedutaan Besar/Perwakilan Indonesia di luar negeri,  
+- Diperlukan dokumen pendukung seperti KTP, surat keterangan dari pihak ketiga (jika perlu), dan fotokopi paspor lama.
+
+Catatan: Paspor yang masih berlaku hingga 10 tahun dari tanggal terbit tetap sah, namun harus diganti jika sudah melebihi masa berlaku.",215,False,17.99,0.5,0.8,20,512,42043
+QA043,uji,Syarat,3,"Paspor terbitan tahun 2009 dan setelahnya wajib diganti jika sudah habis masa berlaku. Persyaratan penggantian antara lain:
+
+1. Paspor sudah habis masa berlaku (minimal 6 bulan sebelum keberangkatan).  
+2. Paspor tidak rusak, tidak dicat, tidak diubah, dan tidak diperlakukan secara tidak sah.  
+3. Pemegang paspor harus membawa dokumen identitas yang sah (KTP).  
+4. Diperlukan fotokopi KTP dan paspor lama (jika masih ada).  
+5. Pendaftaran di kantor imigrasi atau kantor layanan paspor terdekat.  
+
+Penggantian dapat dilakukan secara langsung di kantor layanan paspor atau melalui layanan online (jika tersedia).",195,False,17.99,0.5,0.8,20,512,42043
+QA043,uji,Syarat,4,"Paspor terbitan tahun 2009 dan setelahnya harus diganti jika sudah habis masa berlaku. Persyaratan penggantian antara lain:
+
+1. Paspor sudah habis masa berlaku (minimal 6 bulan sebelum keberangkatan).  
+2. Paspor tidak rusak, tidak dicat, tidak dimodifikasi, dan tidak terdapat catatan yang tidak sah.  
+3. Wajib membawa fotokopi paspor lama (jika diminta).  
+4. Wajib membayar biaya penggantian paspor.  
+5. Wajib melampirkan dokumen pendukung seperti kartu keluarga, KTP, atau surat keterangan dari instansi terkait (jika diperlukan).  
+
+Penggantian bisa dilakukan di kantor imigrasi terdekat atau melalui layanan online (via e-Service Kemenkumham).",211,False,17.99,0.5,0.8,20,512,42043
+QA043,uji,Syarat,5,"Paspor terbitan tahun 2009 dan setelahnya wajib diganti jika sudah habis masa berlaku. Persyaratan penggantian antara lain:
+
+1. Paspor harus sudah habis masa berlaku (minimal 6 bulan sebelum keberangkatan).  
+2. Pemegang paspor harus memiliki identitas yang valid (KTP).  
+3. Diperlukan fotokopi KTP dan paspor lama.  
+4. Dibutuhkan formulir penggantian paspor (dapat diunduh dari situs resmi Kemenkumham).  
+5. Biaya penggantian paspor dikenakan sesuai ketentuan saat itu.  
+
+Penggantian dapat dilakukan di kantor Imigrasi terdekat atau lewat layanan online (jika tersedia).",188,False,17.99,0.5,0.8,20,512,42043
+QA048,uji,Instansi,1,Penggantian paspor hilang secara manual setelah menerima BAP (Berita Acara Pemeriksaan) ditetapkan oleh **Kepala Kantor Kepolisian Negara Republik Indonesia (Kepolisian RI)** atau **Kepala Sub Bagian Pelayanan Paspor** di kantor yang berwenang.,78,False,7.84,0.5,0.8,20,512,42048
+QA048,uji,Instansi,2,"Penggantian paspor hilang secara manual setelah menerima BAP (Berita Acara Pemeriksaan) ditetapkan oleh **Kepala Kantor Kepolisian Setempat** atau **Kepala Kantor Imigrasi** tergantung pada prosedur yang berlaku. Namun, dalam praktiknya, **pengesahan penggantian paspor hilang** biasanya dilakukan oleh **Kepala Kantor Imigrasi** setempat.",111,False,7.84,0.5,0.8,20,512,42048
+QA048,uji,Instansi,3,"Penggantian paspor hilang secara manual setelah menerima BAP (Berita Acara Pemeriksaan) ditetapkan oleh **Kepala Kantor Kepolisian setempat** atau **Kepala Kantor Imigrasi** tergantung pada prosedur yang berlaku. Namun, dalam praktiknya, **penyetujuan penggantian paspor hilang biasanya dilakukan oleh petugas Imigrasi** setelah BAP diterima dan dikonfirmasi kebenarannya.",120,False,7.84,0.5,0.8,20,512,42048
+QA048,uji,Instansi,4,"Penggantian paspor hilang secara manual setelah menerima BAP (Berita Acara Pemeriksaan) ditetapkan oleh **Kepala Kantor Kepolisian Setempat** atau **Kepala Kantor Imigrasi** tergantung pada prosedur yang berlaku. Namun, dalam praktiknya, **pemutusan keputusan biasanya dilakukan oleh petugas Imigrasi** setelah memverifikasi dokumen dan BAP.",109,False,7.84,0.5,0.8,20,512,42048
+QA048,uji,Instansi,5,Penggantian paspor hilang secara manual setelah menerima BAP (Berita Acara Pemeriksaan) ditetapkan oleh **Kepala Kantor Kepolisian setempat** atau **Kepala Kantor Pelayanan Kepolisian** yang berwenang.,67,False,7.84,0.5,0.8,20,512,42048
+QA049,uji,Syarat,1,"Jika paspor hilang karena kesalahan pribadi dan kehilangan terjadi di luar kemampuan pemohon, pemohon tidak diberi paspor baru secara gratis. Namun, pemerintah akan memberikan **surat keberatan (surat pengantar)** atau **surat pengganti** untuk digunakan sebagai bukti identitas sementara, selama proses penggantian paspor. Biaya penggantian paspor tetap dikenakan sesuai ketentuan yang berlaku.",117,False,7.37,0.5,0.8,20,512,42049
+QA049,uji,Syarat,2,"Jika paspor hilang karena kesalahan pribadi dan kehilangan terjadi di luar kemampuan pemohon, pemohon **tidak diberikan** paspor baru secara gratis. Namun, pemerintah dapat memberikan **bantuan administratif** atau **surat keterangan kehilangan** untuk proses penggantian. Biaya penggantian paspor tetap harus ditanggung oleh pemohon.",97,False,7.37,0.5,0.8,20,512,42049
+QA049,uji,Syarat,3,"Jika paspor hilang karena kesalahan pribadi dan kehilangan terjadi di luar kemampuan pemohon, pemohon tidak diberikan paspor baru secara gratis. Namun, pemerintah dapat memberikan **surat keterangan kehilangan paspor** atau **surat pengantar** untuk digunakan dalam keperluan perjalanan, selama proses penggantian paspor dilakukan. Biaya penggantian paspor tetap dikenakan sesuai ketentuan yang berlaku.",116,False,7.37,0.5,0.8,20,512,42049
+QA049,uji,Syarat,4,"Jika paspor hilang karena kesalahan pribadi dan kehilangan terjadi di luar kemampuan pemohon, pemohon **tidak diberikan paspor baru secara gratis**. Namun, bisa diberikan **bantuan pengganti atau surat keterangan** oleh kantor keimigrasian, tergantung kebijakan lokal. Biaya penggantian biasanya harus ditanggung oleh pemohon.",98,False,7.37,0.5,0.8,20,512,42049
+QA049,uji,Syarat,5,"Jika paspor hilang karena kesalahan pribadi dan kehilangan terjadi di luar kemampuan pemohon, pemohon **tidak diberi paspor baru secara gratis**. Namun, pemerintah akan **mengeluarkan surat keterangan kehilangan** dan memfasilitasi proses penggantian paspor dengan biaya yang harus ditanggung oleh pemohon.",90,False,7.37,0.5,0.8,20,512,42049
+QA051,uji,Prosedur,1,"WNI mengisi **Formulir Permohonan Penerbitan Biodata** yang disediakan oleh Dinas Dukcapil. Formulir ini mencakup data pribadi seperti nama lengkap, tempat dan tanggal lahir, alamat, jenis kelamin, dan identitas lainnya.",67,False,4.57,0.5,0.8,20,512,42051
+QA051,uji,Prosedur,2,"WNI mengisi **Formulir Permohonan Penerbitan Biodata** yang disediakan oleh Dinas Dukcapil. Formulir ini mencakup data pribadi seperti nama, tempat, tanggal lahir, alamat, dan informasi lainnya yang diperlukan untuk verifikasi identitas.",71,False,4.57,0.5,0.8,20,512,42051
+QA051,uji,Prosedur,3,"WNI mengisi **Formulir Permohonan Penerbitan Biodata** yang disediakan oleh Dinas Dukcapil. Formulir ini mencakup data pribadi seperti nama lengkap, tempat dan tanggal lahir, alamat, jenis kelamin, dan data identitas lainnya.",68,False,4.57,0.5,0.8,20,512,42051
+QA051,uji,Prosedur,4,"WNI mengisi **Formulir Permohonan Penerbitan Biodata** yang disediakan oleh Dinas Dukcapil. Formulir ini mencakup data pribadi seperti nama lengkap, tempat dan tanggal lahir, jenis kelamin, alamat, dan informasi lainnya yang relevan.",70,False,4.57,0.5,0.8,20,512,42051
+QA051,uji,Prosedur,5,"WNI mengisi **Formulir Permohonan Penerbitan Biodata** yang disediakan oleh Dinas Dukcapil. Formulir ini mencakup data pribadi seperti nama, tempat, tanggal lahir, alamat, dan informasi lainnya yang diperlukan untuk verifikasi identitas.",71,False,4.57,0.5,0.8,20,512,42051
+QA052,uji,Syarat,1,"Jika WNI tidak memiliki fotokopi dokumen peristiwa kependudukan dan bukti pendidikan terakhir, pada penerbitan biodata dapat diisi dengan **""tidak ada""** atau **""belum memiliki""** sesuai dengan keadaan sebenarnya. Namun, harus diperjelas bahwa dokumen tersebut diperlukan untuk kepastian identitas dan kelengkapan data. Jika tidak ada, perlu dilaporkan secara jujur dan dapat diimbangi dengan dokumen pendukung lainnya jika mungkin.",125,False,12.84,0.5,0.8,20,512,42052
+QA052,uji,Syarat,2,"Jika WNI tidak memiliki fotokopi dokumen peristiwa kependudukan dan bukti pendidikan terakhir, dalam penerbitan biodata dapat diisi dengan **""tidak ada""** atau **""belum memiliki""**, tergantung pada format yang diminta. Namun, perlu diketahui bahwa dokumen-dokumen tersebut umumnya diperlukan untuk verifikasi kependudukan dan pendidikan. Jika tidak ada, harus disebutkan secara jelas agar tidak menimbulkan kebingungan.",121,False,12.84,0.5,0.8,20,512,42052
+QA052,uji,Syarat,3,"Jika WNI tidak memiliki fotokopi dokumen peristiwa kependudukan dan bukti pendidikan terakhir, pada penerbitan biodata dapat diisi dengan **""tidak memiliki""** atau **""belum memiliki""** sesuai dengan keadaan aktual. Namun, harus diperjelas bahwa dokumen tersebut diperlukan untuk keperluan verifikasi kependudukan dan pendidikan. Jika tidak ada, perlu disampaikan secara jujur dan dapat diperkuat dengan penjelasan lain (misalnya surat keterangan dari instansi terkait).",134,False,12.84,0.5,0.8,20,512,42052
+QA052,uji,Syarat,4,"Jika WNI tidak memiliki fotokopi dokumen peristiwa kependudukan dan bukti pendidikan terakhir, pada penerbitan biodata dapat diisi dengan **""tidak memiliki""** atau **""tidak tersedia""** sesuai format yang ditentukan oleh instansi penerbit. Namun, harus disertai penjelasan singkat atau surat keterangan dari keluarga atau pihak berwenang jika diperlukan.",104,False,12.84,0.5,0.8,20,512,42052
+QA052,uji,Syarat,5,"Jika WNI tidak memiliki fotokopi dokumen peristiwa kependudukan dan bukti pendidikan terakhir, dalam penerbitan biodata dapat diisi dengan:
+
+- **Peristiwa kependudukan**: Isi dengan ""tidak memiliki"" atau ""belum memiliki dokumen"".
+- **Bukti pendidikan terakhir**: Isi dengan ""tidak memiliki"" atau ""belum memiliki dokumen"".
+
+Namun, perlu dicatat bahwa dokumen-dokumen tersebut biasanya diperlukan untuk verifikasi kependudukan dan pendidikan. Jika tidak memiliki, WNI dapat mengajukan permohonan dengan penjelasan tertulis atau menunggu saat ada kebutuhan untuk mengurus dokumen tersebut di masa depan.  
+
+Penting untuk memastikan keabsahan biodata sesuai dengan ketentuan yang berlaku oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil).",207,False,12.84,0.5,0.8,20,512,42052
+QA053,uji,Syarat,1,"Surat pengantar dari RT dan RW tidak diperlukan untuk **warga negara Indonesia (WNI) yang sudah memiliki KTP dan mengurus biodata melalui sistem elektronik (online)**, seperti dalam pendaftaran di Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) atau saat pengurusan dokumen resmi melalui layanan digital.",88,False,5.3,0.5,0.8,20,512,42053
+QA053,uji,Syarat,2,Surat pengantar RT dan RW tidak diperlukan untuk **warga negara Indonesia (WNI) yang telah memiliki KTP dan tinggal di wilayah yang sama dengan data KTP** dalam penerbitan biodata WNI.,51,False,5.3,0.5,0.8,20,512,42053
+QA053,uji,Syarat,3,Surat pengantar RT dan RW tidak diperlukan untuk **warga negara Indonesia (WNI) yang sudah memiliki KTP dan tinggal di wilayah yang sama dengan data KTP** dalam penerbitan biodata WNI.,51,False,5.3,0.5,0.8,20,512,42053
+QA053,uji,Syarat,4,Surat pengantar RT dan RW tidak diperlukan untuk **warga negara Indonesia (WNI) yang sudah memiliki KTP dan sedang melakukan pendaftaran biodata melalui sistem elektronik (seperti di Dinas Kependudukan dan Pencatatan Sipil)**.,65,False,5.3,0.5,0.8,20,512,42053
+QA053,uji,Syarat,5,Surat pengantar dari RT dan RW tidak diperlukan untuk **warga negara Indonesia (WNI) yang sudah memiliki KTP dan mengajukan biodata melalui sistem elektronik (e-Biodata) di Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil)**.,70,False,5.3,0.5,0.8,20,512,42053
+QA054,uji,Syarat,1,"Persyaratan pencatatan biodata bagi orang asing (OA) antara lain:
+
+1. Kepemilikan paspor yang masih berlaku.  
+2. Surat izin tinggal atau visa yang sah.  
+3. Fotokopi dokumen pendukung (paspor, visa, surat izin tinggal).  
+4. Formulir pencatatan biodata yang telah diisi lengkap dan benar.  
+5. Fotokopi KTP atau dokumen identitas lain yang sah (jika diminta).  
+6. Pencatatan dilakukan di kantor imigrasi atau instansi terkait sesuai ketentuan perundang-undangan.
+
+Catatan: Persyaratan bisa berbeda tergantung jenis kegiatan (misalnya: bekerja, belajar, tinggal jangka panjang).",186,False,11.59,0.5,0.8,20,512,42054
+QA054,uji,Syarat,2,"Persyaratan pencatatan biodata bagi orang asing (OA) antara lain:
+
+1. Kepemilikan paspor yang masih berlaku.  
+2. Surat izin tinggal atau visa yang sah.  
+3. Fotokopi dokumen pendukung (paspor, visa, surat izin tinggal).  
+4. Formulir pencatatan biodata yang telah diisi lengkap dan benar.  
+5. Foto berwarna ukuran standar.  
+6. Pencatatan dilakukan di kantor imigrasi atau tempat yang ditunjuk.  
+
+Catatan: Syarat dapat berbeda tergantung kebijakan daerah dan jenis kegiatan (misalnya pekerja, pelajar, atau penduduk tetap).",169,False,11.59,0.5,0.8,20,512,42054
+QA054,uji,Syarat,3,"Persyaratan pencatatan biodata bagi orang asing (OA) meliputi:
+
+1. KTP atau paspor yang sah  
+2. Surat izin tinggal (SIT) atau surat perizinan lainnya  
+3. Fotokopi dokumen pendukung (seperti surat keterangan dari instansi terkait)  
+4. Formulir pencatatan biodata yang telah diisi lengkap dan benar  
+5. Foto berwarna ukuran standar  
+
+Catatan: Persyaratan dapat berbeda tergantung kebijakan daerah atau instansi yang bersangkutan.",135,False,11.59,0.5,0.8,20,512,42054
+QA054,uji,Syarat,4,"Persyaratan pencatatan biodata bagi orang asing (OA) antara lain:
+
+1. Kepemilikan paspor yang masih berlaku.  
+2. Surat izin tinggal atau visa yang sah.  
+3. Fotokopi KTP atau dokumen identitas lain yang sah.  
+4. Formulir biodata yang telah diisi secara lengkap dan benar.  
+5. Foto berwarna ukuran standar.  
+6. Dokumen pendukung lainnya sesuai kebutuhan (misalnya surat pernyataan, surat keterangan dari instansi terkait, dll).  
+
+Catatan: Persyaratan dapat berbeda tergantung wilayah dan kebijakan lokal.",160,False,11.59,0.5,0.8,20,512,42054
+QA054,uji,Syarat,5,"Persyaratan pencatatan biodata bagi orang asing (OA) meliputi:
+
+1. KTP atau dokumen identitas resmi (seperti paspor).  
+2. Surat izin tinggal atau visa yang sah.  
+3. Fotokopi dokumen yang relevan.  
+4. Formulir pencatatan biodata yang telah diisi lengkap dan benar.  
+5. Pernyataan bahwa data tersebut dikumpulkan sesuai ketentuan hukum.  
+
+Catatan: Persyaratan dapat berbeda tergantung wilayah dan kebijakan setempat.",132,False,11.59,0.5,0.8,20,512,42054
+QA055,uji,Syarat,1,Pasal 12 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur persyaratan pencatatan biodata orang asing.,43,False,2.85,0.5,0.8,20,512,42055
+QA055,uji,Syarat,2,Pasal 12 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur persyaratan pencatatan biodata orang asing.,43,False,2.85,0.5,0.8,20,512,42055
+QA055,uji,Syarat,3,Pasal 11 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur persyaratan pencatatan biodata orang asing.,43,False,2.85,0.5,0.8,20,512,42055
+QA055,uji,Syarat,4,Pasal 10 Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur persyaratan pencatatan biodata orang asing.,42,False,2.85,0.5,0.8,20,512,42055
+QA055,uji,Syarat,5,Pasal 11 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur persyaratan pencatatan biodata orang asing.,43,False,2.85,0.5,0.8,20,512,42055
+QA056,uji,Prosedur,1,Penduduk mengisi **Formulir Permohonan Penerbitan Kartu Keluarga (KK) Baru** untuk membentuk keluarga baru. Formulir ini biasanya diserahkan kepada Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.,71,False,4.94,0.5,0.8,20,512,42056
+QA056,uji,Prosedur,2,Penduduk mengisi **Formulir Permohonan Penerbitan Kartu Keluarga (KK) Baru** untuk membentuk keluarga baru. Formulir ini biasanya diserahkan ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.,71,False,4.94,0.5,0.8,20,512,42056
+QA056,uji,Prosedur,3,Penduduk mengisi **Formulir Permohonan Penerbitan Kartu Keluarga Baru** untuk penerbitan KK baru karena membentuk keluarga baru.,41,False,4.94,0.5,0.8,20,512,42056
+QA056,uji,Prosedur,4,Penduduk mengisi **Formulir Permohonan Penerbitan Kartu Keluarga Baru** untuk penerbitan KK baru karena membentuk keluarga baru. Formulir ini biasanya disusun oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.,75,False,4.94,0.5,0.8,20,512,42056
+QA056,uji,Prosedur,5,Penduduk mengisi **Formulir Permohonan Penerbitan Kartu Keluarga (KK) Baru** untuk membentuk keluarga baru. Formulir ini biasanya diserahkan ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.,71,False,4.94,0.5,0.8,20,512,42056
+QA057,uji,Syarat,1,"Penduduk yang tidak memiliki buku nikah atau akta perkawinan tetap dapat mengajukan permohonan penerbitan Kartu Keluarga (KK) baru dengan menyertakan dokumen sebagai berikut:
+
+- **Surat pernyataan membentuk keluarga baru** (dari kedua pihak yang membentuk keluarga)  
+- **Kartu identitas (KTP) kedua pihak**  
+- **Surat keterangan dari RT/RW** bahwa kedua pihak telah membentuk keluarga dan tinggal bersama  
+- **Foto bersama (jika ada)**  
+
+Dokumen-dokumen ini akan dievaluasi oleh RT/RW dan kemudian dikirim ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) untuk diproses.  
+
+Catatan: Penerbitan KK tanpa akta nikah masih diperbolehkan, namun tidak dianggap sah secara hukum dalam hal kekeluargaan. Jika nanti diperlukan untuk keperluan hukum atau administrasi, penduduk wajib segera mengajukan akta nikah.",267,False,19.28,0.5,0.8,20,512,42057
+QA057,uji,Syarat,2,"Penduduk yang tidak memiliki buku nikah atau akta perkawinan tetap dapat mengajukan permohonan penerbitan Kartu Keluarga (KK) baru dengan menyertakan dokumen berikut:
+
+- Akta kelahiran anak (jika ada)  
+- Surat keterangan hubungan keluarga dari RT/RW  
+- Surat pernyataan hubungan keluarga (dibuat oleh kedua pihak)  
+- Keterangan dari kepolisian atau instansi terkait (jika diperlukan)  
+
+Namun, penerbitan KK tanpa akta nikah atau akta perkawinan **tidak dapat diterima secara resmi** oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) karena KK harus mencerminkan hubungan keluarga yang sah secara hukum.  
+
+**Solusi:**  
+Penduduk harus segera mengurus akta nikah atau akta perkawinan di Dinas Kependudukan dan Pencatatan Sipil atau di Kantor Perkawinan. Setelah mendapatkan akta nikah, baru dapat diajukan permohonan KK baru.  
+
+Jika tidak mampu mengurus akta nikah, bisa meminta pengecualian dengan surat keterangan dari RT/RW dan kepolisian, namun ini hanya untuk kasus khusus dan tidak dijamin.",317,False,19.28,0.5,0.8,20,512,42057
+QA057,uji,Syarat,3,"Penduduk yang tidak memiliki buku nikah atau akta perkawinan tetap dapat mengajukan permohonan penerbitan KK baru dengan menyertakan dokumen berikut:
+
+- **Akta kelahiran anak** (jika ada anak yang merupakan bagian dari keluarga baru)  
+- **Surat keterangan dari RT/RW** bahwa pasangan telah membentuk keluarga baru dan tinggal bersama  
+- **Surat pernyataan bersama** dari kedua pasangan yang menyatakan hubungan pernikahan secara tidak resmi (dalam bentuk perjanjian atau kesepakatan)  
+- **Foto identitas** (KTP pasangan)  
+
+Catatan: Penerbitan KK tanpa akta nikah atau buku nikah masih bisa dilakukan, tetapi harus disetujui oleh RT/RW dan sesuai dengan ketentuan peraturan daerah setempat.  
+
+Dokumen ini harus dikumpulkan ke **Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil)** setempat.",237,False,19.28,0.5,0.8,20,512,42057
+QA057,uji,Syarat,4,"Penduduk yang tidak memiliki buku nikah atau akta perkawinan tetap dapat mengajukan permohonan penerbitan Kartu Keluarga (KK) baru dengan menyertakan dokumen berikut:
+
+1. **Akta kelahiran anak** (jika ada anak)  
+2. **Surat keterangan domisili dari RT/RW**  
+3. **Surat pernyataan membentuk keluarga baru** (dari kedua pihak)  
+4. **Kartu tanda penduduk (KTP)** kedua pihak  
+5. **Foto copy KTP** kedua pihak  
+6. **Surat keterangan hubungan keluarga** (dari pihak keluarga atau instansi terkait, jika diperlukan)
+
+Catatan: Penerbitan KK tanpa akta nikah masih bisa dilakukan jika kedua pihak bersedia mengajukan permohonan secara tertulis dan mendukung dengan dokumen pendukung yang sah. Namun, proses ini mungkin membutuhkan persetujuan dari Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat.",268,False,19.28,0.5,0.8,20,512,42057
+QA057,uji,Syarat,5,"Penduduk yang tidak memiliki buku nikah atau akta perkawinan tetap dapat mengajukan permohonan penerbitan KK baru dengan menyertakan dokumen sebagai berikut:
+
+- Surat keterangan pernikahan dari pihak keagamaan (jika pernikahan berdasarkan agama)  
+- Surat pernyataan hubungan keluarga (dari kedua pihak)  
+- Keterangan dari RT/RW tentang hubungan keluarga  
+- Fotokopi KTP kedua pihak  
+- Surat keterangan dari pihak ketiga (jika diperlukan)  
+
+Catatan: Penerbitan KK tanpa akta nikah atau buku nikah perlu persetujuan dari kepala desa/kelurahan dan dapat diperbolehkan jika hubungan keluarga sudah terbentuk secara sah dan dapat dibuktikan.",199,False,19.28,0.5,0.8,20,512,42057
+QA058,uji,Syarat,1,"Jika kepala keluarga meninggal saat penerbitan KK baru karena penggantian kepala keluarga, dokumen yang dilampirkan adalah **akta kematian**.",43,False,12.15,0.5,0.8,20,512,42058
+QA058,uji,Syarat,2,"Jika kepala keluarga meninggal saat penerbitan KK baru karena penggantian kepala keluarga, dokumen yang dilampirkan adalah **surat kematian** (surat keterangan kematian) dari pihak berwenang seperti dokter, rumah sakit, atau instansi terkait. Selain itu, juga diperlukan **surat pernyataan pengganti kepala keluarga** dari anggota keluarga lainnya yang menjadi kepala keluarga baru.",116,False,12.15,0.5,0.8,20,512,42058
+QA058,uji,Syarat,3,"Jika kepala keluarga meninggal saat penerbitan KK baru karena penggantian kepala keluarga, yang dilampirkan adalah:
+
+1. **Akta Kematian** (dari Dinas Kependudukan dan Pencatatan Sipil)  
+2. **Kartu Keluarga (KK) lama** (jika masih ada)  
+3. **Surat Keterangan Kematian** (dari keluarga atau pihak yang berwenang)  
+
+Penggantian kepala keluarga karena kematian harus dilakukan dengan dokumen-dokumen tersebut sebagai bukti perubahan status kepala keluarga.",149,False,12.15,0.5,0.8,20,512,42058
+QA058,uji,Syarat,4,"Jika kepala keluarga meninggal saat penerbitan KK baru karena penggantian kepala keluarga, yang dilampirkan adalah:
+
+1. **Surat Keterangan Kematian** dari pihak kepolisian atau dokter (dengan tanda tangan dan cap resmi).  
+2. **Akta Kematian** (jika tersedia).  
+
+Dokumen tersebut dibutuhkan untuk membuktikan kematian kepala keluarga dan sebagai dasar penggantian kepala keluarga oleh anggota keluarga lainnya.",127,False,12.15,0.5,0.8,20,512,42058
+QA058,uji,Syarat,5,"Jika kepala keluarga meninggal saat penerbitan KK baru karena penggantian kepala keluarga, yang harus dilampirkan adalah:
+
+1. **Surat Keterangan Kematian** dari pihak kepolisian (Dinas Kependudukan dan Catatan Sipil)  
+2. **Akta Kematian** (jika tersedia)  
+3. **Kartu Keluarga (KK) lama** (sebagai dasar perubahan)  
+4. **Kartu Tanda Penduduk (KTP)** anggota keluarga yang akan menjadi kepala keluarga baru  
+5. **Surat Permohonan Penerbitan KK Baru**  
+
+Semua dokumen ini harus disertai dengan fotokopi dan tanda tangan dari kepala keluarga yang baru atau wakil yang berwenang.",192,False,12.15,0.5,0.8,20,512,42058
+QA059,uji,Prosedur,1,"Jika seluruh anggota keluarga di bawah 17 tahun dan tidak ada anggota dewasa, KK dapat diisi oleh orang dewasa yang berada dalam keluarga, meskipun tidak secara resmi ""kepala keluarga"". Namun, jika tidak ada orang dewasa, maka perlu dilakukan penyesuaian dengan:
+
+1. **Mengajukan permohonan perubahan status KK** ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.
+2. **Mengajukan penggantian kepala keluarga** dengan orang dewasa yang secara hukum dapat dianggap sebagai kepala keluarga (misalnya, orang tua yang sudah dewasa, meskipun tidak aktif).
+3. **Jika tidak ada orang dewasa**, maka KK bisa diubah menjadi **KK tanpa kepala keluarga dewasa**, dengan catatan bahwa keluarga tetap terdaftar secara sah dan dikelola oleh pihak yang berwenang.
+
+Catatan: Kepala keluarga harus dewasa (≥17 tahun) sesuai ketentuan peraturan. Jika tidak ada, maka perlu dilakukan penyesuaian administratif melalui prosedur resmi di Disdukcapil.",287,False,18.18,0.5,0.8,20,512,42059
+QA059,uji,Prosedur,2,"Jika seluruh anggota keluarga di bawah 17 tahun dan tidak ada anggota dewasa, KK dapat diisi oleh orang dewasa yang berada dalam keluarga, meskipun tidak secara resmi menjadi kepala keluarga. Namun, jika tidak ada orang dewasa, maka harus dilaporkan ke Dinas Sosial atau Dinas Kependudukan dan Pencatatan Sipil untuk penanganan khusus, seperti penempatan sebagai kepala keluarga berdasarkan kebijakan lokal atau peraturan yang berlaku.",126,False,18.18,0.5,0.8,20,512,42059
+QA059,uji,Prosedur,3,"Jika seluruh anggota keluarga di bawah 17 tahun dan tidak ada anggota dewasa, KK dapat mengajukan permohonan penggantian kepala keluarga kepada Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat. Dalam hal ini, kepala keluarga dapat diisi oleh orang dewasa yang secara hukum berhak sebagai wakil atau pengganti, seperti orang tua yang telah meninggal atau tidak bisa mengurus secara langsung. Namun, secara hukum, kepala keluarga harus dewasa. Jika tidak ada, maka perlu dilakukan penyesuaian status keluarga sesuai ketentuan peraturan daerah atau kebijakan Disdukcapil.",171,False,18.18,0.5,0.8,20,512,42059
+QA059,uji,Prosedur,4,"Jika seluruh anggota keluarga di bawah 17 tahun dan tidak ada anggota dewasa, KK dapat diisi oleh salah satu anggota keluarga yang paling dewasa (meskipun usia di bawah 17) atau dengan meminta penyesuaian melalui Dinas Sosial setempat. Namun, secara hukum, kepala keluarga harus dewasa. Solusi terbaik adalah menambahkan anggota dewasa ke keluarga atau meminta peninjauan dari pihak terkait (seperti Dinas Kependudukan dan Pencatatan Sipil) untuk penyesuaian status.",149,False,18.18,0.5,0.8,20,512,42059
+QA059,uji,Prosedur,5,"Jika seluruh anggota keluarga di bawah 17 tahun dan tidak ada anggota dewasa, KK dapat diisi oleh orang dewasa yang memiliki hubungan keluarga dengan keluarga tersebut (misalnya, orang tua yang telah meninggal atau orang tua yang tidak tinggal), atau dengan pendamping yang sah secara hukum. Namun, dalam praktiknya, jika tidak ada anggota dewasa, KK harus diisi oleh orang dewasa yang berhak sebagai kepala keluarga sesuai ketentuan peraturan. Jika tidak mungkin, keluarga perlu mengajukan permohonan ke Dinas Sosial atau BPJS untuk penanganan khusus.",153,False,18.18,0.5,0.8,20,512,42059
+QA060,uji,Syarat,1,"Penduduk yang belum menikah tidak memiliki umur minimal tertentu untuk memisah KK dalam 1 alamat. Namun, untuk memisah KK, penduduk harus memenuhi syarat berdasarkan kebutuhan dan keadaan keluarga, seperti:
+
+- Tidak ada anggota keluarga lain yang tinggal bersama.
+- Memiliki alasan yang sah (misalnya, tinggal sendiri, perbedaan kebutuhan, atau kebutuhan pendidikan).
+- Dapat membuktikan kebutuhan pemisahan KK (dokumen seperti KK asli, surat keterangan, dll).
+
+Namun, **umur minimal** untuk memisah KK **tidak ditentukan secara eksplisit** oleh peraturan pemerintah. Artinya, **penduduk yang belum menikah, terlepas dari umur, bisa memisah KK jika memenuhi syarat dan kebutuhan yang sah**.
+
+Jadi, **tidak ada umur minimal** yang ditetapkan.",231,False,14.26,0.5,0.8,20,512,42060
+QA060,uji,Syarat,2,"Penduduk yang belum menikah tidak memiliki syarat umur minimal khusus untuk memisah KK dalam 1 alamat. Namun, untuk memisah KK, penduduk harus memenuhi syarat berdasarkan kebutuhan dan kewajiban hukum, seperti memiliki kebutuhan hidup yang terpisah, atau kebutuhan administratif. 
+
+Jika tidak ada peraturan umur minimal, maka **umur minimal tidak ditentukan** untuk orang belum menikah yang ingin memisah KK. Namun, harus disesuaikan dengan kebijakan daerah atau instansi yang mengelola KK.  
+
+**Catatan:** Pemisahan KK tidak hanya berdasarkan umur, tapi juga kondisi kehidupan dan kebutuhan.",171,False,14.26,0.5,0.8,20,512,42060
+QA060,uji,Syarat,3,"Penduduk yang belum menikah tidak memiliki umur minimal tertentu untuk memisahkan KK dalam 1 alamat. Namun, untuk memisahkan KK, harus memenuhi syarat berdasarkan kebutuhan dan keadaan keluarga, seperti:
+
+- Tidak ada anggota keluarga lain yang tinggal bersama.
+- Memiliki alasan yang sah (misalnya: tinggal sendiri, kebutuhan tempat tinggal, atau kebutuhan pendidikan).
+
+Pemisahan KK tidak ditentukan oleh usia, melainkan oleh kebutuhan dan keadaan hidup. Jadi, **tidak ada umur minimal** untuk penduduk belum menikah yang bisa memisahkan KK.",162,False,14.26,0.5,0.8,20,512,42060
+QA060,uji,Syarat,4,"Penduduk yang belum menikah tidak perlu memiliki usia minimal tertentu untuk memisahkan KK dalam 1 alamat. Namun, untuk bisa memisahkan KK, penduduk harus memenuhi syarat berdasarkan kebutuhan keluarga dan dokumen yang sah, seperti surat keterangan dari RT/RW atau kebutuhan perumahan.
+
+Namun, **tidak ada batasan umur minimal** bagi penduduk yang belum menikah untuk memisahkan KK. Yang penting adalah kebutuhan dan keadaan keluarga, serta persetujuan dari semua anggota keluarga yang terkait.
+
+Jadi, **tidak ada umur minimal**.",154,False,14.26,0.5,0.8,20,512,42060
+QA060,uji,Syarat,5,"Penduduk yang belum menikah tidak memiliki syarat umur minimal khusus untuk memisah KK dalam 1 alamat. Namun, untuk memisah KK, penduduk harus memenuhi syarat berdasarkan kebutuhan dan keadaan keluarga, seperti:
+
+- Tidak ada anggota keluarga lain yang tinggal bersama.
+- Memiliki alasan yang sah (misalnya: tinggal sendiri, bekerja jauh, atau kebutuhan pribadi).
+
+Pemisahan KK tidak ditentukan oleh umur, tetapi oleh kebutuhan dan kebijakan daerah. Jadi, **tidak ada umur minimal** untuk penduduk belum menikah yang bisa memisah KK.",164,False,14.26,0.5,0.8,20,512,42060
+QA061,uji,Syarat,1,"Jika pisah KK dalam 1 alamat disebabkan pernikahan atau perceraian, yang dilampirkan adalah:
+
+- **Akta pernikahan** (untuk pernikahan)  
+- **Akta perceraian** (untuk perceraian)
+
+Kedua dokumen ini harus dikeluarkan oleh perangkat daerah terkait (Dinas Kependudukan dan Pencatatan Sipil) dan diperlukan sebagai dasar untuk pemisahan KK.",110,False,6.62,0.5,0.8,20,512,42061
+QA061,uji,Syarat,2,"Jika pisah KK dalam 1 alamat disebabkan pernikahan atau perceraian, yang dilampirkan adalah:
+
+- **Akta pernikahan** (untuk pernikahan)  
+- **Akta perceraian** (untuk perceraian)
+
+Kedua dokumen tersebut harus dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) dan diperlukan sebagai dasar untuk pemisahan KK.",106,False,6.62,0.5,0.8,20,512,42061
+QA061,uji,Syarat,3,"Jika pisah KK dalam 1 alamat disebabkan pernikahan atau perceraian, yang dilampirkan adalah:
+
+- **Akta pernikahan** (untuk pernikahan)  
+- **Akta perceraian** (untuk perceraian)
+
+Kedua dokumen tersebut harus dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) dan diperlukan sebagai dasar untuk pemisahan KK.",106,False,6.62,0.5,0.8,20,512,42061
+QA061,uji,Syarat,4,"Jika pisah KK dalam 1 alamat karena pernikahan atau perceraian, yang dilampirkan adalah:
+
+- **Akta pernikahan** (untuk pernikahan)  
+- **Akta perceraian** (untuk perceraian)
+
+Kedua dokumen tersebut harus dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) dan disertai dengan fotokopi yang telah diambil oleh pihak yang berwenang.",110,False,6.62,0.5,0.8,20,512,42061
+QA061,uji,Syarat,5,"Jika pisah KK dalam 1 alamat karena pernikahan atau perceraian, yang dilampirkan adalah **akta pernikahan atau akta perceraian**.",39,False,6.62,0.5,0.8,20,512,42061
+QA062,uji,Prosedur,1,Penduduk mengisi **Formulir Perubahan Data Keluarga (KK)** karena perubahan elemen data dalam Kartu Keluarga (KK).,36,False,3.01,0.5,0.8,20,512,42062
+QA062,uji,Prosedur,2,Penduduk mengisi **Formulir Permohonan Perubahan Data Keluarga (KK)** karena perubahan elemen data dalam Kartu Keluarga.,37,False,3.01,0.5,0.8,20,512,42062
+QA062,uji,Prosedur,3,Penduduk mengisi **Formulir Permohonan Perubahan Data Keluarga (KK)** karena perubahan elemen data dalam Kartu Keluarga.,37,False,3.01,0.5,0.8,20,512,42062
+QA062,uji,Prosedur,4,Penduduk mengisi **Formulir Perubahan Data Keluarga (KK)** karena perubahan elemen data dalam Kartu Keluarga.,34,False,3.01,0.5,0.8,20,512,42062
+QA062,uji,Prosedur,5,Penduduk mengisi **Formulir Permohonan Perubahan Data Keluarga (KK)** karena perubahan elemen data dalam Kartu Keluarga.,37,False,3.01,0.5,0.8,20,512,42062
+QA063,uji,Syarat,1,"Peristiwa kependudukan dalam penerbitan Kartu Keluarga (KK) karena perubahan data merujuk pada peristiwa yang terjadi ketika terjadi perubahan informasi penduduk, seperti kelahiran, kematian, perpindahan tempat tinggal, atau perubahan status keluarga, sehingga memerlukan penyusunan atau perubahan data dalam KK. Peristiwa ini wajib dicatat untuk memastikan keakuratan dan keabsahan data penduduk dalam sistem kependudukan.",124,False,7.55,0.5,0.8,20,512,42063
+QA063,uji,Syarat,2,"Peristiwa kependudukan dalam penerbitan Kartu Keluarga (KK) karena perubahan data merujuk pada peristiwa yang terjadi ketika terdapat perubahan informasi penduduk, seperti kelahiran, kematian, perpindahan tempat tinggal, atau perubahan status keluarga, sehingga memerlukan penyesuaian data dalam KK. Peristiwa ini memicu proses pembaruan atau penerbitan ulang KK untuk mencerminkan keadaan kependudukan yang sekarang.",127,False,7.55,0.5,0.8,20,512,42063
+QA063,uji,Syarat,3,"Peristiwa kependudukan dalam penerbitan Kartu Keluarga (KK) karena perubahan data merujuk pada peristiwa yang menyebabkan perubahan status atau informasi penduduk, seperti kelahiran, kematian, perpindahan tempat tinggal, atau perubahan nama, yang memerlukan penyesuaian data di KK. Peristiwa ini memicu proses perubahan atau pembaruan data KK agar tetap akurat dan sesuai dengan kondisi kependudukan sebenarnya.",123,False,7.55,0.5,0.8,20,512,42063
+QA063,uji,Syarat,4,"Peristiwa kependudukan dalam penerbitan Kartu Keluarga (KK) karena perubahan data merujuk pada peristiwa yang terjadi ketika terjadi perubahan informasi penduduk, seperti kelahiran, kematian, perpindahan tempat tinggal, atau perubahan status keluarga, yang memerlukan penyesuaian data dalam KK. Peristiwa ini harus dicatat dan dihimpun untuk diperbarui secara resmi dalam dokumen KK.",113,False,7.55,0.5,0.8,20,512,42063
+QA063,uji,Syarat,5,"Peristiwa kependudukan dalam penerbitan Kartu Keluarga (KK) karena perubahan data merujuk pada peristiwa yang terjadi ketika terjadi perubahan informasi penduduk, seperti kelahiran, kematian, perpindahan tempat tinggal, atau perubahan status keluarga, sehingga memerlukan penyesuaian data dalam KK. Peristiwa ini memicu proses pembaruan atau penerbitan ulang KK untuk mencerminkan kondisi kependudukan yang aktual.",123,False,7.55,0.5,0.8,20,512,42063
+QA064,uji,Syarat,1,Penduduk harus menyerahkan **Surat Pernyataan Kerusakan atau Hilangnya Kartu Keluarga (KK)** dan **bukti identitas diri** (KTP) kepada Dinas Kependudukan dan Pencatatan Sipil untuk penggantian KK yang hilang.,70,False,7.26,0.5,0.8,20,512,42064
+QA064,uji,Syarat,2,Penduduk harus menyerahkan **Surat Pernyataan Kerusakan atau Hilangnya KTP/KK** serta **surat keterangan dari RT/RW** untuk penggantian KK yang hilang.,49,False,7.26,0.5,0.8,20,512,42064
+QA064,uji,Syarat,3,"Penduduk harus menyerahkan **Surat Pernyataan Kerusakan atau Hilangnya Kartu Keluarga (KK)** kepada Dinas Sosial atau Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) sebagai syarat penggantian KK. Selain itu, juga diperlukan dokumen pendukung seperti KTP anggota keluarga, akta kelahiran, atau surat keterangan dari RT/RW jika diperlukan.",111,False,7.26,0.5,0.8,20,512,42064
+QA064,uji,Syarat,4,Penduduk harus menyerahkan **Surat Pernyataan Penggantian KTP/KK** dan **bukti kehilangan KK** (seperti fotokopi akta kelahiran atau surat keterangan dari RT/RW) kepada Dinas Kependudukan dan Pencatatan Sipil.,72,False,7.26,0.5,0.8,20,512,42064
+QA064,uji,Syarat,5,"Penduduk harus menyerahkan **Surat Keterangan Hilang Kartu Keluarga (KK)** dari Kepala Desa atau RT/RW**, serta dokumen pendukung lainnya seperti KTP anggota keluarga, akta kelahiran, atau surat keterangan dari pihak ketiga, tergantung kebijakan daerah.",79,False,7.26,0.5,0.8,20,512,42064
+QA065,uji,Syarat,1,Usia minimal WNI untuk memperoleh KTP-el baru adalah 17 tahun.,20,False,1.32,0.5,0.8,20,512,42065
+QA065,uji,Syarat,2,Usia minimal WNI untuk memperoleh KTP-el baru adalah 17 tahun.,20,False,1.32,0.5,0.8,20,512,42065
+QA065,uji,Syarat,3,Usia minimal WNI untuk memperoleh KTP-el baru adalah 17 tahun.,20,False,1.32,0.5,0.8,20,512,42065
+QA065,uji,Syarat,4,Usia minimal WNI untuk memperoleh KTP-el baru adalah 17 tahun.,20,False,1.32,0.5,0.8,20,512,42065
+QA065,uji,Syarat,5,Usia minimal WNI untuk memperoleh KTP-el baru adalah 17 tahun.,20,False,1.32,0.5,0.8,20,512,42065
+QA066,uji,Syarat,1,Penduduk hanya perlu melampirkan fotokopi KTP asli saat mendaftar penerbitan KTP-el baru bagi WNI. Tidak diperlukan dokumen tambahan.,45,False,4.27,0.5,0.8,20,512,42066
+QA066,uji,Syarat,2,Penduduk hanya perlu melampirkan **Kartu Tanda Penduduk (KTP) lama** dan **surat keterangan domisili** (jika diperlukan) untuk penerbitan KTP-el baru bagi WNI. Tidak diperlukan dokumen lainnya.,69,False,4.27,0.5,0.8,20,512,42066
+QA066,uji,Syarat,3,Penduduk hanya perlu melampirkan fotokopi KTP asli saat mendaftar penerbitan KTP-el baru bagi WNI. Tidak diperlukan dokumen tambahan.,45,False,4.27,0.5,0.8,20,512,42066
+QA066,uji,Syarat,4,"Penduduk hanya perlu melampirkan **akta kelahiran** (atau surat keterangan lahir) untuk penerbitan KTP-el baru bagi WNI. Jika akta kelahiran tidak tersedia, bisa menggunakan surat keterangan lahir dari pihak berwenang lainnya.",70,False,4.27,0.5,0.8,20,512,42066
+QA066,uji,Syarat,5,Penduduk hanya perlu melampirkan fotokopi KTP asli saat mendaftar penerbitan KTP-el baru bagi WNI. Tidak diperlukan dokumen tambahan.,45,False,4.27,0.5,0.8,20,512,42066
+QA069,uji,Syarat,1,Penduduk orang asing (OA) tidak dapat menerbitkan KTP-el karena KTP-el hanya dikeluarkan untuk warga negara Indonesia. OA harus menggunakan Kartu Tanda Penduduk (KTP) yang dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) sesuai dengan status kependudukan mereka.,85,False,5.78,0.5,0.8,20,512,42069
+QA069,uji,Syarat,2,"Penduduk orang asing (OA) tidak dapat menerbitkan KTP-el karena KTP-el hanya dikeluarkan untuk warga negara Indonesia. OA harus menggunakan Kartu Tanda Penduduk (KTP) yang dikeluarkan oleh pemerintah sebagai bukti identitas, namun tidak bisa mendapatkan KTP-el.",76,False,5.78,0.5,0.8,20,512,42069
+QA069,uji,Syarat,3,Penduduk orang asing (OA) tidak dapat menerbitkan KTP-el. KTP-el hanya diberikan kepada warga negara Indonesia. OA harus menggunakan paspor atau dokumen identitas lain yang diterbitkan oleh negara asalnya.,57,False,5.78,0.5,0.8,20,512,42069
+QA069,uji,Syarat,4,Penduduk orang asing (OA) tidak diperbolehkan memiliki KTP-el. KTP-el hanya diberikan kepada warga negara Indonesia.,35,False,5.78,0.5,0.8,20,512,42069
+QA069,uji,Syarat,5,Penduduk orang asing (OA) tidak diperbolehkan mendapatkan KTP-el. KTP-el hanya diberikan kepada warga negara Indonesia.,36,False,5.78,0.5,0.8,20,512,42069
+QA070,uji,Syarat,1,Pasal 11 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur penerbitan KTP-el baru bagi Orang Asing (OA).,47,False,3.01,0.5,0.8,20,512,42070
+QA070,uji,Syarat,2,Pasal 15 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur penerbitan KTP-el baru bagi orang asing (OA).,46,False,3.01,0.5,0.8,20,512,42070
+QA070,uji,Syarat,3,Pasal 17 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur penerbitan KTP-el baru bagi orang asing (OA).,46,False,3.01,0.5,0.8,20,512,42070
+QA070,uji,Syarat,4,Pasal 17 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur penerbitan KTP-el baru bagi Orang Asing (OA).,47,False,3.01,0.5,0.8,20,512,42070
+QA070,uji,Syarat,5,Pasal 12 dari Peraturan Pemerintah Republik Indonesia Nomor 96 Tahun 2018 mengatur penerbitan KTP-el baru bagi Orang Asing (OA).,47,False,3.01,0.5,0.8,20,512,42070
+QA071,uji,Syarat,1,"OA tidak melampirkan dokumen tambahan untuk perpanjangan KTP-el. Pendaftaran perpanjangan KTP-el dilakukan secara online melalui aplikasi e-KTP, dan dokumen yang diperlukan adalah fotokopi KTP sebelumnya dan identitas diri (seperti KK atau surat keterangan).",75,False,6.18,0.5,0.8,20,512,42071
+QA071,uji,Syarat,2,"OA tidak melampirkan dokumen tambahan untuk perpanjangan KTP-el. Pendaftaran perpanjangan KTP-el hanya membutuhkan dokumen yang sudah dimiliki, seperti fotokopi KTP sebelumnya, KK, dan foto berwarna terbaru. Dokumen tersebut dikumpulkan saat mendaftar secara online atau di kantor Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil).",98,False,6.18,0.5,0.8,20,512,42071
+QA071,uji,Syarat,3,OA tidak melampirkan dokumen tambahan untuk perpanjangan KTP-el. Pengajuan perpanjangan KTP-el hanya memerlukan fotokopi KTP sebelumnya dan fotokopi KTP yang sudah diperpanjang (jika ada). Dokumen lain tidak diperlukan.,68,False,6.18,0.5,0.8,20,512,42071
+QA071,uji,Syarat,4,"OA tidak melampirkan dokumen tambahan untuk perpanjangan KTP-el. Pendaftaran dan perpanjangan KTP-el dilakukan melalui sistem elektronik (e-KTP), dan dokumen yang diperlukan adalah identitas diri seperti KK, surat keterangan tempat tinggal, atau fotokopi KTP lama (jika masih berlaku). Dokumen tersebut dikirimkan secara digital melalui aplikasi atau portal resmi.",104,False,6.18,0.5,0.8,20,512,42071
+QA071,uji,Syarat,5,"OA tidak melampirkan dokumen tambahan untuk perpanjangan KTP-el. Pendaftaran dan perpanjangan KTP-el dilakukan secara online melalui e-KTP, dengan verifikasi data yang disediakan saat pendaftaran. Dokumen yang diperlukan adalah identitas diri (KTP asli) dan data pribadi yang tercatat dalam sistem.",86,False,6.18,0.5,0.8,20,512,42071
+QA072,uji,Syarat,1,"Jika KTP-el hilang, OA (Otoritas Administrasi) tidak melampirkan surat khusus karena KTP-el hilang tidak memerlukan surat pengganti secara resmi. Namun, pemohon wajib mengajukan **Surat Pernyataan Kehilangan KTP-el** yang diterbitkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+
+Jadi, surat yang dilampirkan adalah: **Surat Pernyataan Kehilangan KTP-el**.",133,False,9.6,0.5,0.8,20,512,42072
+QA072,uji,Syarat,2,"Jika KTP-el hilang, OA (Otoritas Administrasi) tidak melampirkan surat khusus karena KTP-el hilang tidak memerlukan surat pengganti. Namun, pemohon wajib mengajukan **Surat Pernyataan Kehilangan KTP-el** yang diterbitkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+
+Jadi, surat yang dilampirkan adalah: **Surat Pernyataan Kehilangan KTP-el**.",130,False,9.6,0.5,0.8,20,512,42072
+QA072,uji,Syarat,3,"Jika KTP-el hilang, OA (Otoritas Administrasi) tidak melampirkan surat khusus karena KTP-el hilang tidak memerlukan surat pengganti. Namun, pemohon wajib mengajukan **Surat Pernyataan Kehilangan KTP-el** yang dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat. Surat ini menjadi dokumen utama yang dibutuhkan untuk proses penggantian.",121,False,9.6,0.5,0.8,20,512,42072
+QA072,uji,Syarat,4,"Jika KTP-el hilang, OA (Otoritas Administrasi) tidak melampirkan surat khusus karena KTP-el hilang tidak memerlukan surat pengganti. Namun, pemohon wajib mengajukan **Surat Pernyataan Kehilangan KTP-el** yang dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat. Surat ini menjadi dasar untuk pengajuan penggantian KTP-el.",118,False,9.6,0.5,0.8,20,512,42072
+QA072,uji,Syarat,5,"Jika KTP-el hilang, OA (Otoritas Administrasi) tidak melampirkan surat khusus karena KTP-el tidak perlu dilaporkan hilang secara resmi. Namun, jika diperlukan, pemohon harus mengajukan **Surat Pernyataan Kehilangan KTP-el** yang disertai dokumen pendukung lainnya (seperti fotokopi KTP, bukti penggunaan KTP-el, atau surat keterangan dari pihak terkait).  
+
+Catatan: KTP-el tidak bisa diganti secara langsung karena hilang, tetapi bisa diperbarui melalui prosedur penggantian.",153,False,9.6,0.5,0.8,20,512,42072
+QA076,uji,Durasi,1,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak orang asing di Indonesia adalah **selama 5 tahun** dari tanggal dikeluarkan, atau sampai anak tersebut berusia 17 tahun, whichever comes first.",55,False,8.42,0.5,0.8,20,512,42076
+QA076,uji,Durasi,2,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak orang asing di Indonesia adalah **10 tahun**, mulai dari usia 1 tahun hingga usia 10 tahun. Setelah itu, anak tersebut wajib memiliki KITAS (Kartu Tanda Penduduk Anak) atau KITAS yang diperpanjang sesuai ketentuan perundang-undangan.",92,False,8.42,0.5,0.8,20,512,42076
+QA076,uji,Durasi,3,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak orang asing di Indonesia adalah **10 tahun**, mulai dari usia 1 tahun hingga usia 10 tahun. Setelah itu, anak tersebut wajib mengurus KTP sebagai warga negara Indonesia atau dokumen identitas lain sesuai ketentuan perundang-undangan. Namun, perlu diperhatikan bahwa KIA tidak dikeluarkan untuk anak-anak dari orang asing yang tidak memiliki status imigran yang sah atau tidak memenuhi syarat hukum.",129,False,8.42,0.5,0.8,20,512,42076
+QA076,uji,Durasi,4,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak orang asing di Indonesia adalah **10 tahun**, mulai dari tanggal penerbitan. KIA ini dikeluarkan oleh Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat. Anak asing yang memiliki KIA harus memperpanjang atau mengganti KIA sesuai ketentuan yang berlaku.",99,False,8.42,0.5,0.8,20,512,42076
+QA076,uji,Durasi,5,"Masa berlaku KIA (Kartu Identitas Anak) untuk anak orang asing di Indonesia adalah **10 tahun**, mulai dari usia 1 tahun hingga usia 10 tahun. Setelah itu, anak tersebut wajib memiliki KTP sebagai identitas resmi.",64,False,8.42,0.5,0.8,20,512,42076
+QA077,uji,Syarat,1,"Foto anak yang diperlukan untuk KIA (Kartu Identitas Anak) anak orang asing usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3,5 cm x 4,5 cm, berlatar belakang putih, dengan posisi berdiri, wajah terlihat jelas, dan tidak memakai topi atau aksesori yang menghalangi wajah. Foto harus baru, tidak terlalu tua, dan sesuai dengan kondisi wajah saat ini.",124,False,7.54,0.5,0.8,20,512,42077
+QA077,uji,Syarat,2,"Foto anak yang diperlukan untuk KIA anak orang asing usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3x4 cm, berlatar belakang putih, dengan posisi berdiri, wajah terlihat jelas, dan tidak memakai topi atau aksesori yang menghalangi wajah. Foto harus baru, tidak terlalu tua, dan sesuai dengan identitas anak.",105,False,7.54,0.5,0.8,20,512,42077
+QA077,uji,Syarat,3,"Foto anak yang diperlukan untuk KIA (Kartu Identitas Anak) anak orang asing usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3,5 cm x 4,5 cm, berlatar belakang putih, dengan posisi berdiri, wajah terlihat jelas, dan tidak memakai topi atau aksesori yang menghalangi wajah. Foto harus baru, tidak terlalu tua, dan sesuai dengan kondisi fisik anak saat ini.",124,False,7.54,0.5,0.8,20,512,42077
+QA077,uji,Syarat,4,"Foto anak yang diperlukan untuk KIA anak orang asing usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3x4 cm, latar belakang putih, dan berdiri dengan posisi tegak, wajah terlihat jelas, tanpa topi atau aksesori yang mengganggu. Foto harus baru, tidak terlalu tua, dan sesuai dengan identitas anak.",101,False,7.54,0.5,0.8,20,512,42077
+QA077,uji,Syarat,5,"Foto anak yang diperlukan untuk KIA anak orang asing usia 5 sampai 17 tahun kurang 1 hari adalah foto berwarna, ukuran 3x4 cm, latar belakang putih, dan terlihat jelas dengan pakai baju yang rapi. Foto harus sesuai dengan data yang tercatat dalam dokumen kependudukan.",84,False,7.54,0.5,0.8,20,512,42077
+QA078,uji,Syarat,1,"Jika WNI menumpang KK, menyewa rumah, kontrak, atau kost, perlu diserahkan **surat keterangan tempat tinggal (SKT)** dari pihak penyewa atau pemilik rumah, serta **bukti penghuni (misalnya surat sewa atau kontrak)**.  
+
+Untuk pendaftaran penduduk, dokumen tersebut harus diserahkan ke **Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** setempat.  
+
+Catatan: Pendaftaran penduduk di tempat tinggal baru (termasuk sewa) wajib dilakukan agar tercatat secara resmi di Dukcapil.",159,False,20.41,0.5,0.8,20,512,42078
+QA078,uji,Syarat,2,"Jika WNI menumpang KK, menyewa rumah, kontrak, atau kost, maka perlu diserahkan **surat keterangan tempat tinggal (SKT)** atau **surat keterangan domisili** dari pihak penyewa atau pemilik rumah. Dokumen ini dibutuhkan untuk proses perpindahan penduduk dalam satu kabupaten/kota.  
+
+Catatan:  
+- Untuk menumpang, penduduk harus memiliki surat izin dari pemilik rumah atau pihak yang mengelola tempat tinggal.  
+- Jika menyewa, surat sewa atau kontrak sewa harus disertakan.  
+- SKT atau surat domisili ini biasanya dikeluarkan oleh kepala desa/kecamatan atau dinas penduduk setempat.  
+
+Dokumen tersebut digunakan untuk verifikasi tempat tinggal dan memperbarui status domisili di Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil).",227,False,20.41,0.5,0.8,20,512,42078
+QA078,uji,Syarat,3,"Jika WNI menumpang KK, menyewa rumah, kontrak, atau kost, perlu diserahkan **surat keterangan tempat tinggal (SKT)** atau **surat keterangan domisili** dari pihak penyewa atau penghuni. Dalam beberapa kasus, juga diperlukan **surat perjanjian sewa** atau **surat keterangan tempat tinggal dari pemilik rumah**.  
+
+Namun, **tidak perlu mengganti KK** jika hanya menumpang atau menyewa. KK tetap dimiliki oleh penduduk asli atau yang menjadi kepala keluarga.  
+
+Catatan: Pendaftaran tempat tinggal di wilayah setempat tetap harus dilakukan sesuai ketentuan daerah, terutama untuk keperluan administrasi seperti pendidikan, kesehatan, atau kebijakan sosial.",200,False,20.41,0.5,0.8,20,512,42078
+QA078,uji,Syarat,4,"Jika WNI menumpang KK, menyewa rumah, kontrak, atau kost, maka perlu diserahkan **surat keterangan tempat tinggal (SKT)** atau **surat keterangan penghuni rumah** dari pemilik rumah atau penyewa.  
+
+Dalam hal ini, dokumen tersebut digunakan untuk **pencatatan penduduk** dan **pembaruan data kependudukan**.  
+
+Catatan:  
+- Pembaruan KK tidak otomatis terjadi saat menumpang atau menyewa.  
+- WNI harus mengajukan permohonan perubahan data penduduk ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.  
+- Dokumen yang diperlukan biasanya meliputi:  
+  1. Surat keterangan tempat tinggal dari pemilik atau penyewa  
+  2. KTP pemilik/penyewa  
+  3. Fotokopi KK pemilik/penyewa  
+  4. Fotokopi KTP penduduk yang menumpang  
+
+Namun, **tidak perlu mengajukan perubahan KK secara langsung** jika hanya menumpang, selama tetap terdaftar di KK asal.  
+
+**Catatan penting**: Peraturan bisa berbeda tergantung daerah, sehingga disarankan menanyakan langsung ke Disdukcapil setempat.",325,False,20.41,0.5,0.8,20,512,42078
+QA078,uji,Syarat,5,"Jika WNI menumpang KK, menyewa rumah, kontrak, atau kost, maka perlu diserahkan **surat keterangan tempat tinggal (SKT)** dari pihak penyewa atau pemilik rumah. SKT ini diperlukan untuk proses perpindahan penduduk dalam satu kabupaten/kota.  
+
+Catatan:  
+- SKT harus ditandatangani oleh pemilik atau penyewa.  
+- Dalam kasus sewa, dokumen ini bisa disertai kontrak sewa.  
+- SKT ini digunakan sebagai bukti tempat tinggal untuk pendaftaran atau perpindahan penduduk.  
+
+*(Catatan: Pembaruan data penduduk tetap harus dilakukan melalui Dinas Kependudukan dan Pencatatan Sipil setempat.)*",189,False,20.41,0.5,0.8,20,512,42078
+QA079,uji,Prosedur,1,"Tidak, SKPWNI (Surat Keterangan Pindah WNI) tidak perlu diterbitkan untuk perpindahan WNI dalam satu kabupaten/kota. Perpindahan WNI di dalam satu kabupaten/kota tidak memerlukan surat tersebut karena tidak melibatkan perubahan status kependudukan antar wilayah.",78,False,6.7,0.5,0.8,20,512,42079
+QA079,uji,Prosedur,2,"Tidak, SKPWNI (Surat Keterangan Pindah WNI) tidak perlu diterbitkan untuk perpindahan WNI dalam satu kabupaten/kota. Perpindahan WNI di dalam wilayah yang sama tidak memerlukan surat tersebut.",59,False,6.7,0.5,0.8,20,512,42079
+QA079,uji,Prosedur,3,"Tidak, SKPWNI (Surat Keterangan Pindah WNI) tidak perlu diterbitkan untuk perpindahan WNI dalam satu kabupaten/kota. Perpindahan WNI di dalam wilayah yang sama tidak memerlukan dokumen tersebut karena tidak ada perubahan status administratif atau pendaftaran penduduk.",76,False,6.7,0.5,0.8,20,512,42079
+QA079,uji,Prosedur,4,"Tidak, SKPWNI (Surat Keterangan Pindah WNI) tidak perlu diterbitkan untuk perpindahan WNI dalam satu kabupaten/kota. Perpindahan WNI di dalam satu kabupaten/kota dapat dilakukan secara langsung dengan melaporkan perubahan tempat tinggal ke Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat, tanpa perlu surat keterangan pindah.",106,False,6.7,0.5,0.8,20,512,42079
+QA079,uji,Prosedur,5,"Tidak, SKPWNI (Surat Keterangan Pindah WNI) tidak perlu diterbitkan untuk perpindahan WNI dalam satu kabupaten/kota. Perpindahan WNI di dalam satu kabupaten/kota tidak memerlukan surat tersebut karena tidak melibatkan perubahan status kependudukan antar wilayah.",78,False,6.7,0.5,0.8,20,512,42079
+QA080,uji,Prosedur,1,"Jika kepala keluarga (KK) pindah antar kabupaten/kota tetapi anggota keluarga tidak pindah, KK yang diterbitkan adalah **KK dengan nomor baru** yang diberikan di daerah tujuan. Nomor KK baru ini dihasilkan berdasarkan urutan pendaftaran di daerah tujuan, dan tidak menggunakan nomor KK asal.",87,False,10.3,0.5,0.8,20,512,42080
+QA080,uji,Prosedur,2,"Jika kepala keluarga (KK) pindah antar kabupaten/kota tetapi anggota keluarga tidak pindah, KK yang diterbitkan adalah **KK dengan nomor baru di tempat tujuan**, namun tetap menggunakan **nomor KK asli di daerah asal** sebagai dasar pengesahan. Namun, secara hukum, KK baru diterbitkan di tempat tujuan dengan nomor yang **unik dan baru** sesuai aturan administrasi di daerah tujuan.
+
+Jadi, **nomor KK yang diterbitkan adalah nomor KK baru di daerah tujuan**.",138,False,10.3,0.5,0.8,20,512,42080
+QA080,uji,Prosedur,3,"Jika kepala keluarga (KK) pindah antar kabupaten/kota tetapi anggota keluarga tidak pindah, KK yang diterbitkan adalah **KK dengan nomor baru** yang diberikan di tempat tujuan. Nomor KK baru ini diberikan oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) di kabupaten/kota tujuan, dan tidak menggunakan nomor KK asal.",101,False,10.3,0.5,0.8,20,512,42080
+QA080,uji,Prosedur,4,"Jika kepala keluarga (KK) pindah antar kabupaten/kota tetapi anggota keluarga tidak pindah, KK yang diterbitkan adalah **KK dengan nomor baru di tempat tujuan**. Namun, nomor KK baru tersebut **tidak diubah** secara otomatis, karena KK tetap berlaku berdasarkan **nomor KK asli di daerah asal**.  
+
+Namun, dalam praktiknya, **KK baru diterbitkan di tempat tujuan dengan nomor baru** yang diberikan oleh Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) setempat.  
+
+Jadi, jawabannya:  
+**KK dengan nomor baru di tempat tujuan.**",170,False,10.3,0.5,0.8,20,512,42080
+QA080,uji,Prosedur,5,"Jika kepala keluarga (KK) pindah antar kabupaten/kota tetapi anggota keluarga tidak pindah, KK yang diterbitkan adalah **KK dengan nomor baru di daerah tujuan**, namun tetap menggunakan **nomor KK asli di daerah asal** sebagai dasar pindah. Namun, dalam praktiknya, KK baru diterbitkan di daerah tujuan dengan **nomor KK baru** yang diatur oleh Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil) setempat.
+
+Jadi, jawabannya:  
+**KK dengan nomor baru di daerah tujuan.**",149,False,10.3,0.5,0.8,20,512,42080
+QA081,uji,Prosedur,1,Dokumen yang diterbitkan Dinas Dukcapil daerah asal bagi penduduk WNI yang pindah antar kabupaten/kota adalah **Surat Keterangan Pindah (S.K. Pindah)**.,52,False,3.82,0.5,0.8,20,512,42081
+QA081,uji,Prosedur,2,Dokumen yang diterbitkan Dinas Dukcapil daerah asal bagi penduduk WNI yang pindah antar kabupaten/kota adalah **Surat Keterangan Pindah (S.K. Pindah)**.,52,False,3.82,0.5,0.8,20,512,42081
+QA081,uji,Prosedur,3,Dokumen yang diterbitkan Dinas Dukcapil daerah asal bagi penduduk WNI yang pindah antar kabupaten/kota adalah **Surat Keterangan Pindah (S.K. Pindah)**.,52,False,3.82,0.5,0.8,20,512,42081
+QA081,uji,Prosedur,4,Dokumen yang diterbitkan Dinas Dukcapil daerah asal bagi penduduk WNI yang pindah antar kabupaten/kota adalah **Surat Keterangan Pindah (S.K. Pindah)**.,52,False,3.82,0.5,0.8,20,512,42081
+QA081,uji,Prosedur,5,Dokumen yang diterbitkan Dinas Dukcapil daerah asal bagi penduduk WNI yang pindah antar kabupaten/kota adalah **Surat Keterangan Pindah (S.K. Pindah)**.,52,False,3.82,0.5,0.8,20,512,42081
+QA082,uji,Prosedur,1,"Tidak, Dinas Dukcapil daerah asal tidak menarik KTP-el dan/atau KIA penduduk yang pindah antar kabupaten/kota. KTP-el dan KIA tetap dimiliki oleh penduduk hingga proses perubahan status atau pindah daerah selesai. Pendaftaran perubahan status penduduk dilakukan di Dinas Dukcapil daerah tujuan, dengan dukungan dari daerah asal.",105,False,7.29,0.5,0.8,20,512,42082
+QA082,uji,Prosedur,2,"Tidak, Dinas Dukcapil daerah asal tidak menarik KTP-el dan/atau KIA penduduk yang pindah antar kabupaten/kota. KTP-el dan KIA tetap dimiliki oleh penduduk hingga proses perubahan status atau pindah daerah selesai. Pemindahan penduduk dilakukan melalui proses pendaftaran di Dinas Dukcapil tujuan, dengan verifikasi data dari daerah asal.",109,False,7.29,0.5,0.8,20,512,42082
+QA082,uji,Prosedur,3,"Tidak, Dinas Dukcapil daerah asal tidak menarik KTP-el dan/atau KIA penduduk yang pindah antar kabupaten/kota. Penduduk yang pindah wajib melaporkan perubahan tempat tinggal ke Dinas Dukcapil daerah tujuan, dan KTP-el serta KIA tetap dimiliki oleh penduduk tersebut.",90,False,7.29,0.5,0.8,20,512,42082
+QA082,uji,Prosedur,4,"Tidak, Dinas Dukcapil daerah asal tidak menarik KTP-el dan/atau KIA penduduk yang pindah antar kabupaten/kota.  
+
+Penduduk yang pindah wilayah wajib mengajukan permohonan perubahan data penduduk di Dinas Dukcapil tujuan. KTP-el dan KIA tetap dimiliki oleh penduduk tersebut, dan tidak diambil oleh Dinas Dukcapil daerah asal.",109,False,7.29,0.5,0.8,20,512,42082
+QA082,uji,Prosedur,5,"Tidak, Dinas Dukcapil daerah asal tidak menarik KTP-el dan/atau KIA penduduk yang pindah antar kabupaten/kota. KTP-el dan KIA tetap dimiliki oleh penduduk hingga proses perubahan status atau pindah daerah selesai. Pemindahan penduduk dilakukan melalui proses perubahan data di Dinas Dukcapil tujuan, dengan dukungan dari Dinas Dukcapil asal untuk mengajukan permohonan perubahan data.",123,False,7.29,0.5,0.8,20,512,42082
+QA093,uji,Durasi,1,"Paling lambat **14 hari** kerja setelah diterbitkan ITAS, OA wajib melapor kepada Instansi Pelaksana.",33,False,2.13,0.5,0.8,20,512,42093
+QA093,uji,Durasi,2,"Paling lambat **14 hari** kerja setelah diterbitkan ITAS, OA wajib melapor kepada Instansi Pelaksana.",33,False,2.13,0.5,0.8,20,512,42093
+QA093,uji,Durasi,3,"Paling lambat **14 hari** kerja setelah diterbitkan ITAS, OA wajib melapor kepada Instansi Pelaksana.",33,False,2.13,0.5,0.8,20,512,42093
+QA093,uji,Durasi,4,"Paling lambat **14 hari** kerja setelah diterbitkan ITAS, OA wajib melapor kepada Instansi Pelaksana.",33,False,2.13,0.5,0.8,20,512,42093
+QA093,uji,Durasi,5,"Paling lambat **14 hari** kerja setelah diterbitkan ITAS, OA wajib melapor kepada Instansi Pelaksana.",33,False,2.13,0.5,0.8,20,512,42093
+QA094,uji,Durasi,1,"SKTT (Surat Keterangan Tempat Tinggal) yang diterbitkan Dinas Dukcapil bagi OA ITAS (Orang Asing dengan Status Tempat Tinggal) yang datang dari luar wilayah NKRI **berlaku selama 30 hari** dari tanggal penerbitan.  
+
+Catatan: SKTT tidak digunakan sebagai dokumen kependudukan resmi untuk keperluan administrasi pemerintah, tetapi hanya sebagai bukti tempat tinggal sementara. Untuk keperluan administrasi resmi, OA ITAS perlu menggunakan dokumen yang sesuai dengan peraturan yang berlaku.",143,False,20.71,0.5,0.8,20,512,42094
+QA094,uji,Durasi,2,"SKTT (Surat Keterangan Tempat Tinggal) yang diterbitkan Dinas Dukcapil bagi OA ITAS (Orang Asing yang datang dari luar wilayah NKRI) **tidak memiliki masa berlaku tertentu**. SKTT hanya berfungsi sebagai bukti tempat tinggal dan tidak menggantikan surat izin tinggal atau visa. Masa berlaku tergantung pada kebijakan yang dikeluarkan oleh pihak berwenang terkait imigrasi atau kebijakan khusus ITAS.  
+
+Namun, perlu dicatat bahwa **SKTT tidak dikeluarkan secara resmi oleh Dinas Dukcapil** untuk OA ITAS. SKTT biasanya dikeluarkan untuk warga negara Indonesia. Untuk OA ITAS, dokumen yang relevan adalah **Surat Keterangan Tempat Tinggal (SKTT) dari Dinas Kependudukan dan Pencatatan Sipil (Dukcapil)** hanya bisa dikeluarkan jika memenuhi syarat tertentu dan sesuai dengan kebijakan saat ini.  
+
+Jadi, **tidak ada masa berlaku resmi SKTT untuk OA ITAS dari luar wilayah NKRI**, karena dokumen ini tidak dikeluarkan secara standar untuk kelompok tersebut.  
+
+*Catatan: Kebijakan dapat berubah, sebaiknya konfirmasi langsung ke Dinas Dukcapil setempat atau instansi terkait.*",330,False,20.71,0.5,0.8,20,512,42094
+QA094,uji,Durasi,3,"SKTT (Surat Keterangan Tidak Terdaftar) yang diterbitkan Dinas Dukcapil bagi OA ITAS (Orang Asing dengan Status Temporer) yang datang dari luar wilayah NKRI **tidak memiliki masa berlaku tertentu** karena bukan dokumen yang digunakan untuk keperluan administrasi penduduk atau kependudukan. SKTT biasanya dikeluarkan untuk keperluan administratif tertentu, seperti pendaftaran di instansi pemerintah, dan masa berlakunya ditentukan oleh kebijakan instansi yang mengeluarkan dokumen tersebut.
+
+Namun, perlu dicatat bahwa **OA ITAS** yang datang dari luar wilayah NKRI harus memenuhi syarat dan prosedur yang ditetapkan oleh Kementerian Hukum dan HAM serta Dinas Dukcapil setempat. Jika ada kebutuhan lebih spesifik, sebaiknya menghubungi Dinas Dukcapil setempat atau instansi terkait.",233,False,20.71,0.5,0.8,20,512,42094
+QA094,uji,Durasi,4,"SKTT (Surat Keterangan Tidak Terdaftar) bagi OA ITAS yang datang dari luar wilayah NKRI **tidak berlaku** karena SKTT hanya dikeluarkan untuk keperluan administrasi pendataan, bukan sebagai dokumen yang berlaku selama tertentu.  
+
+Namun, untuk OA ITAS yang datang dari luar wilayah NKRI, **dokumen yang diperlukan adalah KTP atau surat keterangan dari Dinas Dukcapil setempat**, dan masa berlaku dokumen tersebut **selamanya** (selama tidak rusak atau tidak diubah).  
+
+Jadi, **tidak ada masa berlaku tertentu** untuk SKTT dalam konteks ini.",163,False,20.71,0.5,0.8,20,512,42094
+QA094,uji,Durasi,5,"SKTT (Surat Keterangan Tempat Tinggal) yang diterbitkan Dinas Dukcapil bagi OA ITAS (Orang Asing yang datang dari luar wilayah NKRI) **tidak memiliki masa berlaku tertentu**. SKTT ini hanya digunakan sebagai bukti tempat tinggal dan **tidak berlaku sebagai dokumen kependudukan**. Masa berlaku SKTT biasanya **dipertimbangkan sesuai kebijakan Dinas Dukcapil setempat**, namun secara umum, SKTT tidak memiliki tenggat waktu yang tetap seperti KITAS atau KITAS.
+
+Namun, perlu dicatat bahwa **OA ITAS** yang datang dari luar wilayah NKRI harus memiliki **KITAS atau KITAS berlaku**, dan SKTT hanya sebagai pendukung.  
+
+Jadi, jawabannya:  
+**SKTT tidak memiliki masa berlaku tetap; digunakan sesuai kebutuhan dan kebijakan setempat.**",224,False,20.71,0.5,0.8,20,512,42094
