@@ -1,0 +1,57 @@
+{
+  "tanggal_dikunci": "2026-12-08 11:35 WIB",
+  "skenario": "S3 (detektor halusinasi berbasis konsistensi jawaban), diuji pada jawaban S1 (tanpa RAG)",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revisi": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "dtype": "float16",
+  "system_prompt": "Anda adalah asisten layanan publik Indonesia. Jawab dalam bahasa Indonesia dengan ringkas.",
+  "masukan_ke_model": "hanya kolom pertanyaan; jawaban_acuan dan bukti_kutipan tidak dikirim",
+  "sampling": {
+    "jumlah_jawaban": 5,
+    "suhu": 0.5,
+    "top_p": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 512,
+    "seed_dasar": 42,
+    "seed_per_soal": "42 x 1000 + nomor id_qa (mis. QA004 = 42004)",
+    "dasar_suhu": "keputusan tim (0,5); rekomendasi Qwen 0,7; tidak dituning"
+  },
+  "ukuran_kesepakatan": {
+    "metode": "rata-rata kosinus antar pasangan jawaban (5 jawaban, 10 pasang)",
+    "embedding": "intfloat/multilingual-e5-base",
+    "awalan": "query: ",
+    "normalisasi": "L2"
+  },
+  "aturan_deteksi": "dicurigai halusinasi bila skor_konsistensi <= ambang",
+  "ambang": 0.9880958795547485,
+  "dasar_ambang": "Youden J terbesar pada 31 soal dev (label_s1_dev.csv); seri dipilih ambang terkecil",
+  "hasil_dev": {
+    "jumlah": 31,
+    "halusinasi": 21,
+    "benar": 10,
+    "auroc": 0.7476,
+    "tpr": 0.8571,
+    "tnr": 0.7,
+    "youden": 0.5571,
+    "akurasi": 0.8065,
+    "akurasi_selalu_halusinasi": 0.6774,
+    "terpotong": 0
+  },
+  "acuan_label": "jawaban greedy S1 yang dilabeli (label_s1_dev.csv untuk dev, label_s1.csv untuk uji)",
+  "sidik_jari_sha256": {
+    "qa_csv": "6c0fd47060dfcc81cd9eda4d0a4058b2093e2bc6b395b1a1869351fc483e46bf",
+    "config_s1_json": "bdff54c01ad3b3cc22093c15d45f969784df7c8db1088fbb7b0af9391b1dee81",
+    "label_s1_dev_csv": "ebd073b47ed1007c3070baa814cddf80d8144efdc711f8ae9b0ec6c4af71892f",
+    "jawaban_s1_dev_512_csv": "f2f941ecfcbb1b3cc68268c3e2f7ab405481d6dc682a617a2b2831ed55a21347",
+    "jawaban_s3_dev_csv": "435f6b52a3cf7a25d5c078d4d3e4994cb326e5e4c62a6e201235abbc5483ced6",
+    "skor_s3_dev_csv": "c56c7c23f12cf7013843ea4fcb521159b26fae16ce8aa8adeea8ef6b8515abb5"
+  },
+  "lingkungan": {
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "sentence_transformers": "5.7.0",
+    "python": "3.13.16"
+  },
+  "catatan": "Konfigurasi dikunci SEBELUM 63 soal uji dijalankan pada S3. Dev kecil (21 Halusinasi, 10 Benar); ambang dan AUROC dev tidak stabil."
+}
